@@ -1,0 +1,3221 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation "Shortcuts menu" [ref=e3]:
+      - heading "Skip to" [level=2] [ref=e4]
+      - list "Skip to" [ref=e5]:
+        - listitem [ref=e6]:
+          - link "main content" [ref=e7]:
+            - /url: "#skippedLink"
+            - text: Main content
+        - listitem [ref=e8]:
+          - link "Results" [ref=e9]:
+            - /url: .s-asin a:has(h2)
+        - listitem [ref=e10]:
+          - link "Filters" [ref=e11]:
+            - /url: "#s-refinements > div.a-section > div:first-child"
+      - separator [ref=e12]
+      - heading "Keyboard shortcuts" [level=2] [ref=e13]
+      - list "Keyboard shortcuts" [ref=e14]:
+        - listitem [ref=e15]:
+          - link "Search, option, forward slash" [ref=e16]:
+            - /url: javascript:void(0)
+            - generic [ref=e17]:
+              - generic [ref=e18]: Search
+              - generic [ref=e19]:
+                - generic [ref=e20]: opt
+                - generic [ref=e21]: +
+                - generic [ref=e22]: /
+        - listitem [ref=e23]:
+          - link "Cart, shift, option, c" [ref=e24]:
+            - /url: javascript:void(0)
+            - generic [ref=e25]:
+              - generic [ref=e26]: Cart
+              - generic [ref=e27]:
+                - generic [ref=e28]: shift
+                - generic [ref=e29]: +
+                - generic [ref=e30]: opt
+                - generic [ref=e31]: +
+                - generic [ref=e32]: C
+        - listitem [ref=e33]:
+          - link "Home, shift, option, h" [ref=e34]:
+            - /url: javascript:void(0)
+            - generic [ref=e35]:
+              - generic [ref=e36]: Home
+              - generic [ref=e37]:
+                - generic [ref=e38]: shift
+                - generic [ref=e39]: +
+                - generic [ref=e40]: opt
+                - generic [ref=e41]: +
+                - generic [ref=e42]: H
+        - listitem [ref=e43]:
+          - link "Your orders, shift, option, o" [ref=e44]:
+            - /url: javascript:void(0)
+            - generic [ref=e45]:
+              - generic [ref=e46]: Orders
+              - generic [ref=e47]:
+                - generic [ref=e48]: shift
+                - generic [ref=e49]: +
+                - generic [ref=e50]: opt
+                - generic [ref=e51]: +
+                - generic [ref=e52]: O
+        - listitem [ref=e53]:
+          - button "Show/hide shortcuts, shift, option, z" [ref=e54] [cursor=pointer]:
+            - generic [ref=e55]:
+              - generic [ref=e56]: Show/Hide shortcuts
+              - generic [ref=e57]:
+                - generic [ref=e58]: shift
+                - generic [ref=e59]: +
+                - generic [ref=e60]: opt
+                - generic [ref=e61]: +
+                - generic [ref=e62]: Z
+      - generic [ref=e68]: To move between items, use your keyboard's up or down arrows.
+    - banner [ref=e69]:
+      - navigation "Primary" [ref=e70]:
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - link "Amazon" [ref=e74] [cursor=pointer]:
+              - /url: /ref=nav_logo
+            - button "Delivering to Chicago 60602 Update location" [ref=e77] [cursor=pointer]:
+              - generic [ref=e79]:
+                - generic [ref=e80]: Delivering to Chicago 60602
+                - generic [ref=e81]: Update location
+          - search [ref=e84]:
+            - generic [ref=e87]:
+              - generic [ref=e89]: All
+              - combobox "Select the department you want to search in" [ref=e91] [cursor=pointer]:
+                - option "All Departments" [selected]
+                - option "Alexa Skills"
+                - option "Amazon Autos"
+                - option "Amazon Devices"
+                - option "Amazon Fresh"
+                - option "Amazon Global Store"
+                - option "Amazon Haul"
+                - option "Amazon One Medical"
+                - option "Amazon Pharmacy"
+                - option "Amazon Resale"
+                - option "Appliances"
+                - option "Apps & Games"
+                - option "Arts, Crafts & Sewing"
+                - option "Audible Books & Originals"
+                - option "Automotive Parts & Accessories"
+                - option "Baby"
+                - option "Beauty & Personal Care"
+                - option "Books"
+                - option "CDs & Vinyl"
+                - option "Cell Phones & Accessories"
+                - option "Clothing, Shoes & Jewelry"
+                - option "Women's Clothing, Shoes & Jewelry"
+                - option "Men's Clothing, Shoes & Jewelry"
+                - option "Girl's Clothing, Shoes & Jewelry"
+                - option "Boy's Clothing, Shoes & Jewelry"
+                - option "Baby Clothing, Shoes & Jewelry"
+                - option "Collectibles & Fine Art"
+                - option "Computers"
+                - option "Credit and Payment Cards"
+                - option "Digital Music"
+                - option "Electronics"
+                - option "Garden & Outdoor"
+                - option "Gift Cards"
+                - option "Grocery & Gourmet Food"
+                - option "Handmade"
+                - option "Health, Household & Baby Care"
+                - option "Home & Business Services"
+                - option "Home & Kitchen"
+                - option "Industrial & Scientific"
+                - option "Just for Prime"
+                - option "Kindle Store"
+                - option "Luggage & Travel Gear"
+                - option "Luxury Stores"
+                - option "Magazine Subscriptions"
+                - option "Movies & TV"
+                - option "Musical Instruments"
+                - option "Office Products"
+                - option "Pet Supplies"
+                - option "Premium Beauty"
+                - option "Prime Video"
+                - option "Same-Day Store"
+                - option "Smart Home"
+                - option "Software"
+                - option "Sports & Outdoors"
+                - option "Subscribe & Save"
+                - option "Subscription Boxes"
+                - option "Tools & Home Improvement"
+                - option "Toys & Games"
+                - option "Under $10"
+                - option "Video Games"
+                - option "Whole Foods Market"
+            - searchbox "Search Amazon" [ref=e94]: mobile phones
+            - generic [ref=e95]:
+              - generic "Go" [ref=e97] [cursor=pointer]:
+                - button "Go" [ref=e98]
+              - button [ref=e100]: Agent Search
+          - generic [ref=e102]:
+            - generic [ref=e103]:
+              - link "Choose a language for shopping in Amazon United States. The current selection is English (EN)." [ref=e104] [cursor=pointer]:
+                - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+                - generic [ref=e107]:
+                  - img "United States" [ref=e108]
+                  - generic [ref=e109]: EN
+              - button "Expand to Change Language or Country" [ref=e110] [cursor=pointer]
+            - generic [ref=e111]:
+              - link "Hello, sign in Account & Lists" [ref=e112] [cursor=pointer]:
+                - /url: https://www.amazon.com/ap/signin?openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3Dmobile%2Bphones%26rh%3Dp_123%253A46655%26dc%26ds%3Dv1%253AeBrr5h%252FqGort8YswpEY7jdxwh000DLFupj1buZFe7FA%26qid%3D1773308523%26rnid%3D85457740011%26ref%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                - generic [ref=e114]: Hello, sign in
+                - generic [ref=e115]: Account & Lists
+              - button "Expand Account and Lists" [ref=e116] [cursor=pointer]
+            - link "Returns & Orders" [ref=e117] [cursor=pointer]:
+              - /url: /gp/css/order-history?ref_=nav_orders_first
+              - generic [ref=e118]: Returns
+              - generic [ref=e119]: "& Orders"
+            - link "0 items in cart" [ref=e120] [cursor=pointer]:
+              - /url: /gp/cart/view.html?ref_=nav_cart
+              - generic [ref=e122]: "0"
+              - generic [ref=e125]: Cart
+        - generic [ref=e126]:
+          - button "Open All Categories Menu" [ref=e128]:
+            - generic [ref=e130]: All
+          - list [ref=e134]:
+            - listitem [ref=e135]:
+              - link "Amazon Haul" [ref=e137] [cursor=pointer]:
+                - /url: /haul/store?ref_=nav_cs_hul_disb
+            - listitem [ref=e138]:
+              - generic [ref=e139]:
+                - link "Medical Care" [ref=e140] [cursor=pointer]:
+                  - /url: https://health.amazon.com/prime?ref_=nav_cs_all_health_ingress_onem_h
+                - button "Medical Care Details" [ref=e141] [cursor=pointer]
+            - listitem [ref=e142]:
+              - link "Amazon Basics" [ref=e144] [cursor=pointer]:
+                - /url: /Amazon_Basics?channel=discovbar&field-lbr_brands_browse-bin=AmazonBasics&ref_=nav_cs_amazonbasics
+            - listitem [ref=e145]:
+              - link "Best Sellers" [ref=e147] [cursor=pointer]:
+                - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+            - listitem [ref=e148]:
+              - link "Books" [ref=e150] [cursor=pointer]:
+                - /url: /books-used-books-textbooks/b/?ie=UTF8&node=283155&ref_=nav_cs_books
+            - listitem [ref=e151]:
+              - generic [ref=e152]:
+                - link "Prime" [ref=e153] [cursor=pointer]:
+                  - /url: /prime?ref_=nav_cs_primelink_nonmember
+                - button "Prime Details" [ref=e154] [cursor=pointer]
+            - listitem [ref=e155]:
+              - generic [ref=e156]:
+                - link "Gift Cards" [ref=e157] [cursor=pointer]:
+                  - /url: /gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc
+                - button "Gift Cards Details" [ref=e158] [cursor=pointer]
+            - listitem [ref=e159]:
+              - link "Registry" [ref=e161] [cursor=pointer]:
+                - /url: /gp/browse.html?node=16115931011&ref_=nav_cs_registry
+            - listitem [ref=e162]:
+              - generic [ref=e163]:
+                - link "Groceries" [ref=e164] [cursor=pointer]:
+                  - /url: /fmc/learn-more?ref_=nav_cs_groceries
+                - button "Groceries Details" [ref=e165] [cursor=pointer]
+            - listitem [ref=e166]:
+              - link "Today's Deals" [ref=e168] [cursor=pointer]:
+                - /url: /deals?ref_=nav_cs_gb
+            - listitem [ref=e169]:
+              - link "Smart Home" [ref=e171] [cursor=pointer]:
+                - /url: /Smart-Home/b/?ie=UTF8&node=6563140011&ref_=nav_cs_smart_home
+            - listitem [ref=e172]:
+              - link "New Releases" [ref=e174] [cursor=pointer]:
+                - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+            - listitem [ref=e175]:
+              - link "Sell" [ref=e177] [cursor=pointer]:
+                - /url: /b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell
+            - listitem [ref=e178]:
+              - link "Music" [ref=e180] [cursor=pointer]:
+                - /url: /music/player?ref_=nav_cs_music
+            - listitem [ref=e181]:
+              - link "Fashion" [ref=e183] [cursor=pointer]:
+                - /url: /amazon-fashion/b/?ie=UTF8&node=7141123011&ref_=nav_cs_fashion
+            - listitem [ref=e184]:
+              - link "Amazon Home" [ref=e186] [cursor=pointer]:
+                - /url: /home-garden-kitchen-furniture-bedding/b/?ie=UTF8&node=1055398&ref_=nav_cs_home
+            - listitem [ref=e187]:
+              - link "Automotive" [ref=e189] [cursor=pointer]:
+                - /url: /automotive-auto-truck-replacements-parts/b/?ie=UTF8&node=15684181&ref_=nav_cs_automotive
+            - listitem [ref=e190]:
+              - link "Toys & Games" [ref=e192] [cursor=pointer]:
+                - /url: /toys/b/?ie=UTF8&node=165793011&ref_=nav_cs_toys
+            - listitem [ref=e193]:
+              - link "Baby" [ref=e195] [cursor=pointer]:
+                - /url: /baby-car-seats-strollers-bedding/b/?ie=UTF8&node=165796011&ref_=nav_cs_baby
+            - listitem [ref=e196]:
+              - link "Sports & Outdoors" [ref=e198] [cursor=pointer]:
+                - /url: /sports-outdoors/b/?ie=UTF8&node=3375251&ref_=nav_cs_sports
+            - listitem [ref=e199]:
+              - link "Home Improvement" [ref=e201] [cursor=pointer]:
+                - /url: /Tools-and-Home-Improvement/b/?ie=UTF8&node=228013&ref_=nav_cs_hi
+            - listitem [ref=e202]:
+              - link "Shop By Interest" [ref=e204] [cursor=pointer]:
+                - /url: /finds?ref_=nav_cs_foundit
+            - listitem [ref=e205]:
+              - link "Pharmacy" [ref=e207] [cursor=pointer]:
+                - /url: https://pharmacy.amazon.com/?nodl=0&ref_=nav_cs_pharmacy
+            - listitem [ref=e208]:
+              - link "Kindle Books" [ref=e210] [cursor=pointer]:
+                - /url: /Kindle-eBooks/b/?ie=UTF8&node=154606011&ref_=nav_cs_kindle_books
+          - generic [ref=e214]:
+            - img "NBA Doubleheader" [ref=e215]
+            - link "NBA Doubleheader" [ref=e216] [cursor=pointer]:
+              - generic [ref=e218]: "12"
+              - generic [ref=e219]: ":"
+              - generic [ref=e221]: "47"
+              - generic [ref=e222]: ":"
+              - generic [ref=e224]: "31"
+        - dialog [ref=e225]
+    - generic [ref=e227]:
+      - 'heading "1-16 of over 2,000 results for \"mobile phones\" Sort by: Featured" [level=1] [ref=e230]':
+        - generic [ref=e231]:
+          - heading "1-16 of over 2,000 results for \"mobile phones\"" [level=2] [ref=e234]
+          - generic [ref=e239]:
+            - generic [ref=e240]: "Sort by:"
+            - combobox "Sort by:" [ref=e241]:
+              - option "Featured" [selected]
+              - 'option "Price: Low to High"'
+              - 'option "Price: High to Low"'
+              - option "Avg. Customer Review"
+              - option "Newest Arrivals"
+              - option "Best Sellers"
+            - generic [ref=e244] [cursor=pointer]: Sort by:Featured
+      - generic [ref=e246]:
+        - generic [ref=e248]:
+          - generic [ref=e250]:
+            - generic [ref=e252]:
+              - generic [ref=e255]:
+                - heading "Results" [level=2] [ref=e256]
+                - generic [ref=e257]: Check each product page for other buying options.
+              - generic:
+                - list:
+                  - listitem [ref=e258]:
+                    - generic [ref=e264]:
+                      - generic [ref=e266]:
+                        - generic "Amazon's Choice" [ref=e269]:
+                          - generic [ref=e278]: Overall Pick
+                        - link [ref=e283]:
+                          - /url: /Samsung-Smartphone-Unlocked-Res-Camera-Warranty/dp/B0FG1THCD7/ref=sr_1_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-1
+                          - img [ref=e285]
+                      - generic [ref=e288]:
+                        - link "Samsung Galaxy S25 FE Cell Phone (2025), 256GB AI Smartphone, Unlocked Android, Large Display, 4900mAh Battery, High Res-Camera, AI Photo Edits, Durable, US 1 Yr Warranty, JetBlack" [ref=e290]:
+                          - /url: /Samsung-Smartphone-Unlocked-Res-Camera-Warranty/dp/B0FG1THCD7/ref=sr_1_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-1
+                          - heading "Samsung Galaxy S25 FE Cell Phone (2025), 256GB AI Smartphone, Unlocked Android, Large Display, 4900mAh Battery, High Res-Camera, AI Photo Edits, Durable, US 1 Yr Warranty, JetBlack" [level=2] [ref=e291]
+                        - generic [ref=e292]:
+                          - generic [ref=e293]:
+                            - text: "4.6"
+                            - button "4.6 out of 5 stars, rating details" [ref=e295]:
+                              - generic [ref=e297]: 4.6 out of 5 stars
+                            - link "572 ratings" [ref=e301]:
+                              - /url: /Samsung-Smartphone-Unlocked-Res-Camera-Warranty/dp/B0FG1THCD7/ref=sr_1_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-1#customerReviews
+                              - text: (572)
+                          - generic [ref=e302]: 1K+ bought in past month
+                        - generic [ref=e303]:
+                          - generic [ref=e305]:
+                            - generic [ref=e306]:
+                              - generic [ref=e308]:
+                                - generic [ref=e309]: Price, product page
+                                - 'link "$559.99 List: $709.99 List: $709.99" [ref=e310]':
+                                  - /url: /Samsung-Smartphone-Unlocked-Res-Camera-Warranty/dp/B0FG1THCD7/ref=sr_1_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-1
+                                  - generic [ref=e311]:
+                                    - generic [ref=e312]: $559.99
+                                    - generic [ref=e313]:
+                                      - text: $
+                                      - generic [ref=e314]:
+                                        - text: "559"
+                                        - generic [ref=e315]: .
+                                      - text: "99"
+                                  - generic [ref=e316]: "List: $709.99"
+                                  - generic [ref=e317]:
+                                    - text: "List:"
+                                    - generic [ref=e318]:
+                                      - generic [ref=e319]: $709.99
+                                      - text: $709.99
+                              - generic [ref=e320]: Save extra $100 with Trade-in
+                            - generic [ref=e323]:
+                              - generic [ref=e327]: FREE delivery Tue, Mar 17
+                              - generic [ref=e329]: Or fastest delivery Tomorrow, Mar 13
+                            - button "Add to cart" [ref=e343] [cursor=pointer]
+                            - generic [ref=e345]:
+                              - text: More Buying Choices
+                              - text: $531.99
+                              - link "(11+ used & new offers)" [ref=e347]:
+                                - /url: /gp/offer-listing/B0FG1THCD7/ref=sr_1_1_olp?rnid=85457740011&keywords=mobile+phones&dib_tag=se&dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&qid=1773308525&sr=8-1&refinements=p_123%3A46655
+                            - group "colors available" [ref=e349]:
+                              - list [ref=e350]:
+                                - generic [ref=e351]:
+                                  - listitem:
+                                    - link "Jet black":
+                                      - /url: /Samsung-Smartphone-Unlocked-Res-Camera-Warranty/dp/B0FG1THCD7/ref=cs_sr_dp_loc_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-1
+                                - generic [ref=e354]:
+                                  - listitem:
+                                    - link "Icy blue":
+                                      - /url: /Samsung-Smartphone-Unlocked-Res-Camera-Warranty/dp/B0FG1XRKD9/ref=cs_sr_dp_loc_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-1
+                                - generic [ref=e357]:
+                                  - listitem:
+                                    - link "Navy":
+                                      - /url: /Samsung-Smartphone-Unlocked-Res-Camera-Warranty/dp/B0FG1WWG4M/ref=cs_sr_dp_loc_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-1
+                                - generic [ref=e360]:
+                                  - listitem:
+                                    - link "White":
+                                      - /url: /Samsung-Smartphone-Unlocked-Res-Camera-Warranty/dp/B0FG1V92LT/ref=cs_sr_dp_loc_4?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-1
+                                - generic [ref=e363]:
+                                  - listitem:
+                                    - link "Icy Blue":
+                                      - /url: /Samsung-Smartphone-Unlocked-Res-Camera-Warranty/dp/B0FG1W85ND/ref=cs_sr_dp_loc_5?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-1
+                          - generic [ref=e369]:
+                            - generic [ref=e371]:
+                              - text: Display Size
+                              - text: 6.7 inches
+                            - generic [ref=e373]:
+                              - text: Memory
+                              - text: 256 GB
+                            - generic [ref=e375]:
+                              - text: Color
+                              - text: Jet black
+                            - generic [ref=e377]:
+                              - text: Brand
+                              - text: Samsung
+                  - listitem [ref=e378]:
+                    - generic [ref=e384]:
+                      - link [ref=e390]:
+                        - /url: /Samsung-International-SM-A165F-Factory-Unlocked/dp/B0DM1S54MZ/ref=sr_1_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-2
+                        - img [ref=e392]
+                      - generic [ref=e395]:
+                        - link "Samsung Galaxy A16 4G LTE (128GB + 4GB) International Model SM-A165F/DS Factory Unlocked, 6.7\", Dual SIM, 50MP Triple Camera (Case Bundle), Black" [ref=e397]:
+                          - /url: /Samsung-International-SM-A165F-Factory-Unlocked/dp/B0DM1S54MZ/ref=sr_1_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-2
+                          - heading "Samsung Galaxy A16 4G LTE (128GB + 4GB) International Model SM-A165F/DS Factory Unlocked, 6.7\", Dual SIM, 50MP Triple Camera (Case Bundle), Black" [level=2] [ref=e398]
+                        - generic [ref=e399]:
+                          - generic [ref=e400]:
+                            - text: "4.3"
+                            - button "4.3 out of 5 stars, rating details" [ref=e402]:
+                              - generic [ref=e404]: 4.3 out of 5 stars
+                            - link "3,496 ratings" [ref=e408]:
+                              - /url: /Samsung-International-SM-A165F-Factory-Unlocked/dp/B0DM1S54MZ/ref=sr_1_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-2#customerReviews
+                              - text: (3.4K)
+                          - generic [ref=e409]: 3K+ bought in past month
+                        - generic [ref=e410]:
+                          - generic [ref=e412]:
+                            - generic [ref=e415]:
+                              - generic [ref=e416]: Price, product page
+                              - link "$132.98" [ref=e417]:
+                                - /url: /Samsung-International-SM-A165F-Factory-Unlocked/dp/B0DM1S54MZ/ref=sr_1_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-2
+                                - generic [ref=e418]:
+                                  - generic [ref=e419]: $132.98
+                                  - generic [ref=e420]:
+                                    - text: $
+                                    - generic [ref=e421]:
+                                      - text: "132"
+                                      - generic [ref=e422]: .
+                                    - text: "98"
+                            - generic [ref=e425]:
+                              - generic [ref=e429]: FREE delivery Tue, Mar 17
+                              - generic [ref=e431]: Or fastest delivery Tomorrow, Mar 13
+                            - button "Add to cart" [ref=e445] [cursor=pointer]
+                            - generic [ref=e447]:
+                              - text: More Buying Choices
+                              - text: $128.08
+                              - link "(11 new offers)" [ref=e449]:
+                                - /url: /gp/offer-listing/B0DM1S54MZ/ref=sr_1_2_olp?rnid=85457740011&keywords=mobile+phones&dib_tag=se&dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&qid=1773308525&sr=8-2&refinements=p_123%3A46655
+                            - group "colors available" [ref=e451]:
+                              - list [ref=e452]:
+                                - generic [ref=e453]:
+                                  - listitem:
+                                    - link "Black":
+                                      - /url: /Samsung-International-SM-A165F-Factory-Unlocked/dp/B0DM1S54MZ/ref=cs_sr_dp_loc_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-2
+                                - generic [ref=e456]:
+                                  - listitem:
+                                    - link "Gray":
+                                      - /url: /Samsung-International-SM-A165F-Factory-Unlocked/dp/B0DT4T8D65/ref=cs_sr_dp_loc_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-2
+                                - generic [ref=e459]:
+                                  - listitem:
+                                    - link "Light Green":
+                                      - /url: /Samsung-International-SM-A165F-Factory-Unlocked/dp/B0DM1RCBHR/ref=cs_sr_dp_loc_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-2
+                          - generic [ref=e465]:
+                            - generic [ref=e467]:
+                              - text: Display Size
+                              - text: 6.7 inches
+                            - generic [ref=e469]:
+                              - text: Memory
+                              - text: 128 GB
+                            - generic [ref=e471]:
+                              - text: Color
+                              - text: Black
+                            - generic [ref=e473]:
+                              - text: Brand
+                              - text: Samsung
+                  - listitem [ref=e474]:
+                    - generic [ref=e480]:
+                      - link [ref=e486]:
+                        - /url: /Samsung-High-Res-Charging-Expandable-Manufacturer/dp/B0FXY18C1J/ref=sr_1_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-3
+                        - img [ref=e488]
+                      - generic [ref=e491]:
+                        - link "Samsung Galaxy A17 5G Smart Phone, 128GB, Large AMOLED, High-Res Camera, Durable Design, Super Fast Charging, Expandable Storage, Circle to Search, 2025, US 1 Yr Manufacturer Warranty, Black" [ref=e493]:
+                          - /url: /Samsung-High-Res-Charging-Expandable-Manufacturer/dp/B0FXY18C1J/ref=sr_1_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-3
+                          - heading "Samsung Galaxy A17 5G Smart Phone, 128GB, Large AMOLED, High-Res Camera, Durable Design, Super Fast Charging, Expandable Storage, Circle to Search, 2025, US 1 Yr Manufacturer Warranty, Black" [level=2] [ref=e494]
+                        - generic [ref=e495]:
+                          - generic [ref=e496]:
+                            - text: "4.1"
+                            - button "4.1 out of 5 stars, rating details" [ref=e498]:
+                              - generic [ref=e500]: 4.1 out of 5 stars
+                            - link "149 ratings" [ref=e504]:
+                              - /url: /Samsung-High-Res-Charging-Expandable-Manufacturer/dp/B0FXY18C1J/ref=sr_1_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-3#customerReviews
+                              - text: (149)
+                          - generic [ref=e505]: 1K+ bought in past month
+                        - generic [ref=e506]:
+                          - generic [ref=e508]:
+                            - generic [ref=e509]:
+                              - link "Limited time deal" [ref=e511]:
+                                - /url: /deals
+                                - generic [ref=e514]: Limited time deal
+                              - generic [ref=e516]:
+                                - generic [ref=e517]: Price, product page
+                                - 'link "$179.99 List: $199.99 List: $199.99" [ref=e518]':
+                                  - /url: /Samsung-High-Res-Charging-Expandable-Manufacturer/dp/B0FXY18C1J/ref=sr_1_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-3
+                                  - generic [ref=e519]:
+                                    - generic [ref=e520]: $179.99
+                                    - generic [ref=e521]:
+                                      - text: $
+                                      - generic [ref=e522]:
+                                        - text: "179"
+                                        - generic [ref=e523]: .
+                                      - text: "99"
+                                  - generic [ref=e524]: "List: $199.99"
+                                  - generic [ref=e525]:
+                                    - text: "List:"
+                                    - generic [ref=e526]:
+                                      - generic [ref=e527]: $199.99
+                                      - text: $199.99
+                            - generic [ref=e530]:
+                              - generic [ref=e534]: FREE delivery Tue, Mar 17
+                              - generic [ref=e536]: Or fastest delivery Tomorrow, Mar 13
+                            - button "Add to cart" [ref=e550] [cursor=pointer]
+                            - generic [ref=e552]:
+                              - text: More Buying Choices
+                              - text: $169.28
+                              - link "(2+ used & new offers)" [ref=e554]:
+                                - /url: /gp/offer-listing/B0FXY18C1J/ref=sr_1_3_olp?rnid=85457740011&keywords=mobile+phones&dib_tag=se&dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&qid=1773308525&sr=8-3&refinements=p_123%3A46655
+                            - group "colors available" [ref=e556]:
+                              - list [ref=e557]:
+                                - generic [ref=e558]:
+                                  - listitem:
+                                    - link "Black":
+                                      - /url: /Samsung-High-Res-Charging-Expandable-Manufacturer/dp/B0FXY18C1J/ref=cs_sr_dp_loc_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-3
+                                - generic [ref=e561]:
+                                  - listitem:
+                                    - link "Blue":
+                                      - /url: /Samsung-High-Res-Charging-Expandable-Manufacturer/dp/B0FXY1DZ78/ref=cs_sr_dp_loc_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-3
+                                - generic [ref=e564]:
+                                  - listitem:
+                                    - link "Gray":
+                                      - /url: /Samsung-High-Res-Charging-Expandable-Manufacturer/dp/B0G1V36T98/ref=cs_sr_dp_loc_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-3
+                          - generic [ref=e570]:
+                            - generic [ref=e572]:
+                              - text: Display Size
+                              - text: 6.7 inches
+                            - generic [ref=e574]:
+                              - text: Memory
+                              - text: 128 GB
+                            - generic [ref=e576]:
+                              - text: Color
+                              - text: Black
+                            - generic [ref=e578]:
+                              - text: Brand
+                              - text: Samsung
+                  - listitem [ref=e579]:
+                    - generic [ref=e585]:
+                      - link [ref=e591]:
+                        - /url: /Samsung-High-Res-Charging-Expandable-Manufacturer/dp/B0FXY1DZ78/ref=sr_1_4?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-4
+                        - img [ref=e593]
+                      - generic [ref=e596]:
+                        - link "Samsung Galaxy A17 5G Smart Phone, 128GB, Large AMOLED, High-Res Camera, Durable Design, Super Fast Charging, Expandable Storage, Circle to Search, 2025, US 1 Yr Manufacturer Warranty, Blue" [ref=e598]:
+                          - /url: /Samsung-High-Res-Charging-Expandable-Manufacturer/dp/B0FXY1DZ78/ref=sr_1_4?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-4
+                          - heading "Samsung Galaxy A17 5G Smart Phone, 128GB, Large AMOLED, High-Res Camera, Durable Design, Super Fast Charging, Expandable Storage, Circle to Search, 2025, US 1 Yr Manufacturer Warranty, Blue" [level=2] [ref=e599]
+                        - generic [ref=e600]:
+                          - generic [ref=e601]:
+                            - text: "4.1"
+                            - button "4.1 out of 5 stars, rating details" [ref=e603]:
+                              - generic [ref=e605]: 4.1 out of 5 stars
+                            - link "149 ratings" [ref=e609]:
+                              - /url: /Samsung-High-Res-Charging-Expandable-Manufacturer/dp/B0FXY1DZ78/ref=sr_1_4?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-4#customerReviews
+                              - text: (149)
+                          - generic [ref=e610]: 1K+ bought in past month
+                        - generic [ref=e611]:
+                          - generic [ref=e613]:
+                            - generic [ref=e614]:
+                              - link "Limited time deal" [ref=e616]:
+                                - /url: /deals
+                                - generic [ref=e619]: Limited time deal
+                              - generic [ref=e621]:
+                                - generic [ref=e622]: Price, product page
+                                - 'link "$179.99 List: $199.99 List: $199.99" [ref=e623]':
+                                  - /url: /Samsung-High-Res-Charging-Expandable-Manufacturer/dp/B0FXY1DZ78/ref=sr_1_4?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-4
+                                  - generic [ref=e624]:
+                                    - generic [ref=e625]: $179.99
+                                    - generic [ref=e626]:
+                                      - text: $
+                                      - generic [ref=e627]:
+                                        - text: "179"
+                                        - generic [ref=e628]: .
+                                      - text: "99"
+                                  - generic [ref=e629]: "List: $199.99"
+                                  - generic [ref=e630]:
+                                    - text: "List:"
+                                    - generic [ref=e631]:
+                                      - generic [ref=e632]: $199.99
+                                      - text: $199.99
+                            - generic [ref=e635]:
+                              - generic [ref=e639]: FREE delivery Tue, Mar 17
+                              - generic [ref=e641]: Or fastest delivery Sat, Mar 14
+                            - button "Add to cart" [ref=e655] [cursor=pointer]
+                            - generic [ref=e657]:
+                              - text: More Buying Choices
+                              - text: $165.59
+                              - link "(2+ used & new offers)" [ref=e659]:
+                                - /url: /gp/offer-listing/B0FXY1DZ78/ref=sr_1_4_olp?rnid=85457740011&keywords=mobile+phones&dib_tag=se&dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&qid=1773308525&sr=8-4&refinements=p_123%3A46655
+                            - group "colors available" [ref=e661]:
+                              - list [ref=e662]:
+                                - generic [ref=e663]:
+                                  - listitem:
+                                    - link "Blue":
+                                      - /url: /Samsung-High-Res-Charging-Expandable-Manufacturer/dp/B0FXY1DZ78/ref=cs_sr_dp_loc_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-4
+                                - generic [ref=e666]:
+                                  - listitem:
+                                    - link "Black":
+                                      - /url: /Samsung-High-Res-Charging-Expandable-Manufacturer/dp/B0FXY18C1J/ref=cs_sr_dp_loc_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-4
+                                - generic [ref=e669]:
+                                  - listitem:
+                                    - link "Gray":
+                                      - /url: /Samsung-High-Res-Charging-Expandable-Manufacturer/dp/B0G1V36T98/ref=cs_sr_dp_loc_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-4
+                          - generic [ref=e675]:
+                            - generic [ref=e677]:
+                              - text: Display Size
+                              - text: 6.7 inches
+                            - generic [ref=e679]:
+                              - text: Memory
+                              - text: 128 GB
+                            - generic [ref=e681]:
+                              - text: Color
+                              - text: Blue
+                            - generic [ref=e683]:
+                              - text: Brand
+                              - text: Samsung
+                  - listitem [ref=e684]:
+                    - generic [ref=e690]:
+                      - link [ref=e696]:
+                        - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F49DQKT8/ref=sr_1_5_mod_primary_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                        - img [ref=e698]
+                      - generic [ref=e701]:
+                        - link "SAMSUNG Galaxy A36 5G 2025 | 256GB, Dual SIM | 6.7\" 120Hz AMOLED, IP67 Water Resistant, Android 15 | International Model Factory Unlocked for T-Mobile & Global | 25W Fast Charger Bundle (Black)" [ref=e703]:
+                          - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F49DQKT8/ref=sr_1_5_mod_primary_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                          - heading "SAMSUNG Galaxy A36 5G 2025 | 256GB, Dual SIM | 6.7\" 120Hz AMOLED, IP67 Water Resistant, Android 15 | International Model Factory Unlocked for T-Mobile & Global | 25W Fast Charger Bundle (Black)" [level=2] [ref=e704]
+                        - generic [ref=e705]:
+                          - generic [ref=e706]:
+                            - text: "4.3"
+                            - button "4.3 out of 5 stars, rating details" [ref=e708]:
+                              - generic [ref=e710]: 4.3 out of 5 stars
+                            - link "241 ratings" [ref=e714]:
+                              - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F49DQKT8/ref=sr_1_5_mod_primary_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5#customerReviews
+                              - text: (241)
+                          - generic [ref=e715]: 500+ bought in past month
+                        - generic [ref=e716]:
+                          - generic [ref=e718]:
+                            - generic [ref=e721]:
+                              - generic [ref=e722]: Price, product page
+                              - link "$279.98" [ref=e723]:
+                                - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F49DQKT8/ref=sr_1_5_mod_primary_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                                - generic [ref=e724]:
+                                  - generic [ref=e725]: $279.98
+                                  - generic [ref=e726]:
+                                    - text: $
+                                    - generic [ref=e727]:
+                                      - text: "279"
+                                      - generic [ref=e728]: .
+                                    - text: "98"
+                            - generic [ref=e729]:
+                              - generic [ref=e731]:
+                                - generic [ref=e735]: FREE delivery Tue, Mar 17
+                                - generic [ref=e737]: Or fastest delivery Sun, Mar 15
+                              - generic "Only 1 left in stock - order soon." [ref=e739]
+                            - button "Add to cart" [ref=e753] [cursor=pointer]
+                            - generic [ref=e755]:
+                              - text: More Buying Choices
+                              - text: $249.50
+                              - link "(9+ used & new offers)" [ref=e757]:
+                                - /url: /gp/offer-listing/B0F49DQKT8/ref=sr_1_5_olp?rnid=85457740011&keywords=mobile+phones&dib_tag=se&dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&qid=1773308525&sr=8-5&refinements=p_123%3A46655
+                            - generic [ref=e759]:
+                              - separator [ref=e760]
+                              - link "Another way to buy" [ref=e761]:
+                                - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F49DQKT8/ref=sr_1_5_mod_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                              - link:
+                                - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F49DQKT8/ref=sr_1_5_mod_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                              - generic [ref=e762]:
+                                - link:
+                                  - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F49DQKT8/ref=sr_1_5_mod_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                                - generic [ref=e763]:
+                                  - link "Price, product page":
+                                    - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F49DQKT8/ref=sr_1_5_mod_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                                    - generic [ref=e764]: Price, product page
+                                  - link "$287.49" [ref=e765]:
+                                    - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F49DQKT8/ref=sr_1_5_mod_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                                    - generic [ref=e766]:
+                                      - generic [ref=e767]: $287.49
+                                      - generic [ref=e768]:
+                                        - text: $
+                                        - generic [ref=e769]:
+                                          - text: "287"
+                                          - generic [ref=e770]: .
+                                        - text: "49"
+                              - generic [ref=e772]:
+                                - generic [ref=e776]: FREE delivery Tue, Mar 17
+                                - generic [ref=e778]: Or fastest delivery Tomorrow, Mar 13
+                            - group "colors available" [ref=e780]:
+                              - list [ref=e781]:
+                                - generic [ref=e782]:
+                                  - listitem:
+                                    - link "Awesome Black":
+                                      - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F49DQKT8/ref=cs_sr_dp_loc_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                                - generic [ref=e785]:
+                                  - listitem:
+                                    - link "Awesome Lavender":
+                                      - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F49DVV9T/ref=cs_sr_dp_loc_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                                - generic [ref=e788]:
+                                  - listitem:
+                                    - link "Awesome Lime":
+                                      - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F498NWDF/ref=cs_sr_dp_loc_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                                - generic [ref=e791]:
+                                  - listitem:
+                                    - link "Awesome White":
+                                      - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F499JKLT/ref=cs_sr_dp_loc_4?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-5
+                          - generic [ref=e797]:
+                            - generic [ref=e799]:
+                              - text: Display Size
+                              - text: 6.7 inches
+                            - generic [ref=e801]:
+                              - text: Memory
+                              - text: 256 GB
+                            - generic [ref=e803]:
+                              - text: Color
+                              - text: Awesome Black
+                            - generic [ref=e805]:
+                              - text: Brand
+                              - text: Samsung
+                  - listitem [ref=e806]:
+                    - generic [ref=e812]:
+                      - link [ref=e818]:
+                        - /url: /SAMSUNG-Resistant-Unlocked-International-DS/dp/B0DNRGQRB4/ref=sr_1_6?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-6
+                        - img [ref=e820]
+                      - generic [ref=e823]:
+                        - link "Samsung Galaxy A16 4G Dual SIM (128GB, 2025) 6.7\" 90Hz AMOLED, Splash Resistant, 8Core, 50MP Camera (Factory Unlocked International Model for GSM, Global) A165M/DS (25W Fast Charger Bundle, Grey)" [ref=e825]:
+                          - /url: /SAMSUNG-Resistant-Unlocked-International-DS/dp/B0DNRGQRB4/ref=sr_1_6?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-6
+                          - heading "Samsung Galaxy A16 4G Dual SIM (128GB, 2025) 6.7\" 90Hz AMOLED, Splash Resistant, 8Core, 50MP Camera (Factory Unlocked International Model for GSM, Global) A165M/DS (25W Fast Charger Bundle, Grey)" [level=2] [ref=e826]
+                        - generic [ref=e827]:
+                          - generic [ref=e828]:
+                            - text: "4.3"
+                            - button "4.3 out of 5 stars, rating details" [ref=e830]:
+                              - generic [ref=e832]: 4.3 out of 5 stars
+                            - link "1,901 ratings" [ref=e836]:
+                              - /url: /SAMSUNG-Resistant-Unlocked-International-DS/dp/B0DNRGQRB4/ref=sr_1_6?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-6#customerReviews
+                              - text: (1.9K)
+                          - generic [ref=e837]: 500+ bought in past month
+                        - generic [ref=e838]:
+                          - generic [ref=e840]:
+                            - generic [ref=e843]:
+                              - generic [ref=e844]: Price, product page
+                              - link "$129.67" [ref=e845]:
+                                - /url: /SAMSUNG-Resistant-Unlocked-International-DS/dp/B0DNRGQRB4/ref=sr_1_6?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-6
+                                - generic [ref=e846]:
+                                  - generic [ref=e847]: $129.67
+                                  - generic [ref=e848]:
+                                    - text: $
+                                    - generic [ref=e849]:
+                                      - text: "129"
+                                      - generic [ref=e850]: .
+                                    - text: "67"
+                            - generic [ref=e853]:
+                              - generic [ref=e857]: FREE delivery Tue, Mar 17
+                              - generic [ref=e859]: Or fastest delivery Tomorrow, Mar 13
+                            - button "Add to cart" [ref=e873] [cursor=pointer]
+                            - generic [ref=e875]:
+                              - text: More Buying Choices
+                              - text: $128.87
+                              - link "(9 new offers)" [ref=e877]:
+                                - /url: /gp/offer-listing/B0DNRGQRB4/ref=sr_1_6_olp?rnid=85457740011&keywords=mobile+phones&dib_tag=se&dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&qid=1773308525&sr=8-6&refinements=p_123%3A46655
+                            - group "colors available" [ref=e879]:
+                              - list [ref=e880]:
+                                - generic [ref=e881]:
+                                  - listitem:
+                                    - link "Gray":
+                                      - /url: /SAMSUNG-Resistant-Unlocked-International-DS/dp/B0DNRGQRB4/ref=cs_sr_dp_loc_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-6
+                                - generic [ref=e884]:
+                                  - listitem:
+                                    - link "Black":
+                                      - /url: /SAMSUNG-Resistant-Unlocked-International-DS/dp/B0DNRFGBQ4/ref=cs_sr_dp_loc_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-6
+                                - generic [ref=e887]:
+                                  - listitem:
+                                    - link "Light Green":
+                                      - /url: /SAMSUNG-Resistant-Unlocked-International-DS/dp/B0DNRD4QVQ/ref=cs_sr_dp_loc_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-6
+                          - generic [ref=e893]:
+                            - generic [ref=e895]:
+                              - text: Display Size
+                              - text: 6.7 inches
+                            - generic [ref=e897]:
+                              - text: Memory
+                              - text: 128.0 GB
+                            - generic [ref=e899]:
+                              - text: Color
+                              - text: Gray
+                            - generic [ref=e901]:
+                              - text: Brand
+                              - text: Samsung
+                  - listitem [ref=e902]:
+                    - generic [ref=e908]:
+                      - link [ref=e914]:
+                        - /url: /SAMSUNG-Resistant-Unlocked-International-DS/dp/B0DNRFGBQ4/ref=sr_1_7?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-7
+                        - img [ref=e916]
+                      - generic [ref=e919]:
+                        - link "SAMSUNG Galaxy A16 4G Dual SIM (128GB, 2025) 6.7\" 90Hz AMOLED, Splash Resistant, 8Core, 50MP Camera (Factory Unlocked International Model for GSM, Global) A165M/DS (25W Fast Charger Bundle, Black)" [ref=e921]:
+                          - /url: /SAMSUNG-Resistant-Unlocked-International-DS/dp/B0DNRFGBQ4/ref=sr_1_7?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-7
+                          - heading "SAMSUNG Galaxy A16 4G Dual SIM (128GB, 2025) 6.7\" 90Hz AMOLED, Splash Resistant, 8Core, 50MP Camera (Factory Unlocked International Model for GSM, Global) A165M/DS (25W Fast Charger Bundle, Black)" [level=2] [ref=e922]
+                        - generic [ref=e923]:
+                          - generic [ref=e924]:
+                            - text: "4.3"
+                            - button "4.3 out of 5 stars, rating details" [ref=e926]:
+                              - generic [ref=e928]: 4.3 out of 5 stars
+                            - link "1,901 ratings" [ref=e932]:
+                              - /url: /SAMSUNG-Resistant-Unlocked-International-DS/dp/B0DNRFGBQ4/ref=sr_1_7?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-7#customerReviews
+                              - text: (1.9K)
+                          - generic [ref=e933]: 1K+ bought in past month
+                        - generic [ref=e934]:
+                          - generic [ref=e936]:
+                            - generic [ref=e939]:
+                              - generic [ref=e940]: Price, product page
+                              - link "$129.99" [ref=e941]:
+                                - /url: /SAMSUNG-Resistant-Unlocked-International-DS/dp/B0DNRFGBQ4/ref=sr_1_7?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-7
+                                - generic [ref=e942]:
+                                  - generic [ref=e943]: $129.99
+                                  - generic [ref=e944]:
+                                    - text: $
+                                    - generic [ref=e945]:
+                                      - text: "129"
+                                      - generic [ref=e946]: .
+                                    - text: "99"
+                            - generic [ref=e949]:
+                              - generic [ref=e953]: FREE delivery Tue, Mar 17
+                              - generic [ref=e955]: Or fastest delivery Tomorrow, Mar 13
+                            - button "Add to cart" [ref=e969] [cursor=pointer]
+                            - generic [ref=e971]:
+                              - text: More Buying Choices
+                              - text: $114.99
+                              - link "(14+ used & new offers)" [ref=e973]:
+                                - /url: /gp/offer-listing/B0DNRFGBQ4/ref=sr_1_7_olp?rnid=85457740011&keywords=mobile+phones&dib_tag=se&dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&qid=1773308525&sr=8-7&refinements=p_123%3A46655
+                            - group "colors available" [ref=e975]:
+                              - list [ref=e976]:
+                                - generic [ref=e977]:
+                                  - listitem:
+                                    - link "Black":
+                                      - /url: /SAMSUNG-Resistant-Unlocked-International-DS/dp/B0DNRFGBQ4/ref=cs_sr_dp_loc_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-7
+                                - generic [ref=e980]:
+                                  - listitem:
+                                    - link "Gray":
+                                      - /url: /SAMSUNG-Resistant-Unlocked-International-DS/dp/B0DNRGQRB4/ref=cs_sr_dp_loc_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-7
+                                - generic [ref=e983]:
+                                  - listitem:
+                                    - link "Light Green":
+                                      - /url: /SAMSUNG-Resistant-Unlocked-International-DS/dp/B0DNRD4QVQ/ref=cs_sr_dp_loc_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-7
+                          - generic [ref=e989]:
+                            - generic [ref=e991]:
+                              - text: Display Size
+                              - text: 6.7 inches
+                            - generic [ref=e993]:
+                              - text: Memory
+                              - text: 128.0 GB
+                            - generic [ref=e995]:
+                              - text: Color
+                              - text: Black
+                            - generic [ref=e997]:
+                              - text: Brand
+                              - text: Samsung
+                  - listitem [ref=e998]:
+                    - generic [ref=e1004]:
+                      - link [ref=e1010]:
+                        - /url: /Samsung-A36-Smartphone-Connectivity-Performance/dp/B0DXHKH86B/ref=sr_1_8?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-8
+                        - img [ref=e1012]
+                      - generic [ref=e1015]:
+                        - link "Samsung Galaxy A36 5G A Series, 128GB Unlocked Android Smartphone, AMOLED Display, Rugged Design, 5G Connectivity, Affordable Performance, US Version, 2025, US 1 Yr Warranty, Awesome Lavender" [ref=e1017]:
+                          - /url: /Samsung-A36-Smartphone-Connectivity-Performance/dp/B0DXHKH86B/ref=sr_1_8?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-8
+                          - heading "Samsung Galaxy A36 5G A Series, 128GB Unlocked Android Smartphone, AMOLED Display, Rugged Design, 5G Connectivity, Affordable Performance, US Version, 2025, US 1 Yr Warranty, Awesome Lavender" [level=2] [ref=e1018]
+                        - generic [ref=e1021]:
+                          - generic [ref=e1022]: "Options:"
+                          - 'link "Options: 2 sizes" [ref=e1023]':
+                            - /url: /Samsung-A36-Smartphone-Connectivity-Performance/dp/B0DXHKH86B/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-8
+                            - generic [ref=e1024]:
+                              - generic [ref=e1025]: 2 sizes
+                              - generic [ref=e1026]: 2 sizes
+                        - generic [ref=e1027]:
+                          - generic [ref=e1028]:
+                            - text: "4.4"
+                            - button "4.4 out of 5 stars, rating details" [ref=e1030]:
+                              - generic [ref=e1032]: 4.4 out of 5 stars
+                            - link "638 ratings" [ref=e1036]:
+                              - /url: /Samsung-A36-Smartphone-Connectivity-Performance/dp/B0DXHKH86B/ref=sr_1_8?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-8#customerReviews
+                              - text: (638)
+                          - generic [ref=e1037]: 200+ bought in past month
+                        - generic [ref=e1038]:
+                          - generic [ref=e1040]:
+                            - generic [ref=e1041]:
+                              - link "Limited time deal" [ref=e1043]:
+                                - /url: /deals
+                                - generic [ref=e1046]: Limited time deal
+                              - generic [ref=e1048]:
+                                - generic [ref=e1049]: Price, product page
+                                - 'link "$349.99 List: $399.99 List: $399.99" [ref=e1050]':
+                                  - /url: /Samsung-A36-Smartphone-Connectivity-Performance/dp/B0DXHKH86B/ref=sr_1_8?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-8
+                                  - generic [ref=e1051]:
+                                    - generic [ref=e1052]: $349.99
+                                    - generic [ref=e1053]:
+                                      - text: $
+                                      - generic [ref=e1054]:
+                                        - text: "349"
+                                        - generic [ref=e1055]: .
+                                      - text: "99"
+                                  - generic [ref=e1056]: "List: $399.99"
+                                  - generic [ref=e1057]:
+                                    - text: "List:"
+                                    - generic [ref=e1058]:
+                                      - generic [ref=e1059]: $399.99
+                                      - text: $399.99
+                            - generic [ref=e1062]:
+                              - generic [ref=e1066]: FREE delivery Tue, Mar 17
+                              - generic [ref=e1068]: Or fastest delivery Tomorrow, Mar 13
+                            - button "Add to cart" [ref=e1082] [cursor=pointer]
+                            - generic [ref=e1084]:
+                              - text: More Buying Choices
+                              - text: $276.49
+                              - link "(2+ used & new offers)" [ref=e1086]:
+                                - /url: /gp/offer-listing/B0DXHKH86B/ref=sr_1_8_olp?rnid=85457740011&keywords=mobile+phones&dib_tag=se&dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&qid=1773308525&sr=8-8&refinements=p_123%3A46655
+                            - group "colors available" [ref=e1088]:
+                              - list [ref=e1089]:
+                                - generic [ref=e1090]:
+                                  - listitem:
+                                    - link "Awesome Lavender":
+                                      - /url: /Samsung-A36-Smartphone-Connectivity-Performance/dp/B0DXHKH86B/ref=cs_sr_dp_loc_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-8
+                                - generic [ref=e1093]:
+                                  - listitem:
+                                    - link "Awesome Black":
+                                      - /url: /Samsung-A36-Smartphone-Connectivity-Performance/dp/B0DXHPNPYX/ref=cs_sr_dp_loc_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-8
+                          - generic [ref=e1099]:
+                            - generic [ref=e1101]:
+                              - text: Display Size
+                              - text: 6.6 inches
+                            - generic [ref=e1103]:
+                              - text: Memory
+                              - text: 128 GB
+                            - generic [ref=e1105]:
+                              - text: Color
+                              - text: Awesome Lavender
+                            - generic [ref=e1107]:
+                              - text: Brand
+                              - text: Samsung
+                  - listitem [ref=e1108]:
+                    - generic [ref=e1114]:
+                      - link [ref=e1120]:
+                        - /url: /SAMSUNG-International-SM-A165F-Factory-Unlocked/dp/B0DM1RCBHR/ref=sr_1_9?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-9
+                        - img [ref=e1122]
+                      - generic [ref=e1125]:
+                        - link "SAMSUNG Galaxy A16 4G LTE (128GB + 4GB) International Model SM-A165F/DS Factory Unlocked 6.7\" Dual Sim 50MP Dual Cam (Case Bundle) (Light Green)" [ref=e1127]:
+                          - /url: /SAMSUNG-International-SM-A165F-Factory-Unlocked/dp/B0DM1RCBHR/ref=sr_1_9?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-9
+                          - heading "SAMSUNG Galaxy A16 4G LTE (128GB + 4GB) International Model SM-A165F/DS Factory Unlocked 6.7\" Dual Sim 50MP Dual Cam (Case Bundle) (Light Green)" [level=2] [ref=e1128]
+                        - generic [ref=e1129]:
+                          - generic [ref=e1130]:
+                            - text: "4.3"
+                            - button "4.3 out of 5 stars, rating details" [ref=e1132]:
+                              - generic [ref=e1134]: 4.3 out of 5 stars
+                            - link "3,496 ratings" [ref=e1138]:
+                              - /url: /SAMSUNG-International-SM-A165F-Factory-Unlocked/dp/B0DM1RCBHR/ref=sr_1_9?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-9#customerReviews
+                              - text: (3.4K)
+                          - generic [ref=e1139]: 1K+ bought in past month
+                        - generic [ref=e1140]:
+                          - generic [ref=e1142]:
+                            - generic [ref=e1145]:
+                              - generic [ref=e1146]: Price, product page
+                              - link "$132.88" [ref=e1147]:
+                                - /url: /SAMSUNG-International-SM-A165F-Factory-Unlocked/dp/B0DM1RCBHR/ref=sr_1_9?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-9
+                                - generic [ref=e1148]:
+                                  - generic [ref=e1149]: $132.88
+                                  - generic [ref=e1150]:
+                                    - text: $
+                                    - generic [ref=e1151]:
+                                      - text: "132"
+                                      - generic [ref=e1152]: .
+                                    - text: "88"
+                            - generic [ref=e1155]:
+                              - generic [ref=e1159]: FREE delivery Tue, Mar 17
+                              - generic [ref=e1161]: Or fastest delivery Tomorrow, Mar 13
+                            - button "Add to cart" [ref=e1175] [cursor=pointer]
+                            - generic [ref=e1177]:
+                              - text: More Buying Choices
+                              - text: $115.00
+                              - link "(8+ used & new offers)" [ref=e1179]:
+                                - /url: /gp/offer-listing/B0DM1RCBHR/ref=sr_1_9_olp?rnid=85457740011&keywords=mobile+phones&dib_tag=se&dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&qid=1773308525&sr=8-9&refinements=p_123%3A46655
+                            - group "colors available" [ref=e1181]:
+                              - list [ref=e1182]:
+                                - generic [ref=e1183]:
+                                  - listitem:
+                                    - link "Light Green":
+                                      - /url: /SAMSUNG-International-SM-A165F-Factory-Unlocked/dp/B0DM1RCBHR/ref=cs_sr_dp_loc_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-9
+                                - generic [ref=e1186]:
+                                  - listitem:
+                                    - link "Black":
+                                      - /url: /SAMSUNG-International-SM-A165F-Factory-Unlocked/dp/B0DM1S54MZ/ref=cs_sr_dp_loc_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-9
+                                - generic [ref=e1189]:
+                                  - listitem:
+                                    - link "Gray":
+                                      - /url: /SAMSUNG-International-SM-A165F-Factory-Unlocked/dp/B0DT4T8D65/ref=cs_sr_dp_loc_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-9
+                          - generic [ref=e1195]:
+                            - generic [ref=e1197]:
+                              - text: Display Size
+                              - text: 6.7 inches
+                            - generic [ref=e1199]:
+                              - text: Memory
+                              - text: 128 GB
+                            - generic [ref=e1201]:
+                              - text: Color
+                              - text: Light Green
+                            - generic [ref=e1203]:
+                              - text: Brand
+                              - text: Samsung
+                  - listitem [ref=e1204]:
+                    - generic [ref=e1210]:
+                      - link [ref=e1216]:
+                        - /url: /Samsung-Galaxy-Unlocked-Silver-Renewed/dp/B0DPRCHL81/ref=sr_1_10?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-10
+                        - img [ref=e1218]
+                      - generic [ref=e1221]:
+                        - link "Samsung Galaxy Z Fold 6 AI Cell Phone, 256GB Unlocked Silver Shadow (Renewed)" [ref=e1223]:
+                          - /url: /Samsung-Galaxy-Unlocked-Silver-Renewed/dp/B0DPRCHL81/ref=sr_1_10?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-10
+                          - heading "Samsung Galaxy Z Fold 6 AI Cell Phone, 256GB Unlocked Silver Shadow (Renewed)" [level=2] [ref=e1224]
+                        - generic [ref=e1227]:
+                          - generic [ref=e1228]: "Options:"
+                          - 'link "Options: 2 sizes" [ref=e1229]':
+                            - /url: /Samsung-Galaxy-Unlocked-Silver-Renewed/dp/B0DPRCHL81/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-10
+                            - generic [ref=e1230]:
+                              - generic [ref=e1231]: 2 sizes
+                              - generic [ref=e1232]: 2 sizes
+                        - generic [ref=e1233]:
+                          - generic [ref=e1234]:
+                            - text: "4.3"
+                            - button "4.3 out of 5 stars, rating details" [ref=e1236]:
+                              - generic [ref=e1238]: 4.3 out of 5 stars
+                            - link "272 ratings" [ref=e1242]:
+                              - /url: /Samsung-Galaxy-Unlocked-Silver-Renewed/dp/B0DPRCHL81/ref=sr_1_10?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-10#customerReviews
+                              - text: (272)
+                          - generic [ref=e1243]: 400+ bought in past month
+                        - generic [ref=e1244]:
+                          - generic [ref=e1246]:
+                            - generic [ref=e1249]:
+                              - generic [ref=e1250]: Price, product page
+                              - 'link "$609.97 New Price: $1,899.99 New Price: $1,899.99" [ref=e1251]':
+                                - /url: /Samsung-Galaxy-Unlocked-Silver-Renewed/dp/B0DPRCHL81/ref=sr_1_10?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-10
+                                - generic [ref=e1252]:
+                                  - generic [ref=e1253]: $609.97
+                                  - generic [ref=e1254]:
+                                    - text: $
+                                    - generic [ref=e1255]:
+                                      - text: "609"
+                                      - generic [ref=e1256]: .
+                                    - text: "97"
+                                - generic [ref=e1257]: "New Price: $1,899.99"
+                                - generic [ref=e1258]:
+                                  - text: "New Price:"
+                                  - generic [ref=e1259]:
+                                    - generic [ref=e1260]: $1,899.99
+                                    - text: $1,899.99
+                            - generic [ref=e1267]: FREE delivery Tomorrow, Mar 13
+                            - link "See options" [ref=e1273]:
+                              - /url: /Samsung-Galaxy-Unlocked-Silver-Renewed/dp/B0DPRCHL81/ref=sr_1_10_so_CELLULAR_PHONE?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-10
+                            - generic [ref=e1275]:
+                              - text: More Buying Choices
+                              - text: $561.99
+                              - link "(17+ used & new offers)" [ref=e1277]:
+                                - /url: /gp/offer-listing/B0DPRCHL81/ref=sr_1_10_olp?rnid=85457740011&keywords=mobile+phones&dib_tag=se&dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&qid=1773308525&sr=8-10&refinements=p_123%3A46655
+                            - group "colors available" [ref=e1279]:
+                              - list [ref=e1280]:
+                                - generic [ref=e1281]:
+                                  - listitem:
+                                    - link "Silver Shadow":
+                                      - /url: /Samsung-Galaxy-Unlocked-Silver-Renewed/dp/B0DPRCHL81/ref=cs_sr_dp_loc_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-10
+                                - generic [ref=e1284]:
+                                  - listitem:
+                                    - link "Navy":
+                                      - /url: /Samsung-Galaxy-Unlocked-Silver-Renewed/dp/B0DHYPJW67/ref=cs_sr_dp_loc_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-10
+                                - generic [ref=e1287]:
+                                  - listitem:
+                                    - link "Pink":
+                                      - /url: /Samsung-Galaxy-Unlocked-Silver-Renewed/dp/B0DHYQFJL1/ref=cs_sr_dp_loc_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-10
+                          - generic [ref=e1293]:
+                            - generic [ref=e1295]:
+                              - text: Display Size
+                              - text: 7.6 inches
+                            - generic [ref=e1297]:
+                              - text: Memory
+                              - text: 256 GB
+                            - generic [ref=e1299]:
+                              - text: Color
+                              - text: Silver Shadow
+                            - generic [ref=e1301]:
+                              - text: Brand
+                              - text: Samsung
+                  - listitem [ref=e1302]:
+                    - generic [ref=e1308]:
+                      - link [ref=e1314]:
+                        - /url: /Galaxy-Unlocked-Smartphone-Intuitive-Warranty/dp/B09GBLFSB2/ref=sr_1_11?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-11
+                        - img [ref=e1316]
+                      - generic [ref=e1319]:
+                        - link "Samsung Galaxy Z Flip 3 5G, US Version, 128GB, Phantom Black - Unlocked (Renewed)" [ref=e1321]:
+                          - /url: /Galaxy-Unlocked-Smartphone-Intuitive-Warranty/dp/B09GBLFSB2/ref=sr_1_11?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-11
+                          - heading "Samsung Galaxy Z Flip 3 5G, US Version, 128GB, Phantom Black - Unlocked (Renewed)" [level=2] [ref=e1322]
+                        - generic [ref=e1325]:
+                          - generic [ref=e1326]: "Options:"
+                          - 'link "Options: 2 sizes" [ref=e1327]':
+                            - /url: /Galaxy-Unlocked-Smartphone-Intuitive-Warranty/dp/B09GBLFSB2/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-11
+                            - generic [ref=e1328]:
+                              - generic [ref=e1329]: 2 sizes
+                              - generic [ref=e1330]: 2 sizes
+                        - generic [ref=e1331]:
+                          - generic [ref=e1332]:
+                            - text: "3.9"
+                            - button "3.9 out of 5 stars, rating details" [ref=e1334]:
+                              - generic [ref=e1336]: 3.9 out of 5 stars
+                            - link "5,583 ratings" [ref=e1340]:
+                              - /url: /Galaxy-Unlocked-Smartphone-Intuitive-Warranty/dp/B09GBLFSB2/ref=sr_1_11?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-11#customerReviews
+                              - text: (5.5K)
+                          - generic [ref=e1341]: 200+ bought in past month
+                        - generic [ref=e1342]:
+                          - generic [ref=e1344]:
+                            - generic [ref=e1347]:
+                              - generic [ref=e1348]: Price, product page
+                              - link "$207.20" [ref=e1349]:
+                                - /url: /Galaxy-Unlocked-Smartphone-Intuitive-Warranty/dp/B09GBLFSB2/ref=sr_1_11?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-11
+                                - generic [ref=e1350]:
+                                  - generic [ref=e1351]: $207.20
+                                  - generic [ref=e1352]:
+                                    - text: $
+                                    - generic [ref=e1353]:
+                                      - text: "207"
+                                      - generic [ref=e1354]: .
+                                    - text: "20"
+                            - generic [ref=e1357]:
+                              - generic [ref=e1361]: FREE delivery Tue, Mar 17
+                              - generic [ref=e1363]: Or fastest delivery Tomorrow, Mar 13
+                            - link "See options" [ref=e1369]:
+                              - /url: /Galaxy-Unlocked-Smartphone-Intuitive-Warranty/dp/B09GBLFSB2/ref=sr_1_11_so_CELLULAR_PHONE?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-11
+                            - generic [ref=e1371]:
+                              - text: More Buying Choices
+                              - text: $195.87
+                              - link "(9 used & new offers)" [ref=e1373]:
+                                - /url: /gp/offer-listing/B09GBLFSB2/ref=sr_1_11_olp?rnid=85457740011&keywords=mobile+phones&dib_tag=se&dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&qid=1773308525&sr=8-11&refinements=p_123%3A46655
+                            - group "colors available" [ref=e1375]:
+                              - list [ref=e1376]:
+                                - generic [ref=e1377]:
+                                  - listitem:
+                                    - link "Phantom Black":
+                                      - /url: /Galaxy-Unlocked-Smartphone-Intuitive-Warranty/dp/B09GBLFSB2/ref=cs_sr_dp_loc_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-11
+                                - generic [ref=e1380]:
+                                  - listitem:
+                                    - link "Cream":
+                                      - /url: /Galaxy-Unlocked-Smartphone-Intuitive-Warranty/dp/B0BHL3XJK5/ref=cs_sr_dp_loc_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-11
+                                - generic [ref=e1383]:
+                                  - listitem:
+                                    - link "Green":
+                                      - /url: /Galaxy-Unlocked-Smartphone-Intuitive-Warranty/dp/B0BHKV65TG/ref=cs_sr_dp_loc_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-11
+                                - generic [ref=e1386]:
+                                  - listitem:
+                                    - link "Lavender":
+                                      - /url: /Galaxy-Unlocked-Smartphone-Intuitive-Warranty/dp/B0BHL97CPB/ref=cs_sr_dp_loc_4?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-11
+                                - generic [ref=e1389]:
+                                  - listitem:
+                                    - link "Black":
+                                      - /url: /Galaxy-Unlocked-Smartphone-Intuitive-Warranty/dp/B09WJ1MSVV/ref=cs_sr_dp_loc_5?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-11
+                                - generic [ref=e1392]:
+                                  - listitem:
+                                    - link "White":
+                                      - /url: /Galaxy-Unlocked-Smartphone-Intuitive-Warranty/dp/B09TPYLSZT/ref=cs_sr_dp_loc_6?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-11
+                          - generic [ref=e1398]:
+                            - generic [ref=e1400]:
+                              - text: Display Size
+                              - text: 6.7 inches
+                            - generic [ref=e1402]:
+                              - text: Memory
+                              - text: 128 GB
+                            - generic [ref=e1404]:
+                              - text: Color
+                              - text: Phantom Black
+                            - generic [ref=e1406]:
+                              - text: Brand
+                              - text: Samsung
+                  - listitem [ref=e1407]:
+                    - generic [ref=e1413]:
+                      - link [ref=e1419]:
+                        - /url: /SAMSUNG-Version-SM-A065M-DS-Unlocked/dp/B0DNLLMVBX/ref=sr_1_12?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-12
+                        - img [ref=e1421]
+                      - generic [ref=e1424]:
+                        - link "Samsung Galaxy A06 4G LTE (64GB + 4GB) Latin Version SM-A065M/DS Factory Unlocked 6.7\" Dual Sim 50MP Dual Cam (Case Bundle) - (Black)" [ref=e1426]:
+                          - /url: /SAMSUNG-Version-SM-A065M-DS-Unlocked/dp/B0DNLLMVBX/ref=sr_1_12?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-12
+                          - heading "Samsung Galaxy A06 4G LTE (64GB + 4GB) Latin Version SM-A065M/DS Factory Unlocked 6.7\" Dual Sim 50MP Dual Cam (Case Bundle) - (Black)" [level=2] [ref=e1427]
+                        - generic [ref=e1428]:
+                          - generic [ref=e1429]:
+                            - text: "4.7"
+                            - button "4.7 out of 5 stars, rating details" [ref=e1431]:
+                              - generic [ref=e1433]: 4.7 out of 5 stars
+                            - link "117 ratings" [ref=e1437]:
+                              - /url: /SAMSUNG-Version-SM-A065M-DS-Unlocked/dp/B0DNLLMVBX/ref=sr_1_12?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-12#customerReviews
+                              - text: (117)
+                          - generic [ref=e1438]: 300+ bought in past month
+                        - generic [ref=e1439]:
+                          - generic [ref=e1441]:
+                            - generic [ref=e1444]:
+                              - generic [ref=e1445]: Price, product page
+                              - link "$94.70" [ref=e1446]:
+                                - /url: /SAMSUNG-Version-SM-A065M-DS-Unlocked/dp/B0DNLLMVBX/ref=sr_1_12?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-12
+                                - generic [ref=e1447]:
+                                  - generic [ref=e1448]: $94.70
+                                  - generic [ref=e1449]:
+                                    - text: $
+                                    - generic [ref=e1450]:
+                                      - text: "94"
+                                      - generic [ref=e1451]: .
+                                    - text: "70"
+                            - generic [ref=e1454]:
+                              - generic [ref=e1458]: FREE delivery Tue, Mar 17
+                              - generic [ref=e1460]: Or fastest delivery Tomorrow, Mar 13
+                            - button "Add to cart" [ref=e1474] [cursor=pointer]
+                            - generic [ref=e1476]:
+                              - text: More Buying Choices
+                              - text: $94.60
+                              - link "(6 new offers)" [ref=e1478]:
+                                - /url: /gp/offer-listing/B0DNLLMVBX/ref=sr_1_12_olp?rnid=85457740011&keywords=mobile+phones&dib_tag=se&dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&qid=1773308525&sr=8-12&refinements=p_123%3A46655
+                            - group "colors available" [ref=e1480]:
+                              - list [ref=e1481]:
+                                - generic [ref=e1482]:
+                                  - listitem:
+                                    - link "Black":
+                                      - /url: /SAMSUNG-Version-SM-A065M-DS-Unlocked/dp/B0DNLLMVBX/ref=cs_sr_dp_loc_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-12
+                                - generic [ref=e1485]:
+                                  - listitem:
+                                    - link "Light Blue":
+                                      - /url: /SAMSUNG-Version-SM-A065M-DS-Unlocked/dp/B0DSWT17NG/ref=cs_sr_dp_loc_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-12
+                                - generic [ref=e1488]:
+                                  - listitem:
+                                    - link "Light Green":
+                                      - /url: /SAMSUNG-Version-SM-A065M-DS-Unlocked/dp/B0DNLS8GW7/ref=cs_sr_dp_loc_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-12
+                          - generic [ref=e1494]:
+                            - generic [ref=e1496]:
+                              - text: Display Size
+                              - text: 6.7 inches
+                            - generic [ref=e1498]:
+                              - text: Memory
+                              - text: 64 GB
+                            - generic [ref=e1500]:
+                              - text: Color
+                              - text: Black
+                            - generic [ref=e1502]:
+                              - text: Brand
+                              - text: Samsung
+                  - listitem [ref=e1503]:
+                    - generic [ref=e1509]:
+                      - link [ref=e1515]:
+                        - /url: /Samsung-Unlocked-Smartphone-Expandable-Infinite/dp/B09SM24S8C/ref=sr_1_13?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-13
+                        - img [ref=e1517]
+                      - generic [ref=e1520]:
+                        - link "Samsung Galaxy A03s Cell Phone, AT&T GSM Unlocked Android Smartphone, 32GB, Long Lasting Battery, Expandable Storage, 3 Camera Lenses, Infinite Display - Black (Renewed)" [ref=e1522]:
+                          - /url: /Samsung-Unlocked-Smartphone-Expandable-Infinite/dp/B09SM24S8C/ref=sr_1_13?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-13
+                          - heading "Samsung Galaxy A03s Cell Phone, AT&T GSM Unlocked Android Smartphone, 32GB, Long Lasting Battery, Expandable Storage, 3 Camera Lenses, Infinite Display - Black (Renewed)" [level=2] [ref=e1523]
+                        - generic [ref=e1524]:
+                          - generic [ref=e1525]:
+                            - text: "4.0"
+                            - button "4.0 out of 5 stars, rating details" [ref=e1527]:
+                              - generic [ref=e1529]: 4.0 out of 5 stars
+                            - link "1,871 ratings" [ref=e1533]:
+                              - /url: /Samsung-Unlocked-Smartphone-Expandable-Infinite/dp/B09SM24S8C/ref=sr_1_13?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-13#customerReviews
+                              - text: (1.8K)
+                          - generic [ref=e1534]: 500+ bought in past month
+                        - generic [ref=e1535]:
+                          - generic [ref=e1537]:
+                            - generic [ref=e1540]:
+                              - generic [ref=e1541]: Price, product page
+                              - link "$71.99" [ref=e1542]:
+                                - /url: /Samsung-Unlocked-Smartphone-Expandable-Infinite/dp/B09SM24S8C/ref=sr_1_13?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-13
+                                - generic [ref=e1543]:
+                                  - generic [ref=e1544]: $71.99
+                                  - generic [ref=e1545]:
+                                    - text: $
+                                    - generic [ref=e1546]:
+                                      - text: "71"
+                                      - generic [ref=e1547]: .
+                                    - text: "99"
+                            - generic [ref=e1550]:
+                              - generic [ref=e1554]: FREE delivery Tue, Mar 17
+                              - generic [ref=e1556]: Or fastest delivery Tomorrow, Mar 13
+                            - link "See options" [ref=e1562]:
+                              - /url: /Samsung-Unlocked-Smartphone-Expandable-Infinite/dp/B09SM24S8C/ref=sr_1_13_so_CELLULAR_PHONE?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-13
+                            - generic [ref=e1564]:
+                              - text: More Buying Choices
+                              - text: $69.27
+                              - link "(12 new offers)" [ref=e1566]:
+                                - /url: /gp/offer-listing/B09SM24S8C/ref=sr_1_13_olp?rnid=85457740011&keywords=mobile+phones&dib_tag=se&dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&qid=1773308525&sr=8-13&refinements=p_123%3A46655
+                            - group "colors available" [ref=e1568]:
+                              - list [ref=e1569]:
+                                - generic [ref=e1570]:
+                                  - listitem:
+                                    - link "Black":
+                                      - /url: /Samsung-Unlocked-Smartphone-Expandable-Infinite/dp/B09SM24S8C/ref=cs_sr_dp_loc_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-13
+                                - generic [ref=e1573]:
+                                  - listitem:
+                                    - link "Blue":
+                                      - /url: /Samsung-Unlocked-Smartphone-Expandable-Infinite/dp/B09VXCQGNP/ref=cs_sr_dp_loc_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-13
+                          - generic [ref=e1579]:
+                            - generic [ref=e1581]:
+                              - text: Display Size
+                              - text: 6.5 inches
+                            - generic [ref=e1583]:
+                              - text: Memory
+                              - text: 32 GB
+                            - generic [ref=e1585]:
+                              - text: Color
+                              - text: Black
+                            - generic [ref=e1587]:
+                              - text: Brand
+                              - text: Samsung
+                  - listitem [ref=e1588]:
+                    - generic [ref=e1594]:
+                      - link [ref=e1600]:
+                        - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F29YZ3MF/ref=sr_1_14_mod_primary_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-14
+                        - img [ref=e1602]
+                      - generic [ref=e1605]:
+                        - link "SAMSUNG Galaxy A26 5G 2025 with AI | 256GB, 8GB, Dual SIM | 6.7\" 120Hz AMOLED, IP67 Water Resistant, Android 15 | International Model Factory Unlocked for T-Mobile, Global | 25W Charger Bundle (Black)" [ref=e1607]:
+                          - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F29YZ3MF/ref=sr_1_14_mod_primary_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-14
+                          - heading "SAMSUNG Galaxy A26 5G 2025 with AI | 256GB, 8GB, Dual SIM | 6.7\" 120Hz AMOLED, IP67 Water Resistant, Android 15 | International Model Factory Unlocked for T-Mobile, Global | 25W Charger Bundle (Black)" [level=2] [ref=e1608]
+                        - generic [ref=e1609]:
+                          - generic [ref=e1610]:
+                            - text: "4.2"
+                            - button "4.2 out of 5 stars, rating details" [ref=e1612]:
+                              - generic [ref=e1614]: 4.2 out of 5 stars
+                            - link "1,557 ratings" [ref=e1618]:
+                              - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F29YZ3MF/ref=sr_1_14_mod_primary_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-14#customerReviews
+                              - text: (1.5K)
+                          - generic [ref=e1619]: 500+ bought in past month
+                        - generic [ref=e1620]:
+                          - generic [ref=e1622]:
+                            - generic [ref=e1625]:
+                              - generic [ref=e1626]: Price, product page
+                              - link "$249.99" [ref=e1627]:
+                                - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F29YZ3MF/ref=sr_1_14_mod_primary_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-14
+                                - generic [ref=e1628]:
+                                  - generic [ref=e1629]: $249.99
+                                  - generic [ref=e1630]:
+                                    - text: $
+                                    - generic [ref=e1631]:
+                                      - text: "249"
+                                      - generic [ref=e1632]: .
+                                    - text: "99"
+                            - generic [ref=e1635]:
+                              - generic [ref=e1639]: FREE delivery Mar 18 - 19
+                              - generic [ref=e1641]: Or fastest delivery Wed, Mar 18
+                            - button "Add to cart" [ref=e1655] [cursor=pointer]
+                            - generic [ref=e1657]:
+                              - text: More Buying Choices
+                              - text: $229.50
+                              - link "(7+ used & new offers)" [ref=e1659]:
+                                - /url: /gp/offer-listing/B0F29YZ3MF/ref=sr_1_14_olp?rnid=85457740011&keywords=mobile+phones&dib_tag=se&dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&qid=1773308525&sr=8-14&refinements=p_123%3A46655
+                            - generic [ref=e1661]:
+                              - separator [ref=e1662]
+                              - link "Get it faster" [ref=e1663]:
+                                - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F29YZ3MF/ref=sr_1_14_mod_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-14
+                              - link:
+                                - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F29YZ3MF/ref=sr_1_14_mod_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-14
+                              - generic [ref=e1664]:
+                                - link:
+                                  - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F29YZ3MF/ref=sr_1_14_mod_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-14
+                                - generic [ref=e1665]:
+                                  - link "Price, product page":
+                                    - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F29YZ3MF/ref=sr_1_14_mod_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-14
+                                    - generic [ref=e1666]: Price, product page
+                                  - link "$269.94" [ref=e1667]:
+                                    - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F29YZ3MF/ref=sr_1_14_mod_new?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-14
+                                    - generic [ref=e1668]:
+                                      - generic [ref=e1669]: $269.94
+                                      - generic [ref=e1670]:
+                                        - text: $
+                                        - generic [ref=e1671]:
+                                          - text: "269"
+                                          - generic [ref=e1672]: .
+                                        - text: "94"
+                              - generic [ref=e1674]:
+                                - generic [ref=e1678]: FREE delivery Tue, Mar 17
+                                - generic [ref=e1680]: Or fastest delivery Tomorrow, Mar 13
+                            - group "colors available" [ref=e1682]:
+                              - list [ref=e1683]:
+                                - generic [ref=e1684]:
+                                  - listitem:
+                                    - link "Black":
+                                      - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F29YZ3MF/ref=cs_sr_dp_loc_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-14
+                                - generic [ref=e1687]:
+                                  - listitem:
+                                    - link "Mint":
+                                      - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F2B1D586/ref=cs_sr_dp_loc_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-14
+                                - generic [ref=e1690]:
+                                  - listitem:
+                                    - link "White":
+                                      - /url: /SAMSUNG-Resistant-International-Unlocked-T-Mobile/dp/B0F2B2Y67V/ref=cs_sr_dp_loc_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-14
+                          - generic [ref=e1696]:
+                            - generic [ref=e1698]:
+                              - text: Display Size
+                              - text: 6.7 inches
+                            - generic [ref=e1700]:
+                              - text: Memory
+                              - text: 256 GB
+                            - generic [ref=e1702]:
+                              - text: Color
+                              - text: Black
+                            - generic [ref=e1704]:
+                              - text: Brand
+                              - text: Samsung
+                  - listitem [ref=e1705]:
+                    - generic [ref=e1711]:
+                      - link [ref=e1717]:
+                        - /url: /Samsung-Galaxy-S21-5G-Version/dp/B08VLMQ3KS/ref=sr_1_15?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-15
+                        - img [ref=e1719]
+                      - generic [ref=e1722]:
+                        - link "Samsung Galaxy S21 5G, US Version, 128GB, Phantom Gray - Unlocked (Renewed)" [ref=e1724]:
+                          - /url: /Samsung-Galaxy-S21-5G-Version/dp/B08VLMQ3KS/ref=sr_1_15?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-15
+                          - heading "Samsung Galaxy S21 5G, US Version, 128GB, Phantom Gray - Unlocked (Renewed)" [level=2] [ref=e1725]
+                        - generic [ref=e1728]:
+                          - generic [ref=e1729]: "Options:"
+                          - 'link "Options: 2 sizes" [ref=e1730]':
+                            - /url: /Samsung-Galaxy-S21-5G-Version/dp/B08VLMQ3KS/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-15
+                            - generic [ref=e1731]:
+                              - generic [ref=e1732]: 2 sizes
+                              - generic [ref=e1733]: 2 sizes
+                        - generic [ref=e1734]:
+                          - generic [ref=e1735]:
+                            - text: "4.0"
+                            - button "4.0 out of 5 stars, rating details" [ref=e1737]:
+                              - generic [ref=e1739]: 4.0 out of 5 stars
+                            - link "18,176 ratings" [ref=e1743]:
+                              - /url: /Samsung-Galaxy-S21-5G-Version/dp/B08VLMQ3KS/ref=sr_1_15?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-15#customerReviews
+                              - text: (18.1K)
+                          - generic [ref=e1744]: 1K+ bought in past month
+                        - generic [ref=e1745]:
+                          - generic [ref=e1747]:
+                            - generic [ref=e1750]:
+                              - generic [ref=e1751]: Price, product page
+                              - 'link "$163.96 New Price: $284.40 New Price: $284.40" [ref=e1752]':
+                                - /url: /Samsung-Galaxy-S21-5G-Version/dp/B08VLMQ3KS/ref=sr_1_15?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-15
+                                - generic [ref=e1753]:
+                                  - generic [ref=e1754]: $163.96
+                                  - generic [ref=e1755]:
+                                    - text: $
+                                    - generic [ref=e1756]:
+                                      - text: "163"
+                                      - generic [ref=e1757]: .
+                                    - text: "96"
+                                - generic [ref=e1758]: "New Price: $284.40"
+                                - generic [ref=e1759]:
+                                  - text: "New Price:"
+                                  - generic [ref=e1760]:
+                                    - generic [ref=e1761]: $284.40
+                                    - text: $284.40
+                            - generic [ref=e1762]:
+                              - generic [ref=e1768]: FREE delivery Sat, Mar 14
+                              - generic "Only 9 left in stock - order soon." [ref=e1770]
+                            - link "See options" [ref=e1776]:
+                              - /url: /Samsung-Galaxy-S21-5G-Version/dp/B08VLMQ3KS/ref=sr_1_15_so_CELLULAR_PHONE?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-15
+                            - generic [ref=e1778]:
+                              - text: More Buying Choices
+                              - text: $138.49
+                              - link "(19+ used & new offers)" [ref=e1780]:
+                                - /url: /gp/offer-listing/B08VLMQ3KS/ref=sr_1_15_olp?rnid=85457740011&keywords=mobile+phones&dib_tag=se&dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&qid=1773308525&sr=8-15&refinements=p_123%3A46655
+                            - group "colors available" [ref=e1782]:
+                              - list [ref=e1783]:
+                                - generic [ref=e1784]:
+                                  - listitem:
+                                    - link "Phantom Gray":
+                                      - /url: /Samsung-Galaxy-S21-5G-Version/dp/B08VLMQ3KS/ref=cs_sr_dp_loc_1?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-15
+                                - generic [ref=e1787]:
+                                  - listitem:
+                                    - link "Phantom White":
+                                      - /url: /Samsung-Galaxy-S21-5G-Version/dp/B09M2CZ8ZC/ref=cs_sr_dp_loc_2?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-15
+                                - generic [ref=e1790]:
+                                  - listitem:
+                                    - link "Phantom Violet":
+                                      - /url: /Samsung-Galaxy-S21-5G-Version/dp/B09326XPZ6/ref=cs_sr_dp_loc_3?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-15
+                                - generic [ref=e1793]:
+                                  - listitem:
+                                    - link "Phantom Black":
+                                      - /url: /Samsung-Galaxy-S21-5G-Version/dp/B096T6Y623/ref=cs_sr_dp_loc_4?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-15
+                                - generic [ref=e1796]:
+                                  - listitem:
+                                    - link "Phantom Pink":
+                                      - /url: /Samsung-Galaxy-S21-5G-Version/dp/B08X2MS5SC/ref=cs_sr_dp_loc_5?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-15
+                          - generic [ref=e1802]:
+                            - generic [ref=e1804]:
+                              - text: Display Size
+                              - text: 6.2 inches
+                            - generic [ref=e1806]:
+                              - text: Memory
+                              - text: 128.0 GB
+                            - generic [ref=e1808]:
+                              - text: Color
+                              - text: Phantom Gray
+                            - generic [ref=e1810]:
+                              - text: Brand
+                              - text: Samsung
+                  - listitem [ref=e1811]:
+                    - generic [ref=e1817]:
+                      - link [ref=e1823]:
+                        - /url: /Galaxy-A23-5G-SM-A236U-Excellent/dp/B0BPN14LQG/ref=sr_1_16?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-16
+                        - img [ref=e1825]
+                      - generic [ref=e1828]:
+                        - link "Samsung Galaxy A23 5G SM-A236U Factory Unlocked 64GB Black (Renewed)" [ref=e1830]:
+                          - /url: /Galaxy-A23-5G-SM-A236U-Excellent/dp/B0BPN14LQG/ref=sr_1_16?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-16
+                          - heading "Samsung Galaxy A23 5G SM-A236U Factory Unlocked 64GB Black (Renewed)" [level=2] [ref=e1831]
+                        - generic [ref=e1832]:
+                          - generic [ref=e1833]:
+                            - text: "4.1"
+                            - button "4.1 out of 5 stars, rating details" [ref=e1835]:
+                              - generic [ref=e1837]: 4.1 out of 5 stars
+                            - link "675 ratings" [ref=e1841]:
+                              - /url: /Galaxy-A23-5G-SM-A236U-Excellent/dp/B0BPN14LQG/ref=sr_1_16?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-16#customerReviews
+                              - text: (675)
+                          - generic [ref=e1842]: 500+ bought in past month
+                        - generic [ref=e1843]:
+                          - generic [ref=e1845]:
+                            - generic [ref=e1848]:
+                              - generic [ref=e1849]: Price, product page
+                              - link "$103.95" [ref=e1850]:
+                                - /url: /Galaxy-A23-5G-SM-A236U-Excellent/dp/B0BPN14LQG/ref=sr_1_16?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-16
+                                - generic [ref=e1851]:
+                                  - generic [ref=e1852]: $103.95
+                                  - generic [ref=e1853]:
+                                    - text: $
+                                    - generic [ref=e1854]:
+                                      - text: "103"
+                                      - generic [ref=e1855]: .
+                                    - text: "95"
+                            - generic [ref=e1858]:
+                              - generic [ref=e1862]: FREE delivery Tue, Mar 17
+                              - generic [ref=e1864]: Or fastest delivery Tomorrow, Mar 13
+                            - link "See options" [ref=e1870]:
+                              - /url: /Galaxy-A23-5G-SM-A236U-Excellent/dp/B0BPN14LQG/ref=sr_1_16_so_CELLULAR_PHONE?dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&dib_tag=se&keywords=mobile+phones&qid=1773308525&refinements=p_123%3A46655&rnid=85457740011&sr=8-16
+                            - generic [ref=e1872]:
+                              - text: More Buying Choices
+                              - text: $97.76
+                              - link "(8+ used & new offers)" [ref=e1874]:
+                                - /url: /gp/offer-listing/B0BPN14LQG/ref=sr_1_16_olp?rnid=85457740011&keywords=mobile+phones&dib_tag=se&dib=eyJ2IjoiMSJ9.ERBb8ztYACB7E5C2t3JHkngRRw61lGic5PH5KtVImmPoVkaySmWyv5FXt-1XWyAvdH2u_9BkaqlwDSITtteGd-_12wkv2fbHIKjZRFcfmV5g-qTQMGuP7RaI7qa9rTry60Fbb3savYrTNRBpkgDmAS5L9QxVwgPNAvAqXUeUARs3g5mvrPVnVAzb-NFph5baW_uWsFZZPvS5RYnNgH4ETfuTCI_eW4O4ur9az0_8qbw.kTEiG2OXfFgAF3lmiTYKS2Bmq1D7C_Fui8orKnOTths&qid=1773308525&sr=8-16&refinements=p_123%3A46655
+                          - generic [ref=e1878]:
+                            - generic [ref=e1880]:
+                              - text: Display Size
+                              - text: 6.6 inches
+                            - generic [ref=e1882]:
+                              - text: Memory
+                              - text: 64 GB
+                            - generic [ref=e1884]:
+                              - text: Color
+                              - text: Black
+                            - generic [ref=e1886]:
+                              - text: Brand
+                              - text: Samsung
+            - generic [ref=e1892]:
+              - generic "Related searches in mobile phones" [ref=e1893]:
+                - heading "Related searches" [level=2] [ref=e1896]
+              - list [ref=e1898]:
+                - generic [ref=e1899]:
+                  - link "mobile" [ref=e1900]:
+                    - /url: /s?k=mobile&ref=rsl_sug_0_0&pd_rd_w=bYh3A&content-id=amzn1.sym.3be64970-3b95-4a6d-a45d-78077a3ff871:amzn1.sym.3be64970-3b95-4a6d-a45d-78077a3ff871&pf_rd_p=3be64970-3b95-4a6d-a45d-78077a3ff871&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=3mOqx&pd_rd_r=51cab8e7-422b-4b1d-b6fe-4d089b44df5c&qid=1773308525
+                    - listitem [ref=e1901]:
+                      - generic [ref=e1907]: mobile
+                  - link "iphone" [ref=e1908]:
+                    - /url: /s?k=iphone&ref=rsl_sug_0_3&pd_rd_w=bYh3A&content-id=amzn1.sym.3be64970-3b95-4a6d-a45d-78077a3ff871:amzn1.sym.3be64970-3b95-4a6d-a45d-78077a3ff871&pf_rd_p=3be64970-3b95-4a6d-a45d-78077a3ff871&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=3mOqx&pd_rd_r=51cab8e7-422b-4b1d-b6fe-4d089b44df5c&qid=1773308525
+                    - listitem [ref=e1909]:
+                      - generic [ref=e1915]: iphone
+                - generic [ref=e1916]:
+                  - link "mobile phones unlocked" [ref=e1917]:
+                    - /url: /s?k=mobile+phones+unlocked&ref=rsl_sug_0_1&pd_rd_w=bYh3A&content-id=amzn1.sym.3be64970-3b95-4a6d-a45d-78077a3ff871:amzn1.sym.3be64970-3b95-4a6d-a45d-78077a3ff871&pf_rd_p=3be64970-3b95-4a6d-a45d-78077a3ff871&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=3mOqx&pd_rd_r=51cab8e7-422b-4b1d-b6fe-4d089b44df5c&qid=1773308525
+                    - listitem [ref=e1918]:
+                      - generic [ref=e1924]: mobile phones unlocked
+                  - link "mobile phone 5g" [ref=e1925]:
+                    - /url: /s?k=mobile+phone+5g&ref=rsl_sug_0_4&pd_rd_w=bYh3A&content-id=amzn1.sym.3be64970-3b95-4a6d-a45d-78077a3ff871:amzn1.sym.3be64970-3b95-4a6d-a45d-78077a3ff871&pf_rd_p=3be64970-3b95-4a6d-a45d-78077a3ff871&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=3mOqx&pd_rd_r=51cab8e7-422b-4b1d-b6fe-4d089b44df5c&qid=1773308525
+                    - listitem [ref=e1926]:
+                      - generic [ref=e1932]: mobile phone 5g
+                - generic [ref=e1933]:
+                  - link "mobile phone" [ref=e1934]:
+                    - /url: /s?k=mobile+phone&ref=rsl_sug_0_2&pd_rd_w=bYh3A&content-id=amzn1.sym.3be64970-3b95-4a6d-a45d-78077a3ff871:amzn1.sym.3be64970-3b95-4a6d-a45d-78077a3ff871&pf_rd_p=3be64970-3b95-4a6d-a45d-78077a3ff871&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=3mOqx&pd_rd_r=51cab8e7-422b-4b1d-b6fe-4d089b44df5c&qid=1773308525
+                    - listitem [ref=e1935]:
+                      - generic [ref=e1941]: mobile phone
+                  - link "mobile phone samsung" [ref=e1942]:
+                    - /url: /s?k=mobile+phone+samsung&ref=rsl_sug_0_5&pd_rd_w=bYh3A&content-id=amzn1.sym.3be64970-3b95-4a6d-a45d-78077a3ff871:amzn1.sym.3be64970-3b95-4a6d-a45d-78077a3ff871&pf_rd_p=3be64970-3b95-4a6d-a45d-78077a3ff871&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=3mOqx&pd_rd_r=51cab8e7-422b-4b1d-b6fe-4d089b44df5c&qid=1773308525
+                    - listitem [ref=e1943]:
+                      - generic [ref=e1949]: mobile phone samsung
+            - navigation "pagination" [ref=e1952]:
+              - list [ref=e1954]:
+                - listitem [ref=e1955]:
+                  - button "Previous" [disabled] [ref=e1957]:
+                    - img [ref=e1958]
+                    - text: Previous
+                - listitem [ref=e1960]:
+                  - button "Page 1" [ref=e1962]: "1"
+                - listitem [ref=e1963]:
+                  - button "Go to page 2" [ref=e1965]: "2"
+                - listitem [ref=e1966]:
+                  - button "Go to page 3" [ref=e1968]: "3"
+                - button [disabled] [ref=e1969]:
+                  - img [ref=e1970]: ...
+                - button "20" [disabled] [ref=e1972]
+                - listitem [ref=e1973]:
+                  - button "Go to next page, page 2" [ref=e1975]:
+                    - text: Next
+                    - img [ref=e1976]
+            - generic [ref=e1980]:
+              - generic [ref=e1981]:
+                - heading "Brands related to your search" [ref=e1982]
+                - button "Leave feedback on Sponsored ad" [ref=e1987] [cursor=pointer]: Sponsored
+              - list [ref=e1992]:
+                - listitem [ref=e1993]:
+                  - generic [ref=e1994]:
+                    - link [ref=e1995]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIGGkTlhdCNnaZeN2IjpB4QAAAGc4Wy88gEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICCj_TJf/clv1c_ek-wBPHXFbbWzjK3YpscrxfcOWxCnjqP7-1aB93piw4wO0F3X6ZKZ38U1wMyyRGF9wnFEcMdKbhI7Qv-8P3oLd6pHz58EoW2yQlF5jfrvUgnlQvDwgvyp23x5NnU5fH_1-LPLJdI6iUz2Af6xNSkq0j7otisknXrv2VwSDKS9uYvGOoToRwlvJS121OXjt6MvP4pL89KARH8DahV94j01yMKnBx6Ua7-ohSqOGzo1_0-zYLyMuwFMQUZNAB_eU35Ijp2dS2aFsPyzD3ztj5w4ukLUHzwKcM9nQHyVUJsjfaaf9HlTxp6kvaZ25bPIT1Rus9Zql1ML3jDDDVD3_fRNxpBuTTzQ2ifPfjf9qeQIkKRqMpy_RKZ4i3hsJVdUr-gnA3l6DZgwpn2oUBTDJfreQAIy0QgxNb_fOhfm-7y_tRP0TzK-uIDmioSoYNg3BRJX-MxEnRio4_b0yPXXGn1NUnyafqUWyYMH-rDOVHKdjV0c6YihBUo5tHlAavdqA-y3e1yJ6f5SmFC8N5TCjZeHYmbVQXde1mzwsA6jHXdAT0s1pxtmOqnYv2UOZ13LmyOMg645MvO25KTk28riz6V4Scv6hp5xhUPrQFJCDjLvkpazH7E1Zi2PbW5UzXPhTyLBydJrKzq7upv4JXLanixMfgWu6ubn9qUgaBM4U-Topn2GXWPxzACtTGDLD2H0-sNSyrKL0DmsPDOD-ba00BQEYg4KpzECTvu6G08wPNSKDiyJ4N3UvxIaRN30jLLSqkU8ts_B_U3DHd6zfnPm9BB6eTK4dz2OXkcE7o6_4oWffLw3gkKtX8Shcy4wzi2Yrtd_l2FVuBqnw87y1k3A_c91x1DbLeH7dM1IE0mZyS8VJCXB6MuuNLA-qvY5nFowUHJEMHYOG7-EZ9WJBk1JCGJC-YKtXggg9cvjl_bvrbv846ezOmWQLXLUkSPSDfaMimhk3IKOfRw4YHSySxM_wBqsKcZ1iz6OEhNiZIPLvGSAQzQQRAKIb0undcFmacQkxyuGjNftDMcqIVGOt3srUUqfVpDYb1s3BftzmLUwZgT-leFMsFckNkBdgs_km7pMvL1WlYuSl015VjJPSeZ0iaxe-CEpOzMlAe7t_19xskCkNiBtkYPDZQEJfiYAtlHZIzfYenNMXGw2pjq2KdJ5p7PA3b1ULaiZ-5R3fCc5qvyzwonHxyBztMwl8eXsj34b9d1ZWBsdFTmNd4J9t8JY5vzcaf_uc5qzDa8KxmYhxYq5Tx5-YjMq4qwxxpJHDHOPCG8S_aK2rswpETn7GL0Qzg-GSYToD5E4Gyx9qOCtQgrsrpDSkFXL0XjV2y3uibYYNHOEf9jqHCfa1sCJKHr-yqdt2RIPIMiQghXMh_7jzxa-q03d-txfKC0_LIYMLOcyDqqhbDBFbgKH75QHi-3Nw8cKyArupAG9uacPiLKsza8y-hHDNWUiQSJmO4V5DbGfR2bO7-T7jThkomD5r3KKl7cVLBO2Zr8JlCnTiW0YoCe1MYjlbg3G7j4SNYNFp-4rq81mo1PPRS4m3AJJsTlcyOf-d1FR899gwD7fLtl54_j5kEvWmxPU4KfIW4LR17J6EQyhpv9hZN-QHpMq-TAmr5azJl2ZaEYHVQyZcNtX2F4OOtDfuOmskx_hAnLJ54p0O0JJRXdRp35mKtIrmCWGeMzMAXp1w/https://www.amazon.com/stores/page/562F9467-D760-4C8E-A2EF-FAC1E4376599/?_encoding=UTF8&store_ref=SB_A0435211209BAH4SUAT64-A0105500IURACFLZAOTO&pd_rd_plhdr=t&aaxitk=5a55c084f11d1fc0b68d94814566e6d1&hsa_cr_id=0&lp_asins=B0GS1PG2KY%2CB0FDW1MXKW%2CB0GS51PYSF&lp_query=mobile%20phones&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=uxU08&content-id=amzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724%3Aamzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_p=7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=aQKSQ&pd_rd_r=3460d774-9b6b-43c2-b02e-1c4655c878f9
+                    - generic:
+                      - generic:
+                        - link "Sponsored ad from Nillkin. \"for Samsung fold 7 Case.\" Shop Nillkin." [ref=e1996]:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIGGkTlhdCNnaZeN2IjpB4QAAAGc4Wy88gEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICCj_TJf/clv1c_ek-wBPHXFbbWzjK3YpscrxfcOWxCnjqP7-1aB93piw4wO0F3X6ZKZ38U1wMyyRGF9wnFEcMdKbhI7Qv-8P3oLd6pHz58EoW2yQlF5jfrvUgnlQvDwgvyp23x5NnU5fH_1-LPLJdI6iUz2Af6xNSkq0j7otisknXrv2VwSDKS9uYvGOoToRwlvJS121OXjt6MvP4pL89KARH8DahV94j01yMKnBx6Ua7-ohSqOGzo1_0-zYLyMuwFMQUZNAB_eU35Ijp2dS2aFsPyzD3ztj5w4ukLUHzwKcM9nQHyVUJsjfaaf9HlTxp6kvaZ25bPIT1Rus9Zql1ML3jDDDVD3_fRNxpBuTTzQ2ifPfjf9qeQIkKRqMpy_RKZ4i3hsJVdUr-gnA3l6DZgwpn2oUBTDJfreQAIy0QgxNb_fOhfm-7y_tRP0TzK-uIDmioSoYNg3BRJX-MxEnRio4_b0yPXXGn1NUnyafqUWyYMH-rDOVHKdjV0c6YihBUo5tHlAavdqA-y3e1yJ6f5SmFC8N5TCjZeHYmbVQXde1mzwsA6jHXdAT0s1pxtmOqnYv2UOZ13LmyOMg645MvO25KTk28riz6V4Scv6hp5xhUPrQFJCDjLvkpazH7E1Zi2PbW5UzXPhTyLBydJrKzq7upv4JXLanixMfgWu6ubn9qUgaBM4U-Topn2GXWPxzACtTGDLD2H0-sNSyrKL0DmsPDOD-ba00BQEYg4KpzECTvu6G08wPNSKDiyJ4N3UvxIaRN30jLLSqkU8ts_B_U3DHd6zfnPm9BB6eTK4dz2OXkcE7o6_4oWffLw3gkKtX8Shcy4wzi2Yrtd_l2FVuBqnw87y1k3A_c91x1DbLeH7dM1IE0mZyS8VJCXB6MuuNLA-qvY5nFowUHJEMHYOG7-EZ9WJBk1JCGJC-YKtXggg9cvjl_bvrbv846ezOmWQLXLUkSPSDfaMimhk3IKOfRw4YHSySxM_wBqsKcZ1iz6OEhNiZIPLvGSAQzQQRAKIb0undcFmacQkxyuGjNftDMcqIVGOt3srUUqfVpDYb1s3BftzmLUwZgT-leFMsFckNkBdgs_km7pMvL1WlYuSl015VjJPSeZ0iaxe-CEpOzMlAe7t_19xskCkNiBtkYPDZQEJfiYAtlHZIzfYenNMXGw2pjq2KdJ5p7PA3b1ULaiZ-5R3fCc5qvyzwonHxyBztMwl8eXsj34b9d1ZWBsdFTmNd4J9t8JY5vzcaf_uc5qzDa8KxmYhxYq5Tx5-YjMq4qwxxpJHDHOPCG8S_aK2rswpETn7GL0Qzg-GSYToD5E4Gyx9qOCtQgrsrpDSkFXL0XjV2y3uibYYNHOEf9jqHCfa1sCJKHr-yqdt2RIPIMiQghXMh_7jzxa-q03d-txfKC0_LIYMLOcyDqqhbDBFbgKH75QHi-3Nw8cKyArupAG9uacPiLKsza8y-hHDNWUiQSJmO4V5DbGfR2bO7-T7jThkomD5r3KKl7cVLBO2Zr8JlCnTiW0YoCe1MYjlbg3G7j4SNYNFp-4rq81mo1PPRS4m3AJJsTlcyOf-d1FR899gwD7fLtl54_j5kEvWmxPU4KfIW4LR17J6EQyhpv9hZN-QHpMq-TAmr5azJl2ZaEYHVQyZcNtX2F4OOtDfuOmskx_hAnLJ54p0O0JJRXdRp35mKtIrmCWGeMzMAXp1w/https://www.amazon.com/stores/page/562F9467-D760-4C8E-A2EF-FAC1E4376599/?_encoding=UTF8&store_ref=SB_A0435211209BAH4SUAT64-A0105500IURACFLZAOTO&pd_rd_plhdr=t&aaxitk=5a55c084f11d1fc0b68d94814566e6d1&hsa_cr_id=0&lp_asins=B0GS1PG2KY%2CB0FDW1MXKW%2CB0GS51PYSF&lp_query=mobile%20phones&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_asin&pd_rd_w=uxU08&content-id=amzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724%3Aamzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_p=7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=aQKSQ&pd_rd_r=3460d774-9b6b-43c2-b02e-1c4655c878f9
+                          - img "Sponsored ad from Nillkin. \"for Samsung fold 7 Case.\" Shop Nillkin." [ref=e1997]
+                        - generic:
+                          - link:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIGGkTlhdCNnaZeN2IjpB4QAAAGc4Wy88gEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICCj_TJf/clv1c_ek-wBPHXFbbWzjK3YpscrxfcOWxCnjqP7-1aB93piw4wO0F3X6ZKZ38U1wMyyRGF9wnFEcMdKbhI7Qv-8P3oLd6pHz58EoW2yQlF5jfrvUgnlQvDwgvyp23x5NnU5fH_1-LPLJdI6iUz2Af6xNSkq0j7otisknXrv2VwSDKS9uYvGOoToRwlvJS121OXjt6MvP4pL89KARH8DahV94j01yMKnBx6Ua7-ohSqOGzo1_0-zYLyMuwFMQUZNAB_eU35Ijp2dS2aFsPyzD3ztj5w4ukLUHzwKcM9nQHyVUJsjfaaf9HlTxp6kvaZ25bPIT1Rus9Zql1ML3jDDDVD3_fRNxpBuTTzQ2ifPfjf9qeQIkKRqMpy_RKZ4i3hsJVdUr-gnA3l6DZgwpn2oUBTDJfreQAIy0QgxNb_fOhfm-7y_tRP0TzK-uIDmioSoYNg3BRJX-MxEnRio4_b0yPXXGn1NUnyafqUWyYMH-rDOVHKdjV0c6YihBUo5tHlAavdqA-y3e1yJ6f5SmFC8N5TCjZeHYmbVQXde1mzwsA6jHXdAT0s1pxtmOqnYv2UOZ13LmyOMg645MvO25KTk28riz6V4Scv6hp5xhUPrQFJCDjLvkpazH7E1Zi2PbW5UzXPhTyLBydJrKzq7upv4JXLanixMfgWu6ubn9qUgaBM4U-Topn2GXWPxzACtTGDLD2H0-sNSyrKL0DmsPDOD-ba00BQEYg4KpzECTvu6G08wPNSKDiyJ4N3UvxIaRN30jLLSqkU8ts_B_U3DHd6zfnPm9BB6eTK4dz2OXkcE7o6_4oWffLw3gkKtX8Shcy4wzi2Yrtd_l2FVuBqnw87y1k3A_c91x1DbLeH7dM1IE0mZyS8VJCXB6MuuNLA-qvY5nFowUHJEMHYOG7-EZ9WJBk1JCGJC-YKtXggg9cvjl_bvrbv846ezOmWQLXLUkSPSDfaMimhk3IKOfRw4YHSySxM_wBqsKcZ1iz6OEhNiZIPLvGSAQzQQRAKIb0undcFmacQkxyuGjNftDMcqIVGOt3srUUqfVpDYb1s3BftzmLUwZgT-leFMsFckNkBdgs_km7pMvL1WlYuSl015VjJPSeZ0iaxe-CEpOzMlAe7t_19xskCkNiBtkYPDZQEJfiYAtlHZIzfYenNMXGw2pjq2KdJ5p7PA3b1ULaiZ-5R3fCc5qvyzwonHxyBztMwl8eXsj34b9d1ZWBsdFTmNd4J9t8JY5vzcaf_uc5qzDa8KxmYhxYq5Tx5-YjMq4qwxxpJHDHOPCG8S_aK2rswpETn7GL0Qzg-GSYToD5E4Gyx9qOCtQgrsrpDSkFXL0XjV2y3uibYYNHOEf9jqHCfa1sCJKHr-yqdt2RIPIMiQghXMh_7jzxa-q03d-txfKC0_LIYMLOcyDqqhbDBFbgKH75QHi-3Nw8cKyArupAG9uacPiLKsza8y-hHDNWUiQSJmO4V5DbGfR2bO7-T7jThkomD5r3KKl7cVLBO2Zr8JlCnTiW0YoCe1MYjlbg3G7j4SNYNFp-4rq81mo1PPRS4m3AJJsTlcyOf-d1FR899gwD7fLtl54_j5kEvWmxPU4KfIW4LR17J6EQyhpv9hZN-QHpMq-TAmr5azJl2ZaEYHVQyZcNtX2F4OOtDfuOmskx_hAnLJ54p0O0JJRXdRp35mKtIrmCWGeMzMAXp1w/https://www.amazon.com/stores/page/562F9467-D760-4C8E-A2EF-FAC1E4376599/?_encoding=UTF8&store_ref=SB_A0435211209BAH4SUAT64-A0105500IURACFLZAOTO&pd_rd_plhdr=t&aaxitk=5a55c084f11d1fc0b68d94814566e6d1&hsa_cr_id=0&lp_asins=B0GS1PG2KY%2CB0FDW1MXKW%2CB0GS51PYSF&lp_query=mobile%20phones&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=uxU08&content-id=amzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724%3Aamzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_p=7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=aQKSQ&pd_rd_r=3460d774-9b6b-43c2-b02e-1c4655c878f9
+                          - generic:
+                            - generic:
+                              - link "Nillkin" [ref=e1998]:
+                                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIGGkTlhdCNnaZeN2IjpB4QAAAGc4Wy88gEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICCj_TJf/clv1c_ek-wBPHXFbbWzjK3YpscrxfcOWxCnjqP7-1aB93piw4wO0F3X6ZKZ38U1wMyyRGF9wnFEcMdKbhI7Qv-8P3oLd6pHz58EoW2yQlF5jfrvUgnlQvDwgvyp23x5NnU5fH_1-LPLJdI6iUz2Af6xNSkq0j7otisknXrv2VwSDKS9uYvGOoToRwlvJS121OXjt6MvP4pL89KARH8DahV94j01yMKnBx6Ua7-ohSqOGzo1_0-zYLyMuwFMQUZNAB_eU35Ijp2dS2aFsPyzD3ztj5w4ukLUHzwKcM9nQHyVUJsjfaaf9HlTxp6kvaZ25bPIT1Rus9Zql1ML3jDDDVD3_fRNxpBuTTzQ2ifPfjf9qeQIkKRqMpy_RKZ4i3hsJVdUr-gnA3l6DZgwpn2oUBTDJfreQAIy0QgxNb_fOhfm-7y_tRP0TzK-uIDmioSoYNg3BRJX-MxEnRio4_b0yPXXGn1NUnyafqUWyYMH-rDOVHKdjV0c6YihBUo5tHlAavdqA-y3e1yJ6f5SmFC8N5TCjZeHYmbVQXde1mzwsA6jHXdAT0s1pxtmOqnYv2UOZ13LmyOMg645MvO25KTk28riz6V4Scv6hp5xhUPrQFJCDjLvkpazH7E1Zi2PbW5UzXPhTyLBydJrKzq7upv4JXLanixMfgWu6ubn9qUgaBM4U-Topn2GXWPxzACtTGDLD2H0-sNSyrKL0DmsPDOD-ba00BQEYg4KpzECTvu6G08wPNSKDiyJ4N3UvxIaRN30jLLSqkU8ts_B_U3DHd6zfnPm9BB6eTK4dz2OXkcE7o6_4oWffLw3gkKtX8Shcy4wzi2Yrtd_l2FVuBqnw87y1k3A_c91x1DbLeH7dM1IE0mZyS8VJCXB6MuuNLA-qvY5nFowUHJEMHYOG7-EZ9WJBk1JCGJC-YKtXggg9cvjl_bvrbv846ezOmWQLXLUkSPSDfaMimhk3IKOfRw4YHSySxM_wBqsKcZ1iz6OEhNiZIPLvGSAQzQQRAKIb0undcFmacQkxyuGjNftDMcqIVGOt3srUUqfVpDYb1s3BftzmLUwZgT-leFMsFckNkBdgs_km7pMvL1WlYuSl015VjJPSeZ0iaxe-CEpOzMlAe7t_19xskCkNiBtkYPDZQEJfiYAtlHZIzfYenNMXGw2pjq2KdJ5p7PA3b1ULaiZ-5R3fCc5qvyzwonHxyBztMwl8eXsj34b9d1ZWBsdFTmNd4J9t8JY5vzcaf_uc5qzDa8KxmYhxYq5Tx5-YjMq4qwxxpJHDHOPCG8S_aK2rswpETn7GL0Qzg-GSYToD5E4Gyx9qOCtQgrsrpDSkFXL0XjV2y3uibYYNHOEf9jqHCfa1sCJKHr-yqdt2RIPIMiQghXMh_7jzxa-q03d-txfKC0_LIYMLOcyDqqhbDBFbgKH75QHi-3Nw8cKyArupAG9uacPiLKsza8y-hHDNWUiQSJmO4V5DbGfR2bO7-T7jThkomD5r3KKl7cVLBO2Zr8JlCnTiW0YoCe1MYjlbg3G7j4SNYNFp-4rq81mo1PPRS4m3AJJsTlcyOf-d1FR899gwD7fLtl54_j5kEvWmxPU4KfIW4LR17J6EQyhpv9hZN-QHpMq-TAmr5azJl2ZaEYHVQyZcNtX2F4OOtDfuOmskx_hAnLJ54p0O0JJRXdRp35mKtIrmCWGeMzMAXp1w/https://www.amazon.com/stores/page/562F9467-D760-4C8E-A2EF-FAC1E4376599/?_encoding=UTF8&store_ref=SB_A0435211209BAH4SUAT64-A0105500IURACFLZAOTO&pd_rd_plhdr=t&aaxitk=5a55c084f11d1fc0b68d94814566e6d1&hsa_cr_id=0&lp_asins=B0GS1PG2KY%2CB0FDW1MXKW%2CB0GS51PYSF&lp_query=mobile%20phones&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=uxU08&content-id=amzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724%3Aamzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_p=7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=aQKSQ&pd_rd_r=3460d774-9b6b-43c2-b02e-1c4655c878f9
+                                - img "Nillkin" [ref=e1999]
+                              - link "for Samsung fold 7 Case" [ref=e2000]:
+                                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIGGkTlhdCNnaZeN2IjpB4QAAAGc4Wy88gEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICCj_TJf/clv1c_ek-wBPHXFbbWzjK3YpscrxfcOWxCnjqP7-1aB93piw4wO0F3X6ZKZ38U1wMyyRGF9wnFEcMdKbhI7Qv-8P3oLd6pHz58EoW2yQlF5jfrvUgnlQvDwgvyp23x5NnU5fH_1-LPLJdI6iUz2Af6xNSkq0j7otisknXrv2VwSDKS9uYvGOoToRwlvJS121OXjt6MvP4pL89KARH8DahV94j01yMKnBx6Ua7-ohSqOGzo1_0-zYLyMuwFMQUZNAB_eU35Ijp2dS2aFsPyzD3ztj5w4ukLUHzwKcM9nQHyVUJsjfaaf9HlTxp6kvaZ25bPIT1Rus9Zql1ML3jDDDVD3_fRNxpBuTTzQ2ifPfjf9qeQIkKRqMpy_RKZ4i3hsJVdUr-gnA3l6DZgwpn2oUBTDJfreQAIy0QgxNb_fOhfm-7y_tRP0TzK-uIDmioSoYNg3BRJX-MxEnRio4_b0yPXXGn1NUnyafqUWyYMH-rDOVHKdjV0c6YihBUo5tHlAavdqA-y3e1yJ6f5SmFC8N5TCjZeHYmbVQXde1mzwsA6jHXdAT0s1pxtmOqnYv2UOZ13LmyOMg645MvO25KTk28riz6V4Scv6hp5xhUPrQFJCDjLvkpazH7E1Zi2PbW5UzXPhTyLBydJrKzq7upv4JXLanixMfgWu6ubn9qUgaBM4U-Topn2GXWPxzACtTGDLD2H0-sNSyrKL0DmsPDOD-ba00BQEYg4KpzECTvu6G08wPNSKDiyJ4N3UvxIaRN30jLLSqkU8ts_B_U3DHd6zfnPm9BB6eTK4dz2OXkcE7o6_4oWffLw3gkKtX8Shcy4wzi2Yrtd_l2FVuBqnw87y1k3A_c91x1DbLeH7dM1IE0mZyS8VJCXB6MuuNLA-qvY5nFowUHJEMHYOG7-EZ9WJBk1JCGJC-YKtXggg9cvjl_bvrbv846ezOmWQLXLUkSPSDfaMimhk3IKOfRw4YHSySxM_wBqsKcZ1iz6OEhNiZIPLvGSAQzQQRAKIb0undcFmacQkxyuGjNftDMcqIVGOt3srUUqfVpDYb1s3BftzmLUwZgT-leFMsFckNkBdgs_km7pMvL1WlYuSl015VjJPSeZ0iaxe-CEpOzMlAe7t_19xskCkNiBtkYPDZQEJfiYAtlHZIzfYenNMXGw2pjq2KdJ5p7PA3b1ULaiZ-5R3fCc5qvyzwonHxyBztMwl8eXsj34b9d1ZWBsdFTmNd4J9t8JY5vzcaf_uc5qzDa8KxmYhxYq5Tx5-YjMq4qwxxpJHDHOPCG8S_aK2rswpETn7GL0Qzg-GSYToD5E4Gyx9qOCtQgrsrpDSkFXL0XjV2y3uibYYNHOEf9jqHCfa1sCJKHr-yqdt2RIPIMiQghXMh_7jzxa-q03d-txfKC0_LIYMLOcyDqqhbDBFbgKH75QHi-3Nw8cKyArupAG9uacPiLKsza8y-hHDNWUiQSJmO4V5DbGfR2bO7-T7jThkomD5r3KKl7cVLBO2Zr8JlCnTiW0YoCe1MYjlbg3G7j4SNYNFp-4rq81mo1PPRS4m3AJJsTlcyOf-d1FR899gwD7fLtl54_j5kEvWmxPU4KfIW4LR17J6EQyhpv9hZN-QHpMq-TAmr5azJl2ZaEYHVQyZcNtX2F4OOtDfuOmskx_hAnLJ54p0O0JJRXdRp35mKtIrmCWGeMzMAXp1w/https://www.amazon.com/stores/page/562F9467-D760-4C8E-A2EF-FAC1E4376599/?_encoding=UTF8&store_ref=SB_A0435211209BAH4SUAT64-A0105500IURACFLZAOTO&pd_rd_plhdr=t&aaxitk=5a55c084f11d1fc0b68d94814566e6d1&hsa_cr_id=0&lp_asins=B0GS1PG2KY%2CB0FDW1MXKW%2CB0GS51PYSF&lp_query=mobile%20phones&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=uxU08&content-id=amzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724%3Aamzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_p=7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=aQKSQ&pd_rd_r=3460d774-9b6b-43c2-b02e-1c4655c878f9
+                                - generic [ref=e2001]:
+                                  - generic [ref=e2002]: for Samsung fold 7 Case
+                                  - generic [ref=e2003]: for Samsung fold 7 Case
+                              - link "Shop Nillkin" [ref=e2004]:
+                                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIGGkTlhdCNnaZeN2IjpB4QAAAGc4Wy88gEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICCj_TJf/clv1c_ek-wBPHXFbbWzjK3YpscrxfcOWxCnjqP7-1aB93piw4wO0F3X6ZKZ38U1wMyyRGF9wnFEcMdKbhI7Qv-8P3oLd6pHz58EoW2yQlF5jfrvUgnlQvDwgvyp23x5NnU5fH_1-LPLJdI6iUz2Af6xNSkq0j7otisknXrv2VwSDKS9uYvGOoToRwlvJS121OXjt6MvP4pL89KARH8DahV94j01yMKnBx6Ua7-ohSqOGzo1_0-zYLyMuwFMQUZNAB_eU35Ijp2dS2aFsPyzD3ztj5w4ukLUHzwKcM9nQHyVUJsjfaaf9HlTxp6kvaZ25bPIT1Rus9Zql1ML3jDDDVD3_fRNxpBuTTzQ2ifPfjf9qeQIkKRqMpy_RKZ4i3hsJVdUr-gnA3l6DZgwpn2oUBTDJfreQAIy0QgxNb_fOhfm-7y_tRP0TzK-uIDmioSoYNg3BRJX-MxEnRio4_b0yPXXGn1NUnyafqUWyYMH-rDOVHKdjV0c6YihBUo5tHlAavdqA-y3e1yJ6f5SmFC8N5TCjZeHYmbVQXde1mzwsA6jHXdAT0s1pxtmOqnYv2UOZ13LmyOMg645MvO25KTk28riz6V4Scv6hp5xhUPrQFJCDjLvkpazH7E1Zi2PbW5UzXPhTyLBydJrKzq7upv4JXLanixMfgWu6ubn9qUgaBM4U-Topn2GXWPxzACtTGDLD2H0-sNSyrKL0DmsPDOD-ba00BQEYg4KpzECTvu6G08wPNSKDiyJ4N3UvxIaRN30jLLSqkU8ts_B_U3DHd6zfnPm9BB6eTK4dz2OXkcE7o6_4oWffLw3gkKtX8Shcy4wzi2Yrtd_l2FVuBqnw87y1k3A_c91x1DbLeH7dM1IE0mZyS8VJCXB6MuuNLA-qvY5nFowUHJEMHYOG7-EZ9WJBk1JCGJC-YKtXggg9cvjl_bvrbv846ezOmWQLXLUkSPSDfaMimhk3IKOfRw4YHSySxM_wBqsKcZ1iz6OEhNiZIPLvGSAQzQQRAKIb0undcFmacQkxyuGjNftDMcqIVGOt3srUUqfVpDYb1s3BftzmLUwZgT-leFMsFckNkBdgs_km7pMvL1WlYuSl015VjJPSeZ0iaxe-CEpOzMlAe7t_19xskCkNiBtkYPDZQEJfiYAtlHZIzfYenNMXGw2pjq2KdJ5p7PA3b1ULaiZ-5R3fCc5qvyzwonHxyBztMwl8eXsj34b9d1ZWBsdFTmNd4J9t8JY5vzcaf_uc5qzDa8KxmYhxYq5Tx5-YjMq4qwxxpJHDHOPCG8S_aK2rswpETn7GL0Qzg-GSYToD5E4Gyx9qOCtQgrsrpDSkFXL0XjV2y3uibYYNHOEf9jqHCfa1sCJKHr-yqdt2RIPIMiQghXMh_7jzxa-q03d-txfKC0_LIYMLOcyDqqhbDBFbgKH75QHi-3Nw8cKyArupAG9uacPiLKsza8y-hHDNWUiQSJmO4V5DbGfR2bO7-T7jThkomD5r3KKl7cVLBO2Zr8JlCnTiW0YoCe1MYjlbg3G7j4SNYNFp-4rq81mo1PPRS4m3AJJsTlcyOf-d1FR899gwD7fLtl54_j5kEvWmxPU4KfIW4LR17J6EQyhpv9hZN-QHpMq-TAmr5azJl2ZaEYHVQyZcNtX2F4OOtDfuOmskx_hAnLJ54p0O0JJRXdRp35mKtIrmCWGeMzMAXp1w/https://www.amazon.com/stores/page/562F9467-D760-4C8E-A2EF-FAC1E4376599/?_encoding=UTF8&store_ref=SB_A0435211209BAH4SUAT64-A0105500IURACFLZAOTO&pd_rd_plhdr=t&aaxitk=5a55c084f11d1fc0b68d94814566e6d1&hsa_cr_id=0&lp_asins=B0GS1PG2KY%2CB0FDW1MXKW%2CB0GS51PYSF&lp_query=mobile%20phones&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_cta&pd_rd_w=uxU08&content-id=amzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724%3Aamzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_p=7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=aQKSQ&pd_rd_r=3460d774-9b6b-43c2-b02e-1c4655c878f9
+                                - generic [ref=e2007]:
+                                  - text: Shop
+                                  - generic [ref=e2008]:
+                                    - text: Nillkin
+                                    - img [ref=e2009]
+                - listitem [ref=e2011]:
+                  - generic [ref=e2012]:
+                    - link [ref=e2013]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JHhrJCrF_9Vj5MCE2iFnk7AAAAGc4Wy88wEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICAEB4UX/clv1c_ek-wxHHyFcbWTCmJHaohuvBwCmxCaGipYW0T4Du-t04yWRV3usif7KOfx2qPM9WwwxkpyH9nG5BI7dCLNyWpLZ5O_vLLyDEdVS0nfU__VM02B2CKiGZvJkq8Cnn0rGcr3Mo2CKDsUhkz6QdOaENccrzLIN-EqsVqYORzTDKS5uYvOSmud2qjh_cAY42tQ-_JR49wzFBxJ1-YtFdct0kDoH45F3MNNt_2jqbs6-_jGs1xi1HJA5FXwyUpMkK_WFP14Lo21cs5FqOiAar-qTZy4vGDUWT4ac8-HHmfi2Jrh68tdNa_cBK39-aNPol4upU8-fKakDw7DzzQZoZWYv00leOsIw4DxsrWZxdAnPkcmW-Ui1ZInxdvp4P7OBW9-Z9R3QHL0T95pWhucYNpzRFwVO4QBaV3sF7CT4Z09Vjiud88KmxcmXsRxYIOI05wjy5ClKSb1Ib3QrB2FbW7E9WqWwIpZiqXlSUMD6jD31DaodLPWPmis4BwJ-M1mw-7YU34XKNuYE91FC1aaK3RRkdyqWjR2ndlSuI-_D65CXosZwz_xS-kgiMZxaDgyExoH4TAPDGnGfC1JZM7wnIOn0NLH-YMd2Mh6HiHi-D0Eof9gq92UdtdzoWIZ3UEJVSYKY5Cx2i7L_OYc_COn8u1XTu313D2WLFObnz-_QAh7DA_hkKFNh-ceH7h1Ulk7-jEp9SqW9pNf2DzKKSjYB7seI44bEEUWbkPL-vROtNkb6MW66FKjWejXdL_vFNtMi0GKchabPPUOuXsharSvsm_8j3OBfGZizX7mQUgtsrWQ0B5uWnGTmmZLyaBUhlliG0CNS4_pI_pBAg_-FJk4FQ0_cs9lS1TrqXK9GyCVEIqYyS4dVQ836kLuH4Ox1z_LmOFo1mpXodxOgADMG_zkX5l8k56tpLTUPYxvmYSFi1kLkxk7_3Ynz4iDJkzqaL5dnk3U5Hl3ezeZWC0ABNnknHnEQmdSAlJ2cvN1SYiMThYN1t0sxQQoeKRlgM5SBhNlv4QHgiMWTlloLraGuGLqk-luPj16DdUlVnB-X7ulrk_ZXa1O_wQNqLO_uuf0VIG7MZUrIUFzpDRsrtaKuTMjOMR5gomZXQYDJMeIqsYyzsPNLnLxzJheHg-prGIiSojr4mimnLTykUw0riF8Dr02bVcwTh_cdiIu1F4aSxw3K9W4Rxgwjd5aKbniGbpLqEhoxaDOZSft4SPZpH6-KUJw4rFvBgNGcPFhb_3dzqOEfZqOMGC-nHs8ks4U4a1yNF03oFp1-PqEDFDIz_C70vHYF3tfwxqx4PUwLWbV4zW9fvFJTZuZK1U5JEYl02qSBm70CoO_8GpvJqkZvihPyZ2UAfZHiLZln2q2zr2dMV-EwKxNhSRCQxjI_68vU2ctEQs868_dCNx4S5Iq9ZsqeklYfxTVG3-2ilhX3V3CAeCw8vbykyb91oZA8khUdGUJNJ14TJt4G1H_zJSz6vq4qLBGuv_DRFMFbG-3C6bygjRlrmJ_HUMxNEgaGRfvkwI_yz0mZM7qx7UOK53gbNOpGB2XaSvBEFXjpPORHIAV0y1NGF3qQc4ZFXdF3_TUNN09opSD7pGyd80E0UgbyLQKdk_zR15sOyuC7yEJZeL-hcNXtoFMIReNY40wwSvxb39FsnGEODZwEBLZLNPKuHP8_COUQ_jusU6OHzC2NiwXn7N/https://www.amazon.com/stores/page/93CCB1DD-ABAE-4169-B8B8-8882023F4CB9/?_encoding=UTF8&store_ref=SB_A06605963LQAUODQCCZ53-A02519061QOYGO2VV66PZ&pd_rd_plhdr=t&aaxitk=37a9b0dac924f4c6a06c52a9a428e0d9&hsa_cr_id=0&lp_asins=B0D9VS4PV7%2CB0D9LFY675%2CB0D5CS5699&lp_query=mobile%20phones&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=uxU08&content-id=amzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724%3Aamzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_p=7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=aQKSQ&pd_rd_r=3460d774-9b6b-43c2-b02e-1c4655c878f9
+                    - generic:
+                      - generic:
+                        - link "Sponsored ad from SUPFINE. \"Translucent Matte Phone Case.\" Shop SUPFINE." [ref=e2014]:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JHhrJCrF_9Vj5MCE2iFnk7AAAAGc4Wy88wEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICAEB4UX/clv1c_ek-wxHHyFcbWTCmJHaohuvBwCmxCaGipYW0T4Du-t04yWRV3usif7KOfx2qPM9WwwxkpyH9nG5BI7dCLNyWpLZ5O_vLLyDEdVS0nfU__VM02B2CKiGZvJkq8Cnn0rGcr3Mo2CKDsUhkz6QdOaENccrzLIN-EqsVqYORzTDKS5uYvOSmud2qjh_cAY42tQ-_JR49wzFBxJ1-YtFdct0kDoH45F3MNNt_2jqbs6-_jGs1xi1HJA5FXwyUpMkK_WFP14Lo21cs5FqOiAar-qTZy4vGDUWT4ac8-HHmfi2Jrh68tdNa_cBK39-aNPol4upU8-fKakDw7DzzQZoZWYv00leOsIw4DxsrWZxdAnPkcmW-Ui1ZInxdvp4P7OBW9-Z9R3QHL0T95pWhucYNpzRFwVO4QBaV3sF7CT4Z09Vjiud88KmxcmXsRxYIOI05wjy5ClKSb1Ib3QrB2FbW7E9WqWwIpZiqXlSUMD6jD31DaodLPWPmis4BwJ-M1mw-7YU34XKNuYE91FC1aaK3RRkdyqWjR2ndlSuI-_D65CXosZwz_xS-kgiMZxaDgyExoH4TAPDGnGfC1JZM7wnIOn0NLH-YMd2Mh6HiHi-D0Eof9gq92UdtdzoWIZ3UEJVSYKY5Cx2i7L_OYc_COn8u1XTu313D2WLFObnz-_QAh7DA_hkKFNh-ceH7h1Ulk7-jEp9SqW9pNf2DzKKSjYB7seI44bEEUWbkPL-vROtNkb6MW66FKjWejXdL_vFNtMi0GKchabPPUOuXsharSvsm_8j3OBfGZizX7mQUgtsrWQ0B5uWnGTmmZLyaBUhlliG0CNS4_pI_pBAg_-FJk4FQ0_cs9lS1TrqXK9GyCVEIqYyS4dVQ836kLuH4Ox1z_LmOFo1mpXodxOgADMG_zkX5l8k56tpLTUPYxvmYSFi1kLkxk7_3Ynz4iDJkzqaL5dnk3U5Hl3ezeZWC0ABNnknHnEQmdSAlJ2cvN1SYiMThYN1t0sxQQoeKRlgM5SBhNlv4QHgiMWTlloLraGuGLqk-luPj16DdUlVnB-X7ulrk_ZXa1O_wQNqLO_uuf0VIG7MZUrIUFzpDRsrtaKuTMjOMR5gomZXQYDJMeIqsYyzsPNLnLxzJheHg-prGIiSojr4mimnLTykUw0riF8Dr02bVcwTh_cdiIu1F4aSxw3K9W4Rxgwjd5aKbniGbpLqEhoxaDOZSft4SPZpH6-KUJw4rFvBgNGcPFhb_3dzqOEfZqOMGC-nHs8ks4U4a1yNF03oFp1-PqEDFDIz_C70vHYF3tfwxqx4PUwLWbV4zW9fvFJTZuZK1U5JEYl02qSBm70CoO_8GpvJqkZvihPyZ2UAfZHiLZln2q2zr2dMV-EwKxNhSRCQxjI_68vU2ctEQs868_dCNx4S5Iq9ZsqeklYfxTVG3-2ilhX3V3CAeCw8vbykyb91oZA8khUdGUJNJ14TJt4G1H_zJSz6vq4qLBGuv_DRFMFbG-3C6bygjRlrmJ_HUMxNEgaGRfvkwI_yz0mZM7qx7UOK53gbNOpGB2XaSvBEFXjpPORHIAV0y1NGF3qQc4ZFXdF3_TUNN09opSD7pGyd80E0UgbyLQKdk_zR15sOyuC7yEJZeL-hcNXtoFMIReNY40wwSvxb39FsnGEODZwEBLZLNPKuHP8_COUQ_jusU6OHzC2NiwXn7N/https://www.amazon.com/stores/page/93CCB1DD-ABAE-4169-B8B8-8882023F4CB9/?_encoding=UTF8&store_ref=SB_A06605963LQAUODQCCZ53-A02519061QOYGO2VV66PZ&pd_rd_plhdr=t&aaxitk=37a9b0dac924f4c6a06c52a9a428e0d9&hsa_cr_id=0&lp_asins=B0D9VS4PV7%2CB0D9LFY675%2CB0D5CS5699&lp_query=mobile%20phones&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_asin&pd_rd_w=uxU08&content-id=amzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724%3Aamzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_p=7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=aQKSQ&pd_rd_r=3460d774-9b6b-43c2-b02e-1c4655c878f9
+                          - img "Sponsored ad from SUPFINE. \"Translucent Matte Phone Case.\" Shop SUPFINE." [ref=e2015]
+                        - generic:
+                          - link:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JHhrJCrF_9Vj5MCE2iFnk7AAAAGc4Wy88wEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICAEB4UX/clv1c_ek-wxHHyFcbWTCmJHaohuvBwCmxCaGipYW0T4Du-t04yWRV3usif7KOfx2qPM9WwwxkpyH9nG5BI7dCLNyWpLZ5O_vLLyDEdVS0nfU__VM02B2CKiGZvJkq8Cnn0rGcr3Mo2CKDsUhkz6QdOaENccrzLIN-EqsVqYORzTDKS5uYvOSmud2qjh_cAY42tQ-_JR49wzFBxJ1-YtFdct0kDoH45F3MNNt_2jqbs6-_jGs1xi1HJA5FXwyUpMkK_WFP14Lo21cs5FqOiAar-qTZy4vGDUWT4ac8-HHmfi2Jrh68tdNa_cBK39-aNPol4upU8-fKakDw7DzzQZoZWYv00leOsIw4DxsrWZxdAnPkcmW-Ui1ZInxdvp4P7OBW9-Z9R3QHL0T95pWhucYNpzRFwVO4QBaV3sF7CT4Z09Vjiud88KmxcmXsRxYIOI05wjy5ClKSb1Ib3QrB2FbW7E9WqWwIpZiqXlSUMD6jD31DaodLPWPmis4BwJ-M1mw-7YU34XKNuYE91FC1aaK3RRkdyqWjR2ndlSuI-_D65CXosZwz_xS-kgiMZxaDgyExoH4TAPDGnGfC1JZM7wnIOn0NLH-YMd2Mh6HiHi-D0Eof9gq92UdtdzoWIZ3UEJVSYKY5Cx2i7L_OYc_COn8u1XTu313D2WLFObnz-_QAh7DA_hkKFNh-ceH7h1Ulk7-jEp9SqW9pNf2DzKKSjYB7seI44bEEUWbkPL-vROtNkb6MW66FKjWejXdL_vFNtMi0GKchabPPUOuXsharSvsm_8j3OBfGZizX7mQUgtsrWQ0B5uWnGTmmZLyaBUhlliG0CNS4_pI_pBAg_-FJk4FQ0_cs9lS1TrqXK9GyCVEIqYyS4dVQ836kLuH4Ox1z_LmOFo1mpXodxOgADMG_zkX5l8k56tpLTUPYxvmYSFi1kLkxk7_3Ynz4iDJkzqaL5dnk3U5Hl3ezeZWC0ABNnknHnEQmdSAlJ2cvN1SYiMThYN1t0sxQQoeKRlgM5SBhNlv4QHgiMWTlloLraGuGLqk-luPj16DdUlVnB-X7ulrk_ZXa1O_wQNqLO_uuf0VIG7MZUrIUFzpDRsrtaKuTMjOMR5gomZXQYDJMeIqsYyzsPNLnLxzJheHg-prGIiSojr4mimnLTykUw0riF8Dr02bVcwTh_cdiIu1F4aSxw3K9W4Rxgwjd5aKbniGbpLqEhoxaDOZSft4SPZpH6-KUJw4rFvBgNGcPFhb_3dzqOEfZqOMGC-nHs8ks4U4a1yNF03oFp1-PqEDFDIz_C70vHYF3tfwxqx4PUwLWbV4zW9fvFJTZuZK1U5JEYl02qSBm70CoO_8GpvJqkZvihPyZ2UAfZHiLZln2q2zr2dMV-EwKxNhSRCQxjI_68vU2ctEQs868_dCNx4S5Iq9ZsqeklYfxTVG3-2ilhX3V3CAeCw8vbykyb91oZA8khUdGUJNJ14TJt4G1H_zJSz6vq4qLBGuv_DRFMFbG-3C6bygjRlrmJ_HUMxNEgaGRfvkwI_yz0mZM7qx7UOK53gbNOpGB2XaSvBEFXjpPORHIAV0y1NGF3qQc4ZFXdF3_TUNN09opSD7pGyd80E0UgbyLQKdk_zR15sOyuC7yEJZeL-hcNXtoFMIReNY40wwSvxb39FsnGEODZwEBLZLNPKuHP8_COUQ_jusU6OHzC2NiwXn7N/https://www.amazon.com/stores/page/93CCB1DD-ABAE-4169-B8B8-8882023F4CB9/?_encoding=UTF8&store_ref=SB_A06605963LQAUODQCCZ53-A02519061QOYGO2VV66PZ&pd_rd_plhdr=t&aaxitk=37a9b0dac924f4c6a06c52a9a428e0d9&hsa_cr_id=0&lp_asins=B0D9VS4PV7%2CB0D9LFY675%2CB0D5CS5699&lp_query=mobile%20phones&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=uxU08&content-id=amzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724%3Aamzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_p=7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=aQKSQ&pd_rd_r=3460d774-9b6b-43c2-b02e-1c4655c878f9
+                          - generic:
+                            - generic:
+                              - link "SUPFINE" [ref=e2016]:
+                                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JHhrJCrF_9Vj5MCE2iFnk7AAAAGc4Wy88wEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICAEB4UX/clv1c_ek-wxHHyFcbWTCmJHaohuvBwCmxCaGipYW0T4Du-t04yWRV3usif7KOfx2qPM9WwwxkpyH9nG5BI7dCLNyWpLZ5O_vLLyDEdVS0nfU__VM02B2CKiGZvJkq8Cnn0rGcr3Mo2CKDsUhkz6QdOaENccrzLIN-EqsVqYORzTDKS5uYvOSmud2qjh_cAY42tQ-_JR49wzFBxJ1-YtFdct0kDoH45F3MNNt_2jqbs6-_jGs1xi1HJA5FXwyUpMkK_WFP14Lo21cs5FqOiAar-qTZy4vGDUWT4ac8-HHmfi2Jrh68tdNa_cBK39-aNPol4upU8-fKakDw7DzzQZoZWYv00leOsIw4DxsrWZxdAnPkcmW-Ui1ZInxdvp4P7OBW9-Z9R3QHL0T95pWhucYNpzRFwVO4QBaV3sF7CT4Z09Vjiud88KmxcmXsRxYIOI05wjy5ClKSb1Ib3QrB2FbW7E9WqWwIpZiqXlSUMD6jD31DaodLPWPmis4BwJ-M1mw-7YU34XKNuYE91FC1aaK3RRkdyqWjR2ndlSuI-_D65CXosZwz_xS-kgiMZxaDgyExoH4TAPDGnGfC1JZM7wnIOn0NLH-YMd2Mh6HiHi-D0Eof9gq92UdtdzoWIZ3UEJVSYKY5Cx2i7L_OYc_COn8u1XTu313D2WLFObnz-_QAh7DA_hkKFNh-ceH7h1Ulk7-jEp9SqW9pNf2DzKKSjYB7seI44bEEUWbkPL-vROtNkb6MW66FKjWejXdL_vFNtMi0GKchabPPUOuXsharSvsm_8j3OBfGZizX7mQUgtsrWQ0B5uWnGTmmZLyaBUhlliG0CNS4_pI_pBAg_-FJk4FQ0_cs9lS1TrqXK9GyCVEIqYyS4dVQ836kLuH4Ox1z_LmOFo1mpXodxOgADMG_zkX5l8k56tpLTUPYxvmYSFi1kLkxk7_3Ynz4iDJkzqaL5dnk3U5Hl3ezeZWC0ABNnknHnEQmdSAlJ2cvN1SYiMThYN1t0sxQQoeKRlgM5SBhNlv4QHgiMWTlloLraGuGLqk-luPj16DdUlVnB-X7ulrk_ZXa1O_wQNqLO_uuf0VIG7MZUrIUFzpDRsrtaKuTMjOMR5gomZXQYDJMeIqsYyzsPNLnLxzJheHg-prGIiSojr4mimnLTykUw0riF8Dr02bVcwTh_cdiIu1F4aSxw3K9W4Rxgwjd5aKbniGbpLqEhoxaDOZSft4SPZpH6-KUJw4rFvBgNGcPFhb_3dzqOEfZqOMGC-nHs8ks4U4a1yNF03oFp1-PqEDFDIz_C70vHYF3tfwxqx4PUwLWbV4zW9fvFJTZuZK1U5JEYl02qSBm70CoO_8GpvJqkZvihPyZ2UAfZHiLZln2q2zr2dMV-EwKxNhSRCQxjI_68vU2ctEQs868_dCNx4S5Iq9ZsqeklYfxTVG3-2ilhX3V3CAeCw8vbykyb91oZA8khUdGUJNJ14TJt4G1H_zJSz6vq4qLBGuv_DRFMFbG-3C6bygjRlrmJ_HUMxNEgaGRfvkwI_yz0mZM7qx7UOK53gbNOpGB2XaSvBEFXjpPORHIAV0y1NGF3qQc4ZFXdF3_TUNN09opSD7pGyd80E0UgbyLQKdk_zR15sOyuC7yEJZeL-hcNXtoFMIReNY40wwSvxb39FsnGEODZwEBLZLNPKuHP8_COUQ_jusU6OHzC2NiwXn7N/https://www.amazon.com/stores/page/93CCB1DD-ABAE-4169-B8B8-8882023F4CB9/?_encoding=UTF8&store_ref=SB_A06605963LQAUODQCCZ53-A02519061QOYGO2VV66PZ&pd_rd_plhdr=t&aaxitk=37a9b0dac924f4c6a06c52a9a428e0d9&hsa_cr_id=0&lp_asins=B0D9VS4PV7%2CB0D9LFY675%2CB0D5CS5699&lp_query=mobile%20phones&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=uxU08&content-id=amzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724%3Aamzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_p=7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=aQKSQ&pd_rd_r=3460d774-9b6b-43c2-b02e-1c4655c878f9
+                                - img "SUPFINE" [ref=e2017]
+                              - link "Translucent Matte Phone Case" [ref=e2018]:
+                                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JHhrJCrF_9Vj5MCE2iFnk7AAAAGc4Wy88wEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICAEB4UX/clv1c_ek-wxHHyFcbWTCmJHaohuvBwCmxCaGipYW0T4Du-t04yWRV3usif7KOfx2qPM9WwwxkpyH9nG5BI7dCLNyWpLZ5O_vLLyDEdVS0nfU__VM02B2CKiGZvJkq8Cnn0rGcr3Mo2CKDsUhkz6QdOaENccrzLIN-EqsVqYORzTDKS5uYvOSmud2qjh_cAY42tQ-_JR49wzFBxJ1-YtFdct0kDoH45F3MNNt_2jqbs6-_jGs1xi1HJA5FXwyUpMkK_WFP14Lo21cs5FqOiAar-qTZy4vGDUWT4ac8-HHmfi2Jrh68tdNa_cBK39-aNPol4upU8-fKakDw7DzzQZoZWYv00leOsIw4DxsrWZxdAnPkcmW-Ui1ZInxdvp4P7OBW9-Z9R3QHL0T95pWhucYNpzRFwVO4QBaV3sF7CT4Z09Vjiud88KmxcmXsRxYIOI05wjy5ClKSb1Ib3QrB2FbW7E9WqWwIpZiqXlSUMD6jD31DaodLPWPmis4BwJ-M1mw-7YU34XKNuYE91FC1aaK3RRkdyqWjR2ndlSuI-_D65CXosZwz_xS-kgiMZxaDgyExoH4TAPDGnGfC1JZM7wnIOn0NLH-YMd2Mh6HiHi-D0Eof9gq92UdtdzoWIZ3UEJVSYKY5Cx2i7L_OYc_COn8u1XTu313D2WLFObnz-_QAh7DA_hkKFNh-ceH7h1Ulk7-jEp9SqW9pNf2DzKKSjYB7seI44bEEUWbkPL-vROtNkb6MW66FKjWejXdL_vFNtMi0GKchabPPUOuXsharSvsm_8j3OBfGZizX7mQUgtsrWQ0B5uWnGTmmZLyaBUhlliG0CNS4_pI_pBAg_-FJk4FQ0_cs9lS1TrqXK9GyCVEIqYyS4dVQ836kLuH4Ox1z_LmOFo1mpXodxOgADMG_zkX5l8k56tpLTUPYxvmYSFi1kLkxk7_3Ynz4iDJkzqaL5dnk3U5Hl3ezeZWC0ABNnknHnEQmdSAlJ2cvN1SYiMThYN1t0sxQQoeKRlgM5SBhNlv4QHgiMWTlloLraGuGLqk-luPj16DdUlVnB-X7ulrk_ZXa1O_wQNqLO_uuf0VIG7MZUrIUFzpDRsrtaKuTMjOMR5gomZXQYDJMeIqsYyzsPNLnLxzJheHg-prGIiSojr4mimnLTykUw0riF8Dr02bVcwTh_cdiIu1F4aSxw3K9W4Rxgwjd5aKbniGbpLqEhoxaDOZSft4SPZpH6-KUJw4rFvBgNGcPFhb_3dzqOEfZqOMGC-nHs8ks4U4a1yNF03oFp1-PqEDFDIz_C70vHYF3tfwxqx4PUwLWbV4zW9fvFJTZuZK1U5JEYl02qSBm70CoO_8GpvJqkZvihPyZ2UAfZHiLZln2q2zr2dMV-EwKxNhSRCQxjI_68vU2ctEQs868_dCNx4S5Iq9ZsqeklYfxTVG3-2ilhX3V3CAeCw8vbykyb91oZA8khUdGUJNJ14TJt4G1H_zJSz6vq4qLBGuv_DRFMFbG-3C6bygjRlrmJ_HUMxNEgaGRfvkwI_yz0mZM7qx7UOK53gbNOpGB2XaSvBEFXjpPORHIAV0y1NGF3qQc4ZFXdF3_TUNN09opSD7pGyd80E0UgbyLQKdk_zR15sOyuC7yEJZeL-hcNXtoFMIReNY40wwSvxb39FsnGEODZwEBLZLNPKuHP8_COUQ_jusU6OHzC2NiwXn7N/https://www.amazon.com/stores/page/93CCB1DD-ABAE-4169-B8B8-8882023F4CB9/?_encoding=UTF8&store_ref=SB_A06605963LQAUODQCCZ53-A02519061QOYGO2VV66PZ&pd_rd_plhdr=t&aaxitk=37a9b0dac924f4c6a06c52a9a428e0d9&hsa_cr_id=0&lp_asins=B0D9VS4PV7%2CB0D9LFY675%2CB0D5CS5699&lp_query=mobile%20phones&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=uxU08&content-id=amzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724%3Aamzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_p=7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=aQKSQ&pd_rd_r=3460d774-9b6b-43c2-b02e-1c4655c878f9
+                                - generic [ref=e2019]:
+                                  - generic [ref=e2020]: Translucent Matte Phone Case
+                                  - generic [ref=e2021]: Translucent Matte Phone Case
+                              - link "Shop SUPFINE" [ref=e2022]:
+                                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JHhrJCrF_9Vj5MCE2iFnk7AAAAGc4Wy88wEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDIgICAEB4UX/clv1c_ek-wxHHyFcbWTCmJHaohuvBwCmxCaGipYW0T4Du-t04yWRV3usif7KOfx2qPM9WwwxkpyH9nG5BI7dCLNyWpLZ5O_vLLyDEdVS0nfU__VM02B2CKiGZvJkq8Cnn0rGcr3Mo2CKDsUhkz6QdOaENccrzLIN-EqsVqYORzTDKS5uYvOSmud2qjh_cAY42tQ-_JR49wzFBxJ1-YtFdct0kDoH45F3MNNt_2jqbs6-_jGs1xi1HJA5FXwyUpMkK_WFP14Lo21cs5FqOiAar-qTZy4vGDUWT4ac8-HHmfi2Jrh68tdNa_cBK39-aNPol4upU8-fKakDw7DzzQZoZWYv00leOsIw4DxsrWZxdAnPkcmW-Ui1ZInxdvp4P7OBW9-Z9R3QHL0T95pWhucYNpzRFwVO4QBaV3sF7CT4Z09Vjiud88KmxcmXsRxYIOI05wjy5ClKSb1Ib3QrB2FbW7E9WqWwIpZiqXlSUMD6jD31DaodLPWPmis4BwJ-M1mw-7YU34XKNuYE91FC1aaK3RRkdyqWjR2ndlSuI-_D65CXosZwz_xS-kgiMZxaDgyExoH4TAPDGnGfC1JZM7wnIOn0NLH-YMd2Mh6HiHi-D0Eof9gq92UdtdzoWIZ3UEJVSYKY5Cx2i7L_OYc_COn8u1XTu313D2WLFObnz-_QAh7DA_hkKFNh-ceH7h1Ulk7-jEp9SqW9pNf2DzKKSjYB7seI44bEEUWbkPL-vROtNkb6MW66FKjWejXdL_vFNtMi0GKchabPPUOuXsharSvsm_8j3OBfGZizX7mQUgtsrWQ0B5uWnGTmmZLyaBUhlliG0CNS4_pI_pBAg_-FJk4FQ0_cs9lS1TrqXK9GyCVEIqYyS4dVQ836kLuH4Ox1z_LmOFo1mpXodxOgADMG_zkX5l8k56tpLTUPYxvmYSFi1kLkxk7_3Ynz4iDJkzqaL5dnk3U5Hl3ezeZWC0ABNnknHnEQmdSAlJ2cvN1SYiMThYN1t0sxQQoeKRlgM5SBhNlv4QHgiMWTlloLraGuGLqk-luPj16DdUlVnB-X7ulrk_ZXa1O_wQNqLO_uuf0VIG7MZUrIUFzpDRsrtaKuTMjOMR5gomZXQYDJMeIqsYyzsPNLnLxzJheHg-prGIiSojr4mimnLTykUw0riF8Dr02bVcwTh_cdiIu1F4aSxw3K9W4Rxgwjd5aKbniGbpLqEhoxaDOZSft4SPZpH6-KUJw4rFvBgNGcPFhb_3dzqOEfZqOMGC-nHs8ks4U4a1yNF03oFp1-PqEDFDIz_C70vHYF3tfwxqx4PUwLWbV4zW9fvFJTZuZK1U5JEYl02qSBm70CoO_8GpvJqkZvihPyZ2UAfZHiLZln2q2zr2dMV-EwKxNhSRCQxjI_68vU2ctEQs868_dCNx4S5Iq9ZsqeklYfxTVG3-2ilhX3V3CAeCw8vbykyb91oZA8khUdGUJNJ14TJt4G1H_zJSz6vq4qLBGuv_DRFMFbG-3C6bygjRlrmJ_HUMxNEgaGRfvkwI_yz0mZM7qx7UOK53gbNOpGB2XaSvBEFXjpPORHIAV0y1NGF3qQc4ZFXdF3_TUNN09opSD7pGyd80E0UgbyLQKdk_zR15sOyuC7yEJZeL-hcNXtoFMIReNY40wwSvxb39FsnGEODZwEBLZLNPKuHP8_COUQ_jusU6OHzC2NiwXn7N/https://www.amazon.com/stores/page/93CCB1DD-ABAE-4169-B8B8-8882023F4CB9/?_encoding=UTF8&store_ref=SB_A06605963LQAUODQCCZ53-A02519061QOYGO2VV66PZ&pd_rd_plhdr=t&aaxitk=37a9b0dac924f4c6a06c52a9a428e0d9&hsa_cr_id=0&lp_asins=B0D9VS4PV7%2CB0D9LFY675%2CB0D5CS5699&lp_query=mobile%20phones&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_cta&pd_rd_w=uxU08&content-id=amzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724%3Aamzn1.sym.7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_p=7d5eb573-01e8-49db-b262-65baa247c724&pf_rd_r=37940YT69VXGWX42YHKG&pd_rd_wg=aQKSQ&pd_rd_r=3460d774-9b6b-43c2-b02e-1c4655c878f9
+                                - generic [ref=e2025]:
+                                  - text: Shop
+                                  - generic [ref=e2026]:
+                                    - text: SUPFINE
+                                    - img [ref=e2027]
+            - generic [ref=e2034]:
+              - heading "Need help?" [level=2] [ref=e2037]
+              - generic [ref=e2038]:
+                - link "Visit the help section" [ref=e2039]:
+                  - /url: /gp/help/customer/display.html?nodeId=468556
+                - text: or
+                - link "contact us" [ref=e2040]:
+                  - /url: /gp/help/customer/contact-us
+          - link "Go back to filtering menu" [ref=e2041]:
+            - /url: "#s-skipLinkTargetForFilterOptions"
+        - generic [ref=e2043]:
+          - link "Skip to main search results" [ref=e2044]:
+            - /url: "#s-skipLinkTargetForMainSearchResults"
+          - generic [ref=e2050]:
+            - group [ref=e2051]:
+              - heading "Popular Shopping Ideas" [level=2] [ref=e2052]
+              - list [ref=e2053]:
+                - listitem [ref=e2054]:
+                  - link "Samsung" [ref=e2056]:
+                    - /url: /s?k=samsung+mobile+phones&ref=sr_nr_p_rag_integrated_qb_0
+                - listitem [ref=e2057]:
+                  - link "5g" [ref=e2059]:
+                    - /url: /s?k=mobile+phones+5g&ref=sr_nr_p_rag_integrated_qb_1
+                - listitem [ref=e2060]:
+                  - link "On Sale" [ref=e2062]:
+                    - /url: /s?k=cell+phones+on+sale+clearance&ref=sr_nr_p_rag_integrated_qb_2
+                - listitem [ref=e2063]:
+                  - link "Oneplus" [ref=e2065]:
+                    - /url: /s?k=oneplus+mobile+phones&ref=sr_nr_p_rag_integrated_qb_3
+                - listitem [ref=e2066]:
+                  - button "See more" [ref=e2069]: See more
+            - separator [ref=e2071]
+            - group "Eligible for Free Shipping" [ref=e2072]:
+              - heading "Eligible for Free Shipping" [level=2] [ref=e2073]
+              - list "Eligible for Free Shipping" [ref=e2074]:
+                - listitem "Popular Shopping Ideas" [ref=e2075]:
+                  - link "Apply Free Shipping by Amazon filter to narrow results" [ref=e2077]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_76%3A2491146011&dc&qid=1773308525&rnid=2491144011&ref=sr_nr_p_76_1&ds=v1%3ALw7gkQRqhRG9dxnhOjWc1hxXK5WTwMdO3SR04xxrJoY
+                    - checkbox [ref=e2080] [cursor=pointer]
+                    - text: Free Shipping by Amazon
+                    - generic [ref=e2082]: Get FREE Shipping on eligible orders shipped by Amazon
+            - group "Delivery Day" [ref=e2083]:
+              - heading "Delivery Day" [level=2] [ref=e2084]
+              - list "Delivery Day" [ref=e2085]:
+                - listitem "Popular Shopping Ideas" [ref=e2086]:
+                  - link "Apply Get It by Tomorrow filter to narrow results" [ref=e2088]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_90%3A8308921011&dc&qid=1773308525&rnid=8308919011&ref=sr_nr_p_90_1&ds=v1%3ApdxShz1h7AQft6KOqjTe4O2HazAh1oXCsFsU9H4PjSU
+                    - checkbox [ref=e2091] [cursor=pointer]
+                    - text: Get It by Tomorrow
+            - group "Brands" [ref=e2093]:
+              - heading "Brands" [level=2] [ref=e2094]
+              - generic "Brands" [ref=e2095]:
+                - link "Clear" [ref=e2096]:
+                  - /url: /s?k=mobile+phones&dc&qid=1773308525&ref=sr_ex_p_123_0&ds=v1%3AjgXmpVrGddEemuH%2BGYwRvGPC8g5tC52cwLfl5PsHuNM
+                  - text: Clear
+              - list "Brands" [ref=e2098]:
+                - listitem "Popular Shopping Ideas" [ref=e2099]:
+                  - link "Remove Samsung filter to expand results" [ref=e2101]:
+                    - /url: /s?k=mobile+phones&dc&qid=1773308525&rnid=85457740011&ref=sr_nr_p_123_1&ds=v1%3ACKU1MuEbOi9hYmnlTwgFcIGY4833EOzO3sd6RIHlMZQ
+                    - checkbox [checked] [ref=e2104] [cursor=pointer]
+                    - text: Samsung
+                - listitem "Popular Shopping Ideas" [ref=e2106]:
+                  - link "Apply Motorola filter to narrow results" [ref=e2108]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A146762%257C46655&dc&qid=1773308525&rnid=85457740011&ref=sr_nr_p_123_2&ds=v1%3Acr%2BAMIcn91PpYESUnNwONo9ZjNj5EKQ8yeT5ej05SIc
+                    - checkbox [ref=e2111] [cursor=pointer]
+                    - text: Motorola
+                - listitem "Popular Shopping Ideas" [ref=e2113]:
+                  - link "Apply Apple filter to narrow results" [ref=e2115]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A110955%257C46655&dc&qid=1773308525&rnid=85457740011&ref=sr_nr_p_123_3&ds=v1%3AxKixaiNvI3L50OxbId3Zp4IZ8nQdpsP2ZZTatipL5lk
+                    - checkbox [ref=e2118] [cursor=pointer]
+                    - text: Apple
+                - listitem "Popular Shopping Ideas" [ref=e2120]:
+                  - link "Apply Google filter to narrow results" [ref=e2122]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A370584%257C46655&dc&qid=1773308525&rnid=85457740011&ref=sr_nr_p_123_4&ds=v1%3AxM0esT2%2FKaGOXtQ8992lCvgAs7B2dLHLJznCh%2FI0%2FWw
+                    - checkbox [ref=e2125] [cursor=pointer]
+                    - text: Google
+                - listitem "Popular Shopping Ideas" [ref=e2127]:
+                  - link "Apply OnePlus filter to narrow results" [ref=e2129]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A253649%257C46655&dc&qid=1773308525&rnid=85457740011&ref=sr_nr_p_123_5&ds=v1%3A3UwFD%2B3%2Fm4aCe4Y0BSuAIgzpl4orOKv73bqVpLUSXgE
+                    - checkbox [ref=e2132] [cursor=pointer]
+                    - text: OnePlus
+                - listitem "Popular Shopping Ideas" [ref=e2134]:
+                  - link "Apply Sony filter to narrow results" [ref=e2136]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A237204%257C46655&dc&qid=1773308525&rnid=85457740011&ref=sr_nr_p_123_6&ds=v1%3APOxgTGY4goeCNbp8domLX47JufoGAtCuCTODy59w3Aw
+                    - checkbox [ref=e2139] [cursor=pointer]
+                    - text: Sony
+                - listitem "Popular Shopping Ideas" [ref=e2141]:
+                  - link "Apply Nokia filter to narrow results" [ref=e2143]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A329744%257C46655&dc&qid=1773308525&rnid=85457740011&ref=sr_nr_p_123_7&ds=v1%3ACAzI4zb44qvSDygNWxoqujCQCIdkfPfS36FH6WhzNk0
+                    - checkbox [ref=e2146] [cursor=pointer]
+                    - text: Nokia
+                - listitem [ref=e2148]:
+                  - button "See more, Brands" [ref=e2151]: See more
+            - group [ref=e2153]:
+              - generic [ref=e2154]:
+                - generic [ref=e2155]: Price
+                - generic [ref=e2158]:
+                  - generic [ref=e2159]:
+                    - generic [ref=e2160]: $0
+                    - generic [ref=e2161]: –
+                    - generic [ref=e2162]: $1,300+
+                  - generic [ref=e2164]:
+                    - generic:
+                      - slider "Minimum price": "0"
+                    - generic [ref=e2165]:
+                      - slider "Maximum price": "148"
+              - list [ref=e2166]:
+                - listitem [ref=e2167]:
+                  - link "Up to $70" [ref=e2169]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_36%3A-7000&dc&qid=1773308525&rnid=14674871011&ref=sr_nr_p_36_1&ds=v1%3AK%2FgfxWmyt4%2FFGZuHNyzK%2Fqv6mSNXBd6lbgVf1q6vHng
+                - listitem [ref=e2170]:
+                  - link "$70 to $150" [ref=e2172]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_36%3A7000-15000&dc&qid=1773308525&rnid=14674871011&ref=sr_nr_p_36_2&ds=v1%3AOm2RADSC7poCRRP50aI5WZ%2BtPpdkitqI4dr%2F80vOvt4
+                - listitem [ref=e2173]:
+                  - link "$150 to $200" [ref=e2175]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_36%3A15000-20000&dc&qid=1773308525&rnid=14674871011&ref=sr_nr_p_36_3&ds=v1%3AIx4%2F4PnY9V5Mgqzsn4xmcLmY3fQ6OXAL37KrFH804vI
+                - listitem [ref=e2176]:
+                  - link "$200 to $250" [ref=e2178]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_36%3A20000-25000&dc&qid=1773308525&rnid=14674871011&ref=sr_nr_p_36_4&ds=v1%3AembulMmCKl9210ajOJwTV%2FP8Zrv7LhIuGY9Z3cvjNws
+                - listitem [ref=e2179]:
+                  - link "$250 & above" [ref=e2181]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_36%3A25000-&dc&qid=1773308525&rnid=14674871011&ref=sr_nr_p_36_5&ds=v1%3ASbNz%2BsyADIZmOXKQPeVGVAjzAd9gHNLRmqQqu1YIILo
+              - heading "Deals & Discounts" [level=2] [ref=e2182]
+              - list "Deals & Discounts" [ref=e2183]:
+                - listitem [ref=e2184]:
+                  - link "All Discounts" [ref=e2186]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_deal_type%3A23566065011&dc&qid=1773308525&rnid=23566063011&ref=sr_nr_p_n_deal_type_1&ds=v1%3AlT6sqe1Zn8N8TWjhv%2FI4Ui9PP2LyzM2lk3P8xIfiPu0
+            - group "Carrier" [ref=e2187]:
+              - heading "Carrier" [level=2] [ref=e2188]
+              - list "Carrier" [ref=e2189]:
+                - listitem "Popular Shopping Ideas" [ref=e2190]:
+                  - link "Apply AT&T Wireless filter to narrow results" [ref=e2192]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004183444091%3A17881856011&dc&qid=1773308525&rnid=17881854011&ref=sr_nr_p_n_g-1004183444091_1&ds=v1%3A3%2Fh8uim6f8nkbcW4WZTqXi8CCyYVzHyvKmrgab2VR68
+                    - checkbox [ref=e2195] [cursor=pointer]
+                    - text: AT&T Wireless
+                - listitem "Popular Shopping Ideas" [ref=e2197]:
+                  - link "Apply Boost Mobile filter to narrow results" [ref=e2199]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004183444091%3A17881858011&dc&qid=1773308525&rnid=17881854011&ref=sr_nr_p_n_g-1004183444091_2&ds=v1%3AC9mWoKFWrqb%2BNkmKpxDmWcE2OrW4iDR74v%2FTj0fNtu0
+                    - checkbox [ref=e2202] [cursor=pointer]
+                    - text: Boost Mobile
+                - listitem "Popular Shopping Ideas" [ref=e2204]:
+                  - link "Apply Cricket Wireless filter to narrow results" [ref=e2206]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004183444091%3A17881859011&dc&qid=1773308525&rnid=17881854011&ref=sr_nr_p_n_g-1004183444091_3&ds=v1%3A8pWPTyKdZKldnmKnw51AjshDhVGv5Z0igqMraPD5WEI
+                    - checkbox [ref=e2209] [cursor=pointer]
+                    - text: Cricket Wireless
+                - listitem "Popular Shopping Ideas" [ref=e2211]:
+                  - link "Apply Metro by T-Mobile filter to narrow results" [ref=e2213]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004183444091%3A17881863011&dc&qid=1773308525&rnid=17881854011&ref=sr_nr_p_n_g-1004183444091_4&ds=v1%3AlGtSzfG2RYqUUedaIFokQU65L%2BBDD2nIeo3Ib7a574Y
+                    - checkbox [ref=e2216] [cursor=pointer]
+                    - text: Metro by T-Mobile
+                - listitem "Popular Shopping Ideas" [ref=e2218]:
+                  - link "Apply Sprint filter to narrow results" [ref=e2220]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004183444091%3A17881867011&dc&qid=1773308525&rnid=17881854011&ref=sr_nr_p_n_g-1004183444091_5&ds=v1%3Ah9OBPBOcEvSR8iMM5vh%2FxNuAhmFoRUpkTaHm6fVWs30
+                    - checkbox [ref=e2223] [cursor=pointer]
+                    - text: Sprint
+                - listitem "Popular Shopping Ideas" [ref=e2225]:
+                  - link "Apply T-Mobile filter to narrow results" [ref=e2227]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004183444091%3A17881869011&dc&qid=1773308525&rnid=17881854011&ref=sr_nr_p_n_g-1004183444091_6&ds=v1%3AoqMs473cgrOb2S75XHMqt4iWrZWoy601AudXQG6332o
+                    - checkbox [ref=e2230] [cursor=pointer]
+                    - text: T-Mobile
+                - listitem "Popular Shopping Ideas" [ref=e2232]:
+                  - link "Apply TracFone Wireless filter to narrow results" [ref=e2234]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004183444091%3A17881871011&dc&qid=1773308525&rnid=17881854011&ref=sr_nr_p_n_g-1004183444091_7&ds=v1%3ArPrBLtFU1iEA8qkEBTHPhS4%2BvkXENuG6ioHdioRWJh8
+                    - checkbox [ref=e2237] [cursor=pointer]
+                    - text: TracFone Wireless
+                - listitem "Popular Shopping Ideas" [ref=e2239]:
+                  - link "Apply Unlocked filter to narrow results" [ref=e2241]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004183444091%3A21596696011&dc&qid=1773308525&rnid=17881854011&ref=sr_nr_p_n_g-1004183444091_8&ds=v1%3AvrB6EqKkYP2kBjZmEbUvMsJr%2BGd0yLLnsmXTExURZi4
+                    - checkbox [ref=e2244] [cursor=pointer]
+                    - text: Unlocked
+                - listitem "Popular Shopping Ideas" [ref=e2246]:
+                  - link "Apply Verizon Wireless filter to narrow results" [ref=e2248]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004183444091%3A17881873011&dc&qid=1773308525&rnid=17881854011&ref=sr_nr_p_n_g-1004183444091_9&ds=v1%3APDIEnFaZ0exB1CKPX5r%2Fw30i9OChCxzRelxKJOTd%2FA4
+                    - checkbox [ref=e2251] [cursor=pointer]
+                    - text: Verizon Wireless
+            - group "Customer Review" [ref=e2253]:
+              - heading "Customer Review" [level=2] [ref=e2254]
+              - list "Customer Review" [ref=e2255]:
+                - listitem [ref=e2256]:
+                  - link "Apply 4 Stars & Up filter to narrow results" [ref=e2259]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_72%3A2491149011&dc&qid=1773308525&rnid=2491147011&ref=sr_nr_p_72_1&ds=v1%3AR48cGVv6gSV4sFPXznn1kwxQOqyUc%2FfIGzdOlLgycPI
+                    - generic [ref=e2261]: 4 Stars
+                    - text: "& Up"
+            - group "Storage Capacity" [ref=e2262]:
+              - heading "Storage Capacity" [level=2] [ref=e2263]
+              - list "Storage Capacity" [ref=e2264]:
+                - listitem "Popular Shopping Ideas" [ref=e2265]:
+                  - link "Apply Up to 3.9 GB filter to narrow results" [ref=e2267]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003492455111%3A25926954011&dc&qid=1773308525&rnid=25926948011&ref=sr_nr_p_n_g-1003492455111_1&ds=v1%3A8efgapiVJ8wYvMeocLun3QOK7sXn8jkm8LaxsfAJZtQ
+                    - checkbox [ref=e2270] [cursor=pointer]
+                    - text: Up to 3.9 GB
+                - listitem "Popular Shopping Ideas" [ref=e2272]:
+                  - link "Apply 4 GB filter to narrow results" [ref=e2274]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003492455111%3A25926956011&dc&qid=1773308525&rnid=25926948011&ref=sr_nr_p_n_g-1003492455111_2&ds=v1%3AQNj38YQ3ef4W7BitpSZoE4XffauQ7pgmuKHi23Ef8%2FI
+                    - checkbox [ref=e2277] [cursor=pointer]
+                    - text: 4 GB
+                - listitem "Popular Shopping Ideas" [ref=e2279]:
+                  - link "Apply 8 GB filter to narrow results" [ref=e2281]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003492455111%3A25926952011&dc&qid=1773308525&rnid=25926948011&ref=sr_nr_p_n_g-1003492455111_3&ds=v1%3Aqct4RuuxaD%2Fqf%2B9bS7t2Nd9L37y%2FWbYnqyATPCzXwEI
+                    - checkbox [ref=e2284] [cursor=pointer]
+                    - text: 8 GB
+                - listitem "Popular Shopping Ideas" [ref=e2286]:
+                  - link "Apply 16 GB filter to narrow results" [ref=e2288]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003492455111%3A25926958011&dc&qid=1773308525&rnid=25926948011&ref=sr_nr_p_n_g-1003492455111_4&ds=v1%3AeAjLJREYsuDdIK9hvxUHVHgPzFUUJWlTRioGIj3E8gY
+                    - checkbox [ref=e2291] [cursor=pointer]
+                    - text: 16 GB
+                - listitem "Popular Shopping Ideas" [ref=e2293]:
+                  - link "Apply 32 GB filter to narrow results" [ref=e2295]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003492455111%3A108501312011&dc&qid=1773308525&rnid=25926948011&ref=sr_nr_p_n_g-1003492455111_5&ds=v1%3AVmMXlCl6Sgy1Xlb7fE6VG6u9SQEnDNft8al8PP25IS0
+                    - checkbox [ref=e2298] [cursor=pointer]
+                    - text: 32 GB
+                - listitem "Popular Shopping Ideas" [ref=e2300]:
+                  - link "Apply 64 GB filter to narrow results" [ref=e2302]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003492455111%3A108501315011&dc&qid=1773308525&rnid=25926948011&ref=sr_nr_p_n_g-1003492455111_6&ds=v1%3AogRa0b7CIPTJzJtTHCiwOTR5CnvzNRVzneGm4L2MHm0
+                    - checkbox [ref=e2305] [cursor=pointer]
+                    - text: 64 GB
+                - listitem "Popular Shopping Ideas" [ref=e2307]:
+                  - link "Apply 128 GB filter to narrow results" [ref=e2309]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003492455111%3A108501313011&dc&qid=1773308525&rnid=25926948011&ref=sr_nr_p_n_g-1003492455111_7&ds=v1%3ASBMkbOISbdzsN5YNA8YGkzAzLpghNFNg5MlsFDIcGuM
+                    - checkbox [ref=e2312] [cursor=pointer]
+                    - text: 128 GB
+                - listitem "Popular Shopping Ideas" [ref=e2314]:
+                  - link "Apply 256 GB filter to narrow results" [ref=e2316]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003492455111%3A108501314011&dc&qid=1773308525&rnid=25926948011&ref=sr_nr_p_n_g-1003492455111_8&ds=v1%3AlDpRTWNKxWXlK%2BKvicPfsiBY1pN2DIGTzK7h%2BObVyhM
+                    - checkbox [ref=e2319] [cursor=pointer]
+                    - text: 256 GB
+                - listitem "Popular Shopping Ideas" [ref=e2321]:
+                  - link "Apply 512 GB & above filter to narrow results" [ref=e2323]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003492455111%3A120222017011&dc&qid=1773308525&rnid=25926948011&ref=sr_nr_p_n_g-1003492455111_9&ds=v1%3Ag63qyXjQxqsPmyN6gBemKnhbSg3UaoCsYDr8vannSJs
+                    - checkbox [ref=e2326] [cursor=pointer]
+                    - text: 512 GB & above
+            - group "Operating System Version" [ref=e2328]:
+              - heading "Operating System Version" [level=2] [ref=e2329]
+              - list "Operating System Version" [ref=e2330]:
+                - listitem "Popular Shopping Ideas" [ref=e2331]:
+                  - link "Apply Android 14 filter to narrow results" [ref=e2333]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003517064111%3A206815308011&dc&qid=1773308525&rnid=36816607011&ref=sr_nr_p_n_g-1003517064111_1&ds=v1%3ADrobGoAVenmG%2BYAWIFCkQ3RbljDE5AJQeHPluRJA4AI
+                    - checkbox [ref=e2336] [cursor=pointer]
+                    - text: Android 14
+                - listitem "Popular Shopping Ideas" [ref=e2338]:
+                  - link "Apply Android 10.0 filter to narrow results" [ref=e2340]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003517064111%3A36816640011&dc&qid=1773308525&rnid=36816607011&ref=sr_nr_p_n_g-1003517064111_2&ds=v1%3AJWkSzF%2BJSD3GGLKwxAnYpitz8ApFcRt3EbNb2fYvCsc
+                    - checkbox [ref=e2343] [cursor=pointer]
+                    - text: Android 10.0
+                - listitem "Popular Shopping Ideas" [ref=e2345]:
+                  - link "Apply Android 13.0 filter to narrow results" [ref=e2347]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003517064111%3A36816631011&dc&qid=1773308525&rnid=36816607011&ref=sr_nr_p_n_g-1003517064111_3&ds=v1%3A2THQO5v4Q18%2FZohYRZdspqnbwxVnnRBMTdOLmiAAi3k
+                    - checkbox [ref=e2350] [cursor=pointer]
+                    - text: Android 13.0
+                - listitem "Popular Shopping Ideas" [ref=e2352]:
+                  - link "Apply Android 11.0 filter to narrow results" [ref=e2354]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003517064111%3A36816644011&dc&qid=1773308525&rnid=36816607011&ref=sr_nr_p_n_g-1003517064111_4&ds=v1%3A11g1ncRpX3ITscs57Nuo%2B%2BjwskOJiI%2FTBsPn7zbsPYo
+                    - checkbox [ref=e2357] [cursor=pointer]
+                    - text: Android 11.0
+                - listitem "Popular Shopping Ideas" [ref=e2359]:
+                  - link "Apply Android 12.0 filter to narrow results" [ref=e2361]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003517064111%3A36816641011&dc&qid=1773308525&rnid=36816607011&ref=sr_nr_p_n_g-1003517064111_5&ds=v1%3AQpccMuUDfck2mZUH0r6tbSfVpRqwL9DnxI5XnSGahnc
+                    - checkbox [ref=e2364] [cursor=pointer]
+                    - text: Android 12.0
+                - listitem "Popular Shopping Ideas" [ref=e2366]:
+                  - link "Apply Android 9.0 filter to narrow results" [ref=e2368]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003517064111%3A36816651011&dc&qid=1773308525&rnid=36816607011&ref=sr_nr_p_n_g-1003517064111_6&ds=v1%3AK80wwkf2YY6nWUTLXqlDfpV3rOG7GQ0V5vAjQ66%2FEYs
+                    - checkbox [ref=e2371] [cursor=pointer]
+                    - text: Android 9.0
+                - listitem "Popular Shopping Ideas" [ref=e2373]:
+                  - link "Apply Android 4.0 filter to narrow results" [ref=e2375]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003517064111%3A36816630011&dc&qid=1773308525&rnid=36816607011&ref=sr_nr_p_n_g-1003517064111_7&ds=v1%3AVYfgikTP2D%2FtwemT6wdz42%2Bi%2BEeTi04pfp4Xe1T7eeA
+                    - checkbox [ref=e2378] [cursor=pointer]
+                    - text: Android 4.0
+                - listitem [ref=e2380]:
+                  - button "See more, Operating System Version" [ref=e2383]: See more
+            - group "Condition" [ref=e2385]:
+              - heading "Condition" [level=2] [ref=e2386]
+              - list "Condition" [ref=e2387]:
+                - listitem "Popular Shopping Ideas" [ref=e2388]:
+                  - link "Apply New filter to narrow results" [ref=e2390]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_condition-type%3A6503240011&dc&qid=1773308525&rnid=6503239011&ref=sr_nr_p_n_condition-type_1&ds=v1%3AS2ocP0WgQqBVa5jVXvD3KfDVvU4b%2FOvBx20f0ZItd9Q
+                    - checkbox [ref=e2393] [cursor=pointer]
+                    - text: New
+                - listitem "Popular Shopping Ideas" [ref=e2395]:
+                  - link "Apply Renewed filter to narrow results" [ref=e2397]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_condition-type%3A16907722011&dc&qid=1773308525&rnid=6503239011&ref=sr_nr_p_n_condition-type_2&ds=v1%3ATC6nr6aJo7dM%2FfbuVGQacUV2LQvydW2VNYzcV0VAfto
+                    - checkbox [ref=e2400] [cursor=pointer]
+                    - text: Renewed
+                - listitem "Popular Shopping Ideas" [ref=e2402]:
+                  - link "Apply Used filter to narrow results" [ref=e2404]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_condition-type%3A6503242011&dc&qid=1773308525&rnid=6503239011&ref=sr_nr_p_n_condition-type_3&ds=v1%3AQKJBP%2FyzIPexZSd3mO%2F82lrnrbUyz%2FMWYjr3vWPyNik
+                    - checkbox [ref=e2407] [cursor=pointer]
+                    - text: Used
+            - group "Model Year" [ref=e2409]:
+              - heading "Model Year" [level=2] [ref=e2410]
+              - list "Model Year" [ref=e2411]:
+                - listitem "Popular Shopping Ideas" [ref=e2412]:
+                  - link "Apply 2024 filter to narrow results" [ref=e2414]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004218864091%3A23732470011&dc&qid=1773308525&rnid=4972967011&ref=sr_nr_p_n_g-1004218864091_1&ds=v1%3A5w2d1BS%2BKZgQp20nG1rRUFFDjCAmTa3m6amQoimhce0
+                    - checkbox [ref=e2417] [cursor=pointer]
+                    - text: "2024"
+                - listitem "Popular Shopping Ideas" [ref=e2419]:
+                  - link "Apply 2023 filter to narrow results" [ref=e2421]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004218864091%3A23732468011&dc&qid=1773308525&rnid=4972967011&ref=sr_nr_p_n_g-1004218864091_2&ds=v1%3A68raqkAmZY4UAJSuxGtV65IybLk1%2FMwQzAFMDx0YkAc
+                    - checkbox [ref=e2424] [cursor=pointer]
+                    - text: "2023"
+                - listitem "Popular Shopping Ideas" [ref=e2426]:
+                  - link "Apply 2022 filter to narrow results" [ref=e2428]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004218864091%3A23732472011&dc&qid=1773308525&rnid=4972967011&ref=sr_nr_p_n_g-1004218864091_3&ds=v1%3AGE7AwsEAQ92ubygffvcIkfYDGEh75EqQXocf%2BrZJU2Q
+                    - checkbox [ref=e2431] [cursor=pointer]
+                    - text: "2022"
+                - listitem "Popular Shopping Ideas" [ref=e2433]:
+                  - link "Apply 2021 filter to narrow results" [ref=e2435]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004218864091%3A23478599011&dc&qid=1773308525&rnid=4972967011&ref=sr_nr_p_n_g-1004218864091_4&ds=v1%3AHXiugIcDapdZR%2FrZmLGiuo%2BJNaJ5zE51yftmu4hkkhI
+                    - checkbox [ref=e2438] [cursor=pointer]
+                    - text: "2021"
+                - listitem "Popular Shopping Ideas" [ref=e2440]:
+                  - link "Apply 2020 filter to narrow results" [ref=e2442]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004218864091%3A21103541011&dc&qid=1773308525&rnid=4972967011&ref=sr_nr_p_n_g-1004218864091_5&ds=v1%3AKD4UOlCq5KPStFVDAnOdcl39ER1tY%2BdiS%2BV4roLlksk
+                    - checkbox [ref=e2445] [cursor=pointer]
+                    - text: "2020"
+                - listitem "Popular Shopping Ideas" [ref=e2447]:
+                  - link "Apply 2019 filter to narrow results" [ref=e2449]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004218864091%3A18778665011&dc&qid=1773308525&rnid=4972967011&ref=sr_nr_p_n_g-1004218864091_6&ds=v1%3AQloOrOf7j4j2jqiPvR63uQoWb4T%2F1cZLW%2BQ%2Be%2FJAde8
+                    - checkbox [ref=e2452] [cursor=pointer]
+                    - text: "2019"
+                - listitem "Popular Shopping Ideas" [ref=e2454]:
+                  - link "Apply 2018 filter to narrow results" [ref=e2456]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004218864091%3A17599302011&dc&qid=1773308525&rnid=4972967011&ref=sr_nr_p_n_g-1004218864091_7&ds=v1%3AdYZnjjAF3Gfg2t59yxx8TUHDmHaRVMj7%2F3QtA%2Fc0Dg4
+                    - checkbox [ref=e2459] [cursor=pointer]
+                    - text: "2018"
+                - listitem [ref=e2461]:
+                  - button "See more, Model Year" [ref=e2464]: See more
+            - group "Screen Size" [ref=e2466]:
+              - heading "Screen Size" [level=2] [ref=e2467]
+              - list "Screen Size" [ref=e2468]:
+                - listitem "Popular Shopping Ideas" [ref=e2469]:
+                  - link "Apply Up to 4.9 in filter to narrow results" [ref=e2471]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_feature_browse-bin%3A212270917011&dc&qid=1773308525&rnid=212270913011&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3AoY1es6YCO%2BT6mlRXYrcz0wsfSLvdIvZHyaPsZr3%2BDDI
+                    - checkbox [ref=e2474] [cursor=pointer]
+                    - text: Up to 4.9 in
+                - listitem "Popular Shopping Ideas" [ref=e2476]:
+                  - link "Apply 5 to 5.9 in filter to narrow results" [ref=e2478]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_feature_browse-bin%3A212270914011&dc&qid=1773308525&rnid=212270913011&ref=sr_nr_p_n_feature_browse-bin_2&ds=v1%3Ag6F1MRMUxc0gM%2F52uSufj9lIg2nzcetOXFqTPFD4bUI
+                    - checkbox [ref=e2481] [cursor=pointer]
+                    - text: 5 to 5.9 in
+                - listitem "Popular Shopping Ideas" [ref=e2483]:
+                  - link "Apply 6 to 6.9 in filter to narrow results" [ref=e2485]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_feature_browse-bin%3A212270919011&dc&qid=1773308525&rnid=212270913011&ref=sr_nr_p_n_feature_browse-bin_3&ds=v1%3AHHGKC5IXliMQG%2BJaPjZp5nTMWzVsvfsLqVuyLMEW4xA
+                    - checkbox [ref=e2488] [cursor=pointer]
+                    - text: 6 to 6.9 in
+                - listitem "Popular Shopping Ideas" [ref=e2490]:
+                  - link "Apply 7 in & above filter to narrow results" [ref=e2492]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_feature_browse-bin%3A212270918011&dc&qid=1773308525&rnid=212270913011&ref=sr_nr_p_n_feature_browse-bin_4&ds=v1%3A2WIwbK37pvKUGSyWvtcMYKQyvk3LtvQ9jih07KXY5R8
+                    - checkbox [ref=e2495] [cursor=pointer]
+                    - text: 7 in & above
+            - group "RAM Size" [ref=e2497]:
+              - heading "RAM Size" [level=2] [ref=e2498]
+              - list "RAM Size" [ref=e2499]:
+                - listitem "Popular Shopping Ideas" [ref=e2500]:
+                  - link "Apply 2 to 3.9 GB filter to narrow results" [ref=e2502]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003495121111%3A26277004011&dc&qid=1773308525&rnid=26276986011&ref=sr_nr_p_n_g-1003495121111_1&ds=v1%3Ac0h%2BeKMx0lGj6yn4nqtKQCKLKu%2Fh3u9MXt3kfpot5Yc
+                    - checkbox [ref=e2505] [cursor=pointer]
+                    - text: 2 to 3.9 GB
+                - listitem "Popular Shopping Ideas" [ref=e2507]:
+                  - link "Apply 4 to 5.9 GB filter to narrow results" [ref=e2509]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003495121111%3A26277007011&dc&qid=1773308525&rnid=26276986011&ref=sr_nr_p_n_g-1003495121111_2&ds=v1%3AOyPj7n8%2Bk4DaADQMbgMEgJzGc6pDHW%2BXjYPgaz36dI8
+                    - checkbox [ref=e2512] [cursor=pointer]
+                    - text: 4 to 5.9 GB
+                - listitem "Popular Shopping Ideas" [ref=e2514]:
+                  - link "Apply 6 to 7.9 GB filter to narrow results" [ref=e2516]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003495121111%3A26277002011&dc&qid=1773308525&rnid=26276986011&ref=sr_nr_p_n_g-1003495121111_3&ds=v1%3AnUqCiTXa2L5y0VQVN%2Fr3d%2Bw6OGNca1UT3Q9bokKKWKM
+                    - checkbox [ref=e2519] [cursor=pointer]
+                    - text: 6 to 7.9 GB
+                - listitem "Popular Shopping Ideas" [ref=e2521]:
+                  - link "Apply 8 to 9.9 GB filter to narrow results" [ref=e2523]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003495121111%3A26277003011&dc&qid=1773308525&rnid=26276986011&ref=sr_nr_p_n_g-1003495121111_4&ds=v1%3ARuqVL8rmqgZlK0qZJNmMJHKV2c%2Bjek3fnNABSvZW6K0
+                    - checkbox [ref=e2526] [cursor=pointer]
+                    - text: 8 to 9.9 GB
+                - listitem "Popular Shopping Ideas" [ref=e2528]:
+                  - link "Apply 10 GB & above filter to narrow results" [ref=e2530]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003495121111%3A26277005011&dc&qid=1773308525&rnid=26276986011&ref=sr_nr_p_n_g-1003495121111_5&ds=v1%3Ah%2BejX0CizDhrmquGGwLOOPCvWg2r7a9%2F8Qo9Ii6waUw
+                    - checkbox [ref=e2533] [cursor=pointer]
+                    - text: 10 GB & above
+            - group "Connectivity" [ref=e2535]:
+              - heading "Connectivity" [level=2] [ref=e2536]
+              - list "Connectivity" [ref=e2537]:
+                - listitem "Popular Shopping Ideas" [ref=e2538]:
+                  - link "Apply Bluetooth filter to narrow results" [ref=e2540]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002112230111%3A23488162011&dc&qid=1773308525&rnid=23488159011&ref=sr_nr_p_n_g-1002112230111_1&ds=v1%3AczlPotfc9mBg15jPymxEvqprqnS4Gikr9guSVXbJv7o
+                    - checkbox [ref=e2543] [cursor=pointer]
+                    - text: Bluetooth
+                - listitem "Popular Shopping Ideas" [ref=e2545]:
+                  - link "Apply NFC filter to narrow results" [ref=e2547]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002112230111%3A23488164011&dc&qid=1773308525&rnid=23488159011&ref=sr_nr_p_n_g-1002112230111_2&ds=v1%3AjqtRglWn4wVEIVgL0ES%2FmVlfJt4STiZQV2XnXbPTyBY
+                    - checkbox [ref=e2550] [cursor=pointer]
+                    - text: NFC
+                - listitem "Popular Shopping Ideas" [ref=e2552]:
+                  - link "Apply USB filter to narrow results" [ref=e2554]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002112230111%3A23488161011&dc&qid=1773308525&rnid=23488159011&ref=sr_nr_p_n_g-1002112230111_3&ds=v1%3Ar3lCD55%2BHQvHbAbyf40jWqKASbDaD1Apxxl%2BF82OEoM
+                    - checkbox [ref=e2557] [cursor=pointer]
+                    - text: USB
+                - listitem "Popular Shopping Ideas" [ref=e2559]:
+                  - link "Apply Wi-Fi filter to narrow results" [ref=e2561]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002112230111%3A23488163011&dc&qid=1773308525&rnid=23488159011&ref=sr_nr_p_n_g-1002112230111_4&ds=v1%3A7KQ7ncSEj4IoABOVDdkA%2FB1fihBGzyM%2BzrmN8vo1Ovs
+                    - checkbox [ref=e2564] [cursor=pointer]
+                    - text: Wi-Fi
+            - group "Top Brands" [ref=e2566]:
+              - heading "Top Brands" [level=2] [ref=e2567]
+              - list "Top Brands" [ref=e2568]:
+                - listitem "Popular Shopping Ideas" [ref=e2569]:
+                  - link "Apply Top Brands filter to narrow results" [ref=e2571]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101014971069111%3A119653281011&dc&qid=1773308525&rnid=119653280011&ref=sr_nr_p_n_g-101014971069111_1&ds=v1%3AMt6CmiED0YWBs95ithXafUrivyBzpXb25gXDmgMRrZA
+                    - checkbox [ref=e2574] [cursor=pointer]
+                    - text: Top Brands
+            - group "Battery Capacity" [ref=e2576]:
+              - heading "Battery Capacity" [level=2] [ref=e2577]
+              - list "Battery Capacity" [ref=e2578]:
+                - listitem "Popular Shopping Ideas" [ref=e2579]:
+                  - link "Apply Up to 2,999 mAh filter to narrow results" [ref=e2581]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015098008111%3A120185115011&dc&qid=1773308525&rnid=120185111011&ref=sr_nr_p_n_g-101015098008111_1&ds=v1%3Aqx1I5c2JrMjzIB8SJWMADaUUct9E7zAc7PrrGPZ0hMo
+                    - checkbox [ref=e2584] [cursor=pointer]
+                    - text: Up to 2,999 mAh
+                - listitem "Popular Shopping Ideas" [ref=e2586]:
+                  - link "Apply 3,000 to 3,999 mAh filter to narrow results" [ref=e2588]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015098008111%3A120185114011&dc&qid=1773308525&rnid=120185111011&ref=sr_nr_p_n_g-101015098008111_2&ds=v1%3AADjH8dQI4Jx1TUrv%2FUETy%2F5%2BH5bv93ri6l0UJKLwl%2F4
+                    - checkbox [ref=e2591] [cursor=pointer]
+                    - text: 3,000 to 3,999 mAh
+                - listitem "Popular Shopping Ideas" [ref=e2593]:
+                  - link "Apply 4,000 to 4,999 mAh filter to narrow results" [ref=e2595]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015098008111%3A120185112011&dc&qid=1773308525&rnid=120185111011&ref=sr_nr_p_n_g-101015098008111_3&ds=v1%3ATKGGZEc26iuszi3ML2Gg5R9hujPymsxU95mA%2BrEcx%2FA
+                    - checkbox [ref=e2598] [cursor=pointer]
+                    - text: 4,000 to 4,999 mAh
+                - listitem "Popular Shopping Ideas" [ref=e2600]:
+                  - link "Apply 5,000 to 5,999 mAh filter to narrow results" [ref=e2602]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015098008111%3A120185113011&dc&qid=1773308525&rnid=120185111011&ref=sr_nr_p_n_g-101015098008111_4&ds=v1%3Atk%2B0Uf3yPMgzw31iv7Zo99KKJMy0Mo%2FwcjwUVkOpICs
+                    - checkbox [ref=e2605] [cursor=pointer]
+                    - text: 5,000 to 5,999 mAh
+            - group "Water Resistance Level" [ref=e2607]:
+              - heading "Water Resistance Level" [level=2] [ref=e2608]
+              - list "Water Resistance Level" [ref=e2609]:
+                - listitem "Popular Shopping Ideas" [ref=e2610]:
+                  - link "Apply Not Water Resistant filter to narrow results" [ref=e2612]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004246264091%3A23484212011&dc&qid=1773308525&rnid=11636674011&ref=sr_nr_p_n_g-1004246264091_1&ds=v1%3Ay8uZ9ZfPtgC0zqcQFJTYB6qJrtIvAfRKY7TxdJhDBpQ
+                    - checkbox [ref=e2615] [cursor=pointer]
+                    - text: Not Water Resistant
+                - listitem "Popular Shopping Ideas" [ref=e2617]:
+                  - link "Apply Water-Resistant filter to narrow results" [ref=e2619]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004246264091%3A11636675011&dc&qid=1773308525&rnid=11636674011&ref=sr_nr_p_n_g-1004246264091_2&ds=v1%3AFnS7CQ37PSdfQCmU%2B1Byl817UH1lRumjsrDVXIHPhB0
+                    - checkbox [ref=e2622] [cursor=pointer]
+                    - text: Water-Resistant
+                - listitem "Popular Shopping Ideas" [ref=e2624]:
+                  - link "Apply Waterproof filter to narrow results" [ref=e2626]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004246264091%3A11636676011&dc&qid=1773308525&rnid=11636674011&ref=sr_nr_p_n_g-1004246264091_3&ds=v1%3AtbTOZ47%2BXQA%2F8j70ZGsdYVKZAsBS%2FtSXkuJirDi8Uno
+                    - checkbox [ref=e2629] [cursor=pointer]
+                    - text: Waterproof
+            - group "Color" [ref=e2631]:
+              - heading "Color" [level=2] [ref=e2632]
+              - list "Color" [ref=e2633]:
+                - listitem [ref=e2634]:
+                  - generic:
+                    - link "Apply Black filter to narrow results":
+                      - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004151068091%3A17352535011&dc&qid=1773308525&rnid=17352534011&ref=sr_nr_p_n_g-1004151068091_1&ds=v1%3AKzRQicCtUF14HinmKktd%2Fdav1oRX85uQhLBR%2BmRMzhQ
+                - listitem [ref=e2636]:
+                  - generic:
+                    - link "Apply Blue filter to narrow results":
+                      - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004151068091%3A17352545011&dc&qid=1773308525&rnid=17352534011&ref=sr_nr_p_n_g-1004151068091_2&ds=v1%3A%2BBmo83OjXJZ%2FsIONXIiJMV4f6jZxRE61TIkkWSzxWbs
+                - listitem [ref=e2638]:
+                  - generic:
+                    - link "Apply Grey filter to narrow results":
+                      - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004151068091%3A17352536011&dc&qid=1773308525&rnid=17352534011&ref=sr_nr_p_n_g-1004151068091_3&ds=v1%3ANH4Mdo7Z76R9Kr67lyydyLPNfZkRPDmwFdNt%2ByCjPqk
+                - listitem [ref=e2640]:
+                  - generic:
+                    - link "Apply White filter to narrow results":
+                      - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004151068091%3A17352537011&dc&qid=1773308525&rnid=17352534011&ref=sr_nr_p_n_g-1004151068091_4&ds=v1%3AtAXjijM2X5Uyk1NH5MzIh9MPUhk08I%2FEe6xoMG1vAXI
+                - listitem [ref=e2642]:
+                  - generic:
+                    - link "Apply Gold filter to narrow results":
+                      - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004151068091%3A17352547011&dc&qid=1773308525&rnid=17352534011&ref=sr_nr_p_n_g-1004151068091_5&ds=v1%3AH1zRwVPe4cHj5TnGbBJcNhLXlIXxaM7QjkQq3f2pulU
+                - listitem [ref=e2644]:
+                  - generic:
+                    - link "Apply Silver filter to narrow results":
+                      - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004151068091%3A17352548011&dc&qid=1773308525&rnid=17352534011&ref=sr_nr_p_n_g-1004151068091_6&ds=v1%3AmfVfIOYACwEpjLJi7%2BaoUn11PBs21MxT1XO4e5bSYFE
+                - listitem [ref=e2646]:
+                  - generic:
+                    - link "Apply Red filter to narrow results":
+                      - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004151068091%3A17352540011&dc&qid=1773308525&rnid=17352534011&ref=sr_nr_p_n_g-1004151068091_7&ds=v1%3ApZZmGw%2Fukj4rjJX8FcQ5ntCsGChbq7RIYoFOm7CoWss
+                - listitem [ref=e2648]:
+                  - generic:
+                    - link "Apply Pink filter to narrow results":
+                      - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004151068091%3A17352541011&dc&qid=1773308525&rnid=17352534011&ref=sr_nr_p_n_g-1004151068091_8&ds=v1%3Aj5fux4HEaUUmtq3uukiTvf7SfunLFmKdXzn5VO6CijM
+                - listitem [ref=e2650]:
+                  - generic:
+                    - link "Apply Green filter to narrow results":
+                      - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004151068091%3A17352544011&dc&qid=1773308525&rnid=17352534011&ref=sr_nr_p_n_g-1004151068091_9&ds=v1%3A%2BYdmh2Qc4NKyTFm0WF213zMGkNVM8g8OaqATZXKaQiU
+                - listitem [ref=e2652]:
+                  - generic:
+                    - link "Apply Purple filter to narrow results":
+                      - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004151068091%3A17352546011&dc&qid=1773308525&rnid=17352534011&ref=sr_nr_p_n_g-1004151068091_10&ds=v1%3A1lLlaiPO88P8atcuTBlFkW3N%2FHAagTf583A44ys3CGs
+                - listitem [ref=e2654]:
+                  - generic:
+                    - link "Apply Yellow filter to narrow results":
+                      - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004151068091%3A17352543011&dc&qid=1773308525&rnid=17352534011&ref=sr_nr_p_n_g-1004151068091_11&ds=v1%3Ac6jfuq9zt%2F%2FBrk403BvuRKxnrp4HZx%2FQspvyoemWLto
+            - group "SIM Card Slot Count" [ref=e2656]:
+              - heading "SIM Card Slot Count" [level=2] [ref=e2657]
+              - list "SIM Card Slot Count" [ref=e2658]:
+                - listitem "Popular Shopping Ideas" [ref=e2659]:
+                  - link "Apply Single SIM filter to narrow results" [ref=e2661]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002989427111%3A23627289011&dc&qid=1773308525&rnid=23627287011&ref=sr_nr_p_n_g-1002989427111_1&ds=v1%3A%2BRmdprExfUqqCH7K1RyiV6UHPjOqFz3FYCqU0hsSnRM
+                    - checkbox [ref=e2664] [cursor=pointer]
+                    - text: Single SIM
+                - listitem "Popular Shopping Ideas" [ref=e2666]:
+                  - link "Apply Dual SIM filter to narrow results" [ref=e2668]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002989427111%3A23627290011&dc&qid=1773308525&rnid=23627287011&ref=sr_nr_p_n_g-1002989427111_2&ds=v1%3AT6Q55%2B6XXR6kEOqKs5skQbRiUz2mOKiyaL%2F5pOeDK8g
+                    - checkbox [ref=e2671] [cursor=pointer]
+                    - text: Dual SIM
+                - listitem "Popular Shopping Ideas" [ref=e2673]:
+                  - link "Apply Quad SIM filter to narrow results" [ref=e2675]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002989427111%3A23627291011&dc&qid=1773308525&rnid=23627287011&ref=sr_nr_p_n_g-1002989427111_3&ds=v1%3AxEZRyIeivs2IwyA6W87JVxrqJBnJS0qIYMULQknDuQM
+                    - checkbox [ref=e2678] [cursor=pointer]
+                    - text: Quad SIM
+                - listitem "Popular Shopping Ideas" [ref=e2680]:
+                  - link "Apply E Sim filter to narrow results" [ref=e2682]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002989427111%3A207962852011&dc&qid=1773308525&rnid=23627287011&ref=sr_nr_p_n_g-1002989427111_4&ds=v1%3ACbszfTKU4R%2FjXwMBXo2%2B72UxsyiBXb4%2BuThphZ61xns
+                    - checkbox [ref=e2685] [cursor=pointer]
+                    - text: E Sim
+            - group "Seller" [ref=e2687]:
+              - heading "Seller" [level=2] [ref=e2688]
+              - list "Seller" [ref=e2689]:
+                - listitem "Popular Shopping Ideas" [ref=e2690]:
+                  - link "Apply NiziDeals (TE) filter to narrow results" [ref=e2692]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_6%3AA1AU4T92PDD75U&dc&qid=1773308525&rnid=2491153011&ref=sr_nr_p_6_1&ds=v1%3A9AuseepROkKKZ6BLrFD1dDiUmj2HRY8Qb9VPRXwEPSg
+                    - checkbox [ref=e2695] [cursor=pointer]
+                    - text: NiziDeals (TE)
+                - listitem "Popular Shopping Ideas" [ref=e2697]:
+                  - link "Apply Learbre Store Inc filter to narrow results" [ref=e2699]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_6%3AAGGFBHL50PS4D&dc&qid=1773308525&rnid=2491153011&ref=sr_nr_p_6_2&ds=v1%3AUCEJRBMZrXI%2BvNfBJj4nSg8O1btcEmlWELQbEsgk8J4
+                    - checkbox [ref=e2702] [cursor=pointer]
+                    - text: Learbre Store Inc
+                - listitem [ref=e2704]:
+                  - button "See more, Seller" [ref=e2707]: See more
+            - group "Display Type" [ref=e2709]:
+              - heading "Display Type" [level=2] [ref=e2710]
+              - list "Display Type" [ref=e2711]:
+                - listitem "Popular Shopping Ideas" [ref=e2712]:
+                  - link "Apply AMOLED filter to narrow results" [ref=e2714]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101013595158111%3A78258532011&dc&qid=1773308525&rnid=78258466011&ref=sr_nr_p_n_g-101013595158111_1&ds=v1%3A2k5GPKauTYxAEq6PaRt7ehEi5alTJQgLVtvsB6kh0ic
+                    - checkbox [ref=e2717] [cursor=pointer]
+                    - text: AMOLED
+                - listitem "Popular Shopping Ideas" [ref=e2719]:
+                  - link "Apply LCD filter to narrow results" [ref=e2721]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101013595158111%3A78258530011&dc&qid=1773308525&rnid=78258466011&ref=sr_nr_p_n_g-101013595158111_2&ds=v1%3ARo%2F%2Bn%2FKKXtzG4xWCjiARHhWsBBMgW%2FvpAqJ356%2BI7ZQ
+                    - checkbox [ref=e2724] [cursor=pointer]
+                    - text: LCD
+                - listitem "Popular Shopping Ideas" [ref=e2726]:
+                  - link "Apply OLED filter to narrow results" [ref=e2728]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101013595158111%3A78258533011&dc&qid=1773308525&rnid=78258466011&ref=sr_nr_p_n_g-101013595158111_3&ds=v1%3AfohQK6DUNU2zLbkF4gAa3XP3ALiebILndL1bnn6QG%2Fg
+                    - checkbox [ref=e2731] [cursor=pointer]
+                    - text: OLED
+            - group "Connector Type" [ref=e2733]:
+              - heading "Connector Type" [level=2] [ref=e2734]
+              - list "Connector Type" [ref=e2735]:
+                - listitem "Popular Shopping Ideas" [ref=e2736]:
+                  - link "Apply 3.5mm Jack filter to narrow results" [ref=e2738]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002085485111%3A23487393011&dc&qid=1773308525&rnid=23487388011&ref=sr_nr_p_n_g-1002085485111_1&ds=v1%3ADQM3FnuuBjRQ7XLY7KKrl2OxZk1NMdUvIn96Gu5mcpU
+                    - checkbox [ref=e2741] [cursor=pointer]
+                    - text: 3.5mm Jack
+                - listitem "Popular Shopping Ideas" [ref=e2743]:
+                  - link "Apply Lightning filter to narrow results" [ref=e2745]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002085485111%3A23487390011&dc&qid=1773308525&rnid=23487388011&ref=sr_nr_p_n_g-1002085485111_2&ds=v1%3A1%2BdhFAtQPg13IuGMjhm7y4avcxuZBy3dlkajokXQr9c
+                    - checkbox [ref=e2748] [cursor=pointer]
+                    - text: Lightning
+                - listitem "Popular Shopping Ideas" [ref=e2750]:
+                  - link "Apply Micro USB filter to narrow results" [ref=e2752]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002085485111%3A23487389011&dc&qid=1773308525&rnid=23487388011&ref=sr_nr_p_n_g-1002085485111_3&ds=v1%3ALmNADJy6fuZ2PdW%2F%2F3q%2BHoc6nQR%2B18TChQ5noZGwNJk
+                    - checkbox [ref=e2755] [cursor=pointer]
+                    - text: Micro USB
+                - listitem "Popular Shopping Ideas" [ref=e2757]:
+                  - link "Apply USB Type C filter to narrow results" [ref=e2759]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002085485111%3A23487392011&dc&qid=1773308525&rnid=23487388011&ref=sr_nr_p_n_g-1002085485111_4&ds=v1%3ApurhI%2FMngxqMzkA68unBiyV0liHQkBJI4oz%2Bjos9lAw
+                    - checkbox [ref=e2762] [cursor=pointer]
+                    - text: USB Type C
+            - group "Camera Resolution" [ref=e2764]:
+              - heading "Camera Resolution" [level=2] [ref=e2765]
+              - list "Camera Resolution" [ref=e2766]:
+                - listitem "Popular Shopping Ideas" [ref=e2767]:
+                  - link "Apply Up to 2.9 MP filter to narrow results" [ref=e2769]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004151207091%3A14674913011&dc&qid=1773308525&rnid=14674912011&ref=sr_nr_p_n_g-1004151207091_1&ds=v1%3AE7n4bkXcigLIOutVXlk4NeTq1Uzl68BL4B9xXm4561A
+                    - checkbox [ref=e2772] [cursor=pointer]
+                    - text: Up to 2.9 MP
+                - listitem "Popular Shopping Ideas" [ref=e2774]:
+                  - generic [ref=e2775]:
+                    - checkbox [disabled] [ref=e2778]
+                    - text: 3 to 4.9 MP
+                - listitem "Popular Shopping Ideas" [ref=e2780]:
+                  - link "Apply 5 to 7.9 MP filter to narrow results" [ref=e2782]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004151207091%3A14674915011&dc&qid=1773308525&rnid=14674912011&ref=sr_nr_p_n_g-1004151207091_3&ds=v1%3AGAb1pl93gYwcjIJ1mfFSnMgtZQ7Hn%2BDPcI09tTvoNIU
+                    - checkbox [ref=e2785] [cursor=pointer]
+                    - text: 5 to 7.9 MP
+                - listitem "Popular Shopping Ideas" [ref=e2787]:
+                  - link "Apply 8 to 12.9 MP filter to narrow results" [ref=e2789]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004151207091%3A14674916011&dc&qid=1773308525&rnid=14674912011&ref=sr_nr_p_n_g-1004151207091_4&ds=v1%3Ab%2FdcAczukCyNWrLMAlAUWufwmB0OO4y%2BoehLpiRqSE4
+                    - checkbox [ref=e2792] [cursor=pointer]
+                    - text: 8 to 12.9 MP
+                - listitem "Popular Shopping Ideas" [ref=e2794]:
+                  - link "Apply 13 to 19.9 MP filter to narrow results" [ref=e2796]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004151207091%3A14674917011&dc&qid=1773308525&rnid=14674912011&ref=sr_nr_p_n_g-1004151207091_5&ds=v1%3AofyIZetUzibb6wfFKVk7vAfKVQgS6TgJfvRm2U9sIRU
+                    - checkbox [ref=e2799] [cursor=pointer]
+                    - text: 13 to 19.9 MP
+                - listitem "Popular Shopping Ideas" [ref=e2801]:
+                  - link "Apply 20 MP & above filter to narrow results" [ref=e2803]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1004151207091%3A14674918011&dc&qid=1773308525&rnid=14674912011&ref=sr_nr_p_n_g-1004151207091_6&ds=v1%3AhAVB1%2FQLEpwzEnmBsq%2FRK4eKY%2FiamZ7dcJxQ1wfTSgM
+                    - checkbox [ref=e2806] [cursor=pointer]
+                    - text: 20 MP & above
+            - group "Security Feature" [ref=e2808]:
+              - heading "Security Feature" [level=2] [ref=e2809]
+              - list "Security Feature" [ref=e2810]:
+                - listitem "Popular Shopping Ideas" [ref=e2811]:
+                  - link "Apply Fingerprint Recognition filter to narrow results" [ref=e2813]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002085472111%3A23478596011&dc&qid=1773308525&rnid=23478591011&ref=sr_nr_p_n_g-1002085472111_1&ds=v1%3AF6g2GH%2BlXcAf4D40P%2FvSNkp6yiGciFeBK%2BAASC%2FOvxE
+                    - checkbox [ref=e2816] [cursor=pointer]
+                    - text: Fingerprint Recognition
+                - listitem "Popular Shopping Ideas" [ref=e2818]:
+                  - link "Apply Face Recognition filter to narrow results" [ref=e2820]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002085472111%3A23478592011&dc&qid=1773308525&rnid=23478591011&ref=sr_nr_p_n_g-1002085472111_2&ds=v1%3AQOyLq8ni300Xk1AP5gXrugcpnAWnVGbXqe5XxLv4pPw
+                    - checkbox [ref=e2823] [cursor=pointer]
+                    - text: Face Recognition
+                - listitem "Popular Shopping Ideas" [ref=e2825]:
+                  - link "Apply Iris Recognition filter to narrow results" [ref=e2827]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002085472111%3A23478594011&dc&qid=1773308525&rnid=23478591011&ref=sr_nr_p_n_g-1002085472111_3&ds=v1%3AMkOCJX9uuecyNe8PxTGdv%2BUaxvxTVB%2F%2Fp8S5l4W4jF4
+                    - checkbox [ref=e2830] [cursor=pointer]
+                    - text: Iris Recognition
+            - group "Included Components" [ref=e2832]:
+              - heading "Included Components" [level=2] [ref=e2833]
+              - list "Included Components" [ref=e2834]:
+                - listitem "Popular Shopping Ideas" [ref=e2835]:
+                  - link "Apply USB Cable filter to narrow results" [ref=e2837]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101013594324111%3A78258515011&dc&qid=1773308525&rnid=78258464011&ref=sr_nr_p_n_g-101013594324111_1&ds=v1%3AgKxqhMcYcJt%2Fy00h7m2Hwv1KaRRWHrtx8CfWzp1nMqQ
+                    - checkbox [ref=e2840] [cursor=pointer]
+                    - text: USB Cable
+                - listitem "Popular Shopping Ideas" [ref=e2842]:
+                  - link "Apply SIM Tray Ejector filter to narrow results" [ref=e2844]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101013594324111%3A78258512011&dc&qid=1773308525&rnid=78258464011&ref=sr_nr_p_n_g-101013594324111_2&ds=v1%3AX0ktPdyeI9tfNZqjJD5tq2ra8PeqsIbYTyEJnRcOHJo
+                    - checkbox [ref=e2847] [cursor=pointer]
+                    - text: SIM Tray Ejector
+                - listitem "Popular Shopping Ideas" [ref=e2849]:
+                  - link "Apply Quick Start Guide filter to narrow results" [ref=e2851]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101013594324111%3A213480768011&dc&qid=1773308525&rnid=78258464011&ref=sr_nr_p_n_g-101013594324111_3&ds=v1%3Ay4ULFYhYZTLsAPwP4Ko1FXBiKhUrSOWxc6exGtjLzHo
+                    - checkbox [ref=e2854] [cursor=pointer]
+                    - text: Quick Start Guide
+                - listitem "Popular Shopping Ideas" [ref=e2856]:
+                  - link "Apply Phone Case filter to narrow results" [ref=e2858]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101013594324111%3A78258524011&dc&qid=1773308525&rnid=78258464011&ref=sr_nr_p_n_g-101013594324111_4&ds=v1%3AS0SK0g9%2F%2BOmRoWJzsSy2Oa3lF4h75SflEg7Tf5KKS%2FQ
+                    - checkbox [ref=e2861] [cursor=pointer]
+                    - text: Phone Case
+                - listitem "Popular Shopping Ideas" [ref=e2863]:
+                  - link "Apply Power Adapter filter to narrow results" [ref=e2865]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101013594324111%3A78258526011&dc&qid=1773308525&rnid=78258464011&ref=sr_nr_p_n_g-101013594324111_5&ds=v1%3AZHOsS06FyZIxH%2FqEGiHiYSAYVOfbgsN560IgwJQOgFM
+                    - checkbox [ref=e2868] [cursor=pointer]
+                    - text: Power Adapter
+                - listitem "Popular Shopping Ideas" [ref=e2870]:
+                  - link "Apply Stylus filter to narrow results" [ref=e2872]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101013594324111%3A78258518011&dc&qid=1773308525&rnid=78258464011&ref=sr_nr_p_n_g-101013594324111_6&ds=v1%3A5k%2BZeOw5xDXZ0I0VP1ccQcDqHG1OqIZ8XSKkAUIcvlU
+                    - checkbox [ref=e2875] [cursor=pointer]
+                    - text: Stylus
+                - listitem "Popular Shopping Ideas" [ref=e2877]:
+                  - link "Apply Headset filter to narrow results" [ref=e2879]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101013594324111%3A78258520011&dc&qid=1773308525&rnid=78258464011&ref=sr_nr_p_n_g-101013594324111_7&ds=v1%3Ak8oSYLvBul%2BdRfEnhXx39%2Fe7KjHYe3jYjBBx%2FIWaziM
+                    - checkbox [ref=e2882] [cursor=pointer]
+                    - text: Headset
+            - group "Battery Life" [ref=e2884]:
+              - heading "Battery Life" [level=2] [ref=e2885]
+              - list "Battery Life" [ref=e2886]:
+                - listitem "Popular Shopping Ideas" [ref=e2887]:
+                  - link "Apply Up to 6.9 h filter to narrow results" [ref=e2889]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003486052111%3A24676803011&dc&qid=1773308525&rnid=24676504011&ref=sr_nr_p_n_g-1003486052111_1&ds=v1%3A8JrlFnRkHmqmd5VlkV5aPC9whx%2FtAij5T3UcRiHo1l4
+                    - checkbox [ref=e2892] [cursor=pointer]
+                    - text: Up to 6.9 h
+                - listitem "Popular Shopping Ideas" [ref=e2894]:
+                  - link "Apply 7 to 12.9 h filter to narrow results" [ref=e2896]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003486052111%3A24676801011&dc&qid=1773308525&rnid=24676504011&ref=sr_nr_p_n_g-1003486052111_2&ds=v1%3A7nqlHdE8TFmEFrqfTA8gp1f1xkl8DjGTKtY1XxAeRUY
+                    - checkbox [ref=e2899] [cursor=pointer]
+                    - text: 7 to 12.9 h
+                - listitem "Popular Shopping Ideas" [ref=e2901]:
+                  - link "Apply 13 to 18.9 h filter to narrow results" [ref=e2903]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003486052111%3A24676802011&dc&qid=1773308525&rnid=24676504011&ref=sr_nr_p_n_g-1003486052111_3&ds=v1%3AYmxO%2Buq20sWLxGl2TRAXN4QD2E1d%2FEfY5nSyxxcl8jg
+                    - checkbox [ref=e2906] [cursor=pointer]
+                    - text: 13 to 18.9 h
+                - listitem "Popular Shopping Ideas" [ref=e2908]:
+                  - link "Apply 19 h & above filter to narrow results" [ref=e2910]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003486052111%3A24676800011&dc&qid=1773308525&rnid=24676504011&ref=sr_nr_p_n_g-1003486052111_4&ds=v1%3AsyuEHMIcNeHAxuc2qziY9gjnkiHVKYv6K6d%2B7PrM8NI
+                    - checkbox [ref=e2913] [cursor=pointer]
+                    - text: 19 h & above
+            - group "Input" [ref=e2915]:
+              - heading "Input" [level=2] [ref=e2916]
+              - list "Input" [ref=e2917]:
+                - listitem "Popular Shopping Ideas" [ref=e2918]:
+                  - link "Apply Touchscreen filter to narrow results" [ref=e2920]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002097072111%3A23487493011&dc&qid=1773308525&rnid=23487491011&ref=sr_nr_p_n_g-1002097072111_1&ds=v1%3ALfaKjWiUNbRR28X3v1xFKAPdRUybnGWNi6bAPKaPay0
+                    - checkbox [ref=e2923] [cursor=pointer]
+                    - text: Touchscreen
+                - listitem "Popular Shopping Ideas" [ref=e2925]:
+                  - link "Apply Buttons filter to narrow results" [ref=e2927]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002097072111%3A23487495011&dc&qid=1773308525&rnid=23487491011&ref=sr_nr_p_n_g-1002097072111_2&ds=v1%3A2sFMBg5%2FaM41QEXoiR40f5bNUtHml92I8KP30zwmKyk
+                    - checkbox [ref=e2930] [cursor=pointer]
+                    - text: Buttons
+                - listitem "Popular Shopping Ideas" [ref=e2932]:
+                  - link "Apply Microphone filter to narrow results" [ref=e2934]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002097072111%3A23487498011&dc&qid=1773308525&rnid=23487491011&ref=sr_nr_p_n_g-1002097072111_3&ds=v1%3AmlAL0s75c80s8vpZsd%2Fb3%2FIl1a0Q5A%2FnqZaZC1tMklg
+                    - checkbox [ref=e2937] [cursor=pointer]
+                    - text: Microphone
+                - listitem "Popular Shopping Ideas" [ref=e2939]:
+                  - link "Apply Keyboard filter to narrow results" [ref=e2941]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002097072111%3A23487501011&dc&qid=1773308525&rnid=23487491011&ref=sr_nr_p_n_g-1002097072111_4&ds=v1%3AoiOH8F2Gg5ur5%2F%2FbMF%2Fi6B%2BMh64YZqcV7oEm%2FGcdfK0
+                    - checkbox [ref=e2944] [cursor=pointer]
+                    - text: Keyboard
+                - listitem "Popular Shopping Ideas" [ref=e2946]:
+                  - link "Apply Touchscreen with Stylus Support filter to narrow results" [ref=e2948]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002097072111%3A23487506011&dc&qid=1773308525&rnid=23487491011&ref=sr_nr_p_n_g-1002097072111_5&ds=v1%3ATu55KGlcncgp4aO9YIsnxqbvj4C2%2Bv%2FmjDY%2BOQHo9Ek
+                    - checkbox [ref=e2951] [cursor=pointer]
+                    - text: Touchscreen with Stylus Support
+            - group "Sim Card Size" [ref=e2953]:
+              - heading "Sim Card Size" [level=2] [ref=e2954]
+              - list "Sim Card Size" [ref=e2955]:
+                - listitem "Popular Shopping Ideas" [ref=e2956]:
+                  - link "Apply eSIM filter to narrow results" [ref=e2958]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002989370111%3A23641564011&dc&qid=1773308525&rnid=23641563011&ref=sr_nr_p_n_g-1002989370111_1&ds=v1%3A7lF%2FkxUBvL1AYKQp7bZkk4%2FLjuGqlZ%2BWw0HVsMQ%2BksA
+                    - checkbox [ref=e2961] [cursor=pointer]
+                    - text: eSIM
+                - listitem "Popular Shopping Ideas" [ref=e2963]:
+                  - link "Apply Micro filter to narrow results" [ref=e2965]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002989370111%3A23641565011&dc&qid=1773308525&rnid=23641563011&ref=sr_nr_p_n_g-1002989370111_2&ds=v1%3AUTMUWlrhlPZkdeahAfgIQqiQ36jhUOT7XBUT6A1xuEg
+                    - checkbox [ref=e2968] [cursor=pointer]
+                    - text: Micro
+                - listitem "Popular Shopping Ideas" [ref=e2970]:
+                  - link "Apply Nano filter to narrow results" [ref=e2972]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002989370111%3A23641566011&dc&qid=1773308525&rnid=23641563011&ref=sr_nr_p_n_g-1002989370111_3&ds=v1%3A1RCkVAvHJe4yv%2BzsNTl09yyZePdz%2FhjUN5bZlkhiHH8
+                    - checkbox [ref=e2975] [cursor=pointer]
+                    - text: Nano
+                - listitem "Popular Shopping Ideas" [ref=e2977]:
+                  - link "Apply Standard filter to narrow results" [ref=e2979]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002989370111%3A23641568011&dc&qid=1773308525&rnid=23641563011&ref=sr_nr_p_n_g-1002989370111_4&ds=v1%3AgvyTRBb3AUhy3OXjcbgkq2Of1bzpNwmO6iBvgLmsUME
+                    - checkbox [ref=e2982] [cursor=pointer]
+                    - text: Standard
+            - group "GPS Navigation" [ref=e2984]:
+              - heading "GPS Navigation" [level=2] [ref=e2985]
+              - list "GPS Navigation" [ref=e2986]:
+                - listitem "Popular Shopping Ideas" [ref=e2987]:
+                  - link "Apply False filter to narrow results" [ref=e2989]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015364874111%3A121475839011&dc&qid=1773308525&rnid=121475810011&ref=sr_nr_p_n_g-101015364874111_1&ds=v1%3AC4tY6Y1U41niByAnQyrVuJf0gOhx96X6fBqoeQTPFSA
+                    - checkbox [ref=e2992] [cursor=pointer]
+                    - text: "False"
+                - listitem "Popular Shopping Ideas" [ref=e2994]:
+                  - link "Apply True filter to narrow results" [ref=e2996]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015364874111%3A121475838011&dc&qid=1773308525&rnid=121475810011&ref=sr_nr_p_n_g-101015364874111_2&ds=v1%3AWPi9KfEdeUf0rT%2BK1sybA7%2BBtt9t5WjJc3o8%2FeQqIZA
+                    - checkbox [ref=e2999] [cursor=pointer]
+                    - text: "True"
+            - group "Premium Brands" [ref=e3001]:
+              - heading "Premium Brands" [level=2] [ref=e3002]
+              - list "Premium Brands" [ref=e3003]:
+                - listitem "Popular Shopping Ideas" [ref=e3004]:
+                  - link "Apply Premium Brands filter to narrow results" [ref=e3006]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015887018111%3A204376014011&dc&qid=1773308525&rnid=204376013011&ref=sr_nr_p_n_g-101015887018111_1&ds=v1%3ANYtM3pFgLjDXH1cw9CSOEbDaaXxiFS8fKd0Ci4w2t9A
+                    - checkbox [ref=e3009] [cursor=pointer]
+                    - text: Premium Brands
+            - group "Supported Satellite Navigation System" [ref=e3011]:
+              - heading "Supported Satellite Navigation System" [level=2] [ref=e3012]
+              - list "Supported Satellite Navigation System" [ref=e3013]:
+                - listitem "Popular Shopping Ideas" [ref=e3014]:
+                  - link "Apply GPS filter to narrow results" [ref=e3016]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015498432111%3A122268284011&dc&qid=1773308525&rnid=122268178011&ref=sr_nr_p_n_g-101015498432111_1&ds=v1%3AQqkssdGf%2B1RMFmiLGA5pGM4hhKMwz8XVgGf67w%2F9l1M
+                    - checkbox [ref=e3019] [cursor=pointer]
+                    - text: GPS
+            - group "Video Capture Resolution" [ref=e3021]:
+              - heading "Video Capture Resolution" [level=2] [ref=e3022]
+              - list "Video Capture Resolution" [ref=e3023]:
+                - listitem "Popular Shopping Ideas" [ref=e3024]:
+                  - link "Apply 1080p filter to narrow results" [ref=e3026]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003305462111%3A23968004011&dc&qid=1773308525&rnid=23967999011&ref=sr_nr_p_n_g-1003305462111_1&ds=v1%3ArpLE16L9OpAQ8YedW1iYs5l2pKbe8zUzduc0OyDgB6k
+                    - checkbox [ref=e3029] [cursor=pointer]
+                    - text: 1080p
+                - listitem "Popular Shopping Ideas" [ref=e3031]:
+                  - link "Apply 4k filter to narrow results" [ref=e3033]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003305462111%3A23968003011&dc&qid=1773308525&rnid=23967999011&ref=sr_nr_p_n_g-1003305462111_2&ds=v1%3A7Ad69Fx%2BC7e%2F%2FUtXe1xiJkgQdkF%2Fs6AjdzktSPjeF7w
+                    - checkbox [ref=e3036] [cursor=pointer]
+                    - text: 4k
+                - listitem "Popular Shopping Ideas" [ref=e3038]:
+                  - link "Apply 720p filter to narrow results" [ref=e3040]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003305462111%3A23968002011&dc&qid=1773308525&rnid=23967999011&ref=sr_nr_p_n_g-1003305462111_3&ds=v1%3AJMyDUp5QDGjmQUdoO0S%2F7dWdISLCskeDJtU%2FsoPl2Kk
+                    - checkbox [ref=e3043] [cursor=pointer]
+                    - text: 720p
+                - listitem "Popular Shopping Ideas" [ref=e3045]:
+                  - link "Apply 8k filter to narrow results" [ref=e3047]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1003305462111%3A23968005011&dc&qid=1773308525&rnid=23967999011&ref=sr_nr_p_n_g-1003305462111_4&ds=v1%3AcEmOGZksdM4Lbu88HUkf3QOKW8k40S90jCgoCOamyFg
+                    - checkbox [ref=e3050] [cursor=pointer]
+                    - text: 8k
+            - group "Phone Talk Time" [ref=e3052]:
+              - heading "Phone Talk Time" [level=2] [ref=e3053]
+              - list "Phone Talk Time" [ref=e3054]:
+                - listitem "Popular Shopping Ideas" [ref=e3055]:
+                  - link "Apply Up to 9 h filter to narrow results" [ref=e3057]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015498402111%3A122268309011&dc&qid=1773308525&rnid=122268185011&ref=sr_nr_p_n_g-101015498402111_1&ds=v1%3AmG3Xa%2FxTwIYvFMBKWPbdR0N6v7XCbLRQyrV1Xa2wuuo
+                    - checkbox [ref=e3060] [cursor=pointer]
+                    - text: Up to 9 h
+                - listitem "Popular Shopping Ideas" [ref=e3062]:
+                  - link "Apply 10 to 14 h filter to narrow results" [ref=e3064]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015498402111%3A122268308011&dc&qid=1773308525&rnid=122268185011&ref=sr_nr_p_n_g-101015498402111_2&ds=v1%3Ahg8dAl5d7EEQM%2FlPCd3rzA2oj2Jmbh8%2B0kKESypeqYQ
+                    - checkbox [ref=e3067] [cursor=pointer]
+                    - text: 10 to 14 h
+                - listitem "Popular Shopping Ideas" [ref=e3069]:
+                  - link "Apply 15 to 24 h filter to narrow results" [ref=e3071]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015498402111%3A122268306011&dc&qid=1773308525&rnid=122268185011&ref=sr_nr_p_n_g-101015498402111_3&ds=v1%3A0qw79nGHXYfvs9pyMpodGdmcOWCsgXAv1lhFogx9G0Q
+                    - checkbox [ref=e3074] [cursor=pointer]
+                    - text: 15 to 24 h
+                - listitem "Popular Shopping Ideas" [ref=e3076]:
+                  - link "Apply 25 h & above filter to narrow results" [ref=e3078]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015498402111%3A122268307011&dc&qid=1773308525&rnid=122268185011&ref=sr_nr_p_n_g-101015498402111_4&ds=v1%3AkWOSJkNltwuhXxNoxuOhOHeA%2B%2FfyLBUO7c01DC9P9Eg
+                    - checkbox [ref=e3081] [cursor=pointer]
+                    - text: 25 h & above
+            - group "GenAI Model" [ref=e3083]:
+              - heading "GenAI Model" [level=2] [ref=e3084]
+              - list "GenAI Model" [ref=e3085]:
+                - listitem "Popular Shopping Ideas" [ref=e3086]:
+                  - link "Apply Galaxy AI filter to narrow results" [ref=e3088]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101016978070111%3A211735249011&dc&qid=1773308525&rnid=211735247011&ref=sr_nr_p_n_g-101016978070111_1&ds=v1%3ACWV3yjIBZJ7H%2FQd8pU23BjJRcPp5v8Tbu0hDAlbNJvU
+                    - checkbox [ref=e3091] [cursor=pointer]
+                    - text: Galaxy AI
+            - group "Width" [ref=e3093]:
+              - heading "Width" [level=2] [ref=e3094]
+              - list "Width" [ref=e3095]:
+                - listitem "Popular Shopping Ideas" [ref=e3096]:
+                  - link "Apply Up to 1 in filter to narrow results" [ref=e3098]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015506639111%3A122272648011&dc&qid=1773308525&rnid=122272588011&ref=sr_nr_p_n_g-101015506639111_1&ds=v1%3AwGuM%2FYaD6i5YpHqenDohsMJg%2FuhIelzdb36pZxElHTQ
+                    - checkbox [ref=e3101] [cursor=pointer]
+                    - text: Up to 1 in
+                - listitem "Popular Shopping Ideas" [ref=e3103]:
+                  - link "Apply 2 to 2.9 in filter to narrow results" [ref=e3105]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015506639111%3A122272647011&dc&qid=1773308525&rnid=122272588011&ref=sr_nr_p_n_g-101015506639111_2&ds=v1%3AhRwPEqr6mTL9xPQ4tFaGNy59OnLQFgJ07TmMItGrA2k
+                    - checkbox [ref=e3108] [cursor=pointer]
+                    - text: 2 to 2.9 in
+                - listitem "Popular Shopping Ideas" [ref=e3110]:
+                  - link "Apply 3 in & above filter to narrow results" [ref=e3112]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015506639111%3A122272649011&dc&qid=1773308525&rnid=122272588011&ref=sr_nr_p_n_g-101015506639111_3&ds=v1%3AlKDckWPeODMSnsfcNOx4KMHcFVcgk40LBtxf7WkYSIU
+                    - checkbox [ref=e3115] [cursor=pointer]
+                    - text: 3 in & above
+            - group "Display Refresh Rate in Hertz" [ref=e3117]:
+              - heading "Display Refresh Rate in Hertz" [level=2] [ref=e3118]
+              - list "Display Refresh Rate in Hertz" [ref=e3119]:
+                - listitem "Popular Shopping Ideas" [ref=e3120]:
+                  - link "Apply 60 filter to narrow results" [ref=e3122]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101017397158111%3A214854102011&dc&qid=1773308525&rnid=214854100011&ref=sr_nr_p_n_g-101017397158111_1&ds=v1%3ABUWrHgexBrKLsaH5mJBXhgNdqbIr48P7nz5z3zgGyhc
+                    - checkbox [ref=e3125] [cursor=pointer]
+                    - text: "60"
+                - listitem "Popular Shopping Ideas" [ref=e3127]:
+                  - link "Apply 90 filter to narrow results" [ref=e3129]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101017397158111%3A214854101011&dc&qid=1773308525&rnid=214854100011&ref=sr_nr_p_n_g-101017397158111_2&ds=v1%3A9nSqH65NzqZcXRU6sXFHrNXCE6TZn6Asm7HgeOOpvu4
+                    - checkbox [ref=e3132] [cursor=pointer]
+                    - text: "90"
+                - listitem "Popular Shopping Ideas" [ref=e3134]:
+                  - link "Apply 120 filter to narrow results" [ref=e3136]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101017397158111%3A214854115011&dc&qid=1773308525&rnid=214854100011&ref=sr_nr_p_n_g-101017397158111_3&ds=v1%3A4a%2BZTrqQ4kKNCoyCc46XcYvGQPI6D%2FOkP3VMDqkIQqM
+                    - checkbox [ref=e3139] [cursor=pointer]
+                    - text: "120"
+                - listitem "Popular Shopping Ideas" [ref=e3141]:
+                  - link "Apply 240 filter to narrow results" [ref=e3143]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101017397158111%3A214854114011&dc&qid=1773308525&rnid=214854100011&ref=sr_nr_p_n_g-101017397158111_4&ds=v1%3AxtSvACw7apacGCWJgztfsCrYE%2BFsJ70Iumc5ngG9mYU
+                    - checkbox [ref=e3146] [cursor=pointer]
+                    - text: "240"
+            - group "Wireless Network Technology" [ref=e3148]:
+              - heading "Wireless Network Technology" [level=2] [ref=e3149]
+              - list "Wireless Network Technology" [ref=e3150]:
+                - listitem "Popular Shopping Ideas" [ref=e3151]:
+                  - link "Apply LTE filter to narrow results" [ref=e3153]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015498571111%3A122269818011&dc&qid=1773308525&rnid=122269791011&ref=sr_nr_p_n_g-101015498571111_1&ds=v1%3AqvyK%2Bz5MeqZlFM4G1hkJ6Q8QSXjzAdR4UhPN%2BB1EWwk
+                    - checkbox [ref=e3156] [cursor=pointer]
+                    - text: LTE
+                - listitem "Popular Shopping Ideas" [ref=e3158]:
+                  - link "Apply GSM filter to narrow results" [ref=e3160]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015498571111%3A122269820011&dc&qid=1773308525&rnid=122269791011&ref=sr_nr_p_n_g-101015498571111_2&ds=v1%3AOusi97hS6oTo9EdpxiQXB3qWATl8J6vqnysekTyKFEo
+                    - checkbox [ref=e3163] [cursor=pointer]
+                    - text: GSM
+                - listitem "Popular Shopping Ideas" [ref=e3165]:
+                  - link "Apply Wi-Fi filter to narrow results" [ref=e3167]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015498571111%3A122269816011&dc&qid=1773308525&rnid=122269791011&ref=sr_nr_p_n_g-101015498571111_3&ds=v1%3ANO2%2BOLDu7YTyWU5Xx8SL5QDZyIuH9Ad3hruTZ5lzl%2Fc
+                    - checkbox [ref=e3170] [cursor=pointer]
+                    - text: Wi-Fi
+                - listitem "Popular Shopping Ideas" [ref=e3172]:
+                  - link "Apply CDMA filter to narrow results" [ref=e3174]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015498571111%3A122269825011&dc&qid=1773308525&rnid=122269791011&ref=sr_nr_p_n_g-101015498571111_4&ds=v1%3AFb7NIrjH7KQwdUSd4CTeX3USrHpbYWIjZKzM8hsSuaQ
+                    - checkbox [ref=e3177] [cursor=pointer]
+                    - text: CDMA
+                - listitem "Popular Shopping Ideas" [ref=e3179]:
+                  - link "Apply UMTS filter to narrow results" [ref=e3181]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015498571111%3A122269822011&dc&qid=1773308525&rnid=122269791011&ref=sr_nr_p_n_g-101015498571111_5&ds=v1%3A2Rb%2FAmxbdZrNfAD3JXFWF8XlUD15BMRXe8WINFczK2g
+                    - checkbox [ref=e3184] [cursor=pointer]
+                    - text: UMTS
+                - listitem "Popular Shopping Ideas" [ref=e3186]:
+                  - link "Apply Bluetooth filter to narrow results" [ref=e3188]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015498571111%3A207963153011&dc&qid=1773308525&rnid=122269791011&ref=sr_nr_p_n_g-101015498571111_6&ds=v1%3AfNP66DXv%2BHpT0rGFptAUPGsMC6njEguochnUt1i2Ozk
+                    - checkbox [ref=e3191] [cursor=pointer]
+                    - text: Bluetooth
+                - listitem "Popular Shopping Ideas" [ref=e3193]:
+                  - link "Apply NFC filter to narrow results" [ref=e3195]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015498571111%3A207963152011&dc&qid=1773308525&rnid=122269791011&ref=sr_nr_p_n_g-101015498571111_7&ds=v1%3AuBJYROcd%2F%2Ff2K4QplosIoxsiF4mizJ%2B5om4i5IRNFbo
+                    - checkbox [ref=e3198] [cursor=pointer]
+                    - text: NFC
+            - group "Battery Type" [ref=e3200]:
+              - heading "Battery Type" [level=2] [ref=e3201]
+              - list "Battery Type" [ref=e3202]:
+                - listitem "Popular Shopping Ideas" [ref=e3203]:
+                  - link "Apply Lithium-Ion filter to narrow results" [ref=e3205]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015500034111%3A122268278011&dc&qid=1773308525&rnid=122268177011&ref=sr_nr_p_n_g-101015500034111_1&ds=v1%3AsiEZASCO4TTpFNMipi1d6bnNSxL4qLpzTbbsrm8YlJc
+                    - checkbox [ref=e3208] [cursor=pointer]
+                    - text: Lithium-Ion
+                - listitem "Popular Shopping Ideas" [ref=e3210]:
+                  - link "Apply Lithium-Polymer filter to narrow results" [ref=e3212]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015500034111%3A122268275011&dc&qid=1773308525&rnid=122268177011&ref=sr_nr_p_n_g-101015500034111_2&ds=v1%3Ao8Hq9qptvMn037zyWbz3wmd8yDhk3lHg1jZA70pvazs
+                    - checkbox [ref=e3215] [cursor=pointer]
+                    - text: Lithium-Polymer
+            - group "Item Height" [ref=e3217]:
+              - heading "Item Height" [level=2] [ref=e3218]
+              - list "Item Height" [ref=e3219]:
+                - listitem "Popular Shopping Ideas" [ref=e3220]:
+                  - link "Apply Up to 1 in filter to narrow results" [ref=e3222]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015506410111%3A122272655011&dc&qid=1773308525&rnid=122272590011&ref=sr_nr_p_n_g-101015506410111_1&ds=v1%3AyDdX49ijzVKgmdsyILzZovtBlo2VozeVkHZ9QpozbZo
+                    - checkbox [ref=e3225] [cursor=pointer]
+                    - text: Up to 1 in
+                - listitem "Popular Shopping Ideas" [ref=e3227]:
+                  - link "Apply 1 to 1.9 in filter to narrow results" [ref=e3229]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015506410111%3A122272657011&dc&qid=1773308525&rnid=122272590011&ref=sr_nr_p_n_g-101015506410111_2&ds=v1%3AumxdxHxTxaDddO8V%2FV2CuiUSQqScpw67g4jbVEfqVK4
+                    - checkbox [ref=e3232] [cursor=pointer]
+                    - text: 1 to 1.9 in
+                - listitem "Popular Shopping Ideas" [ref=e3234]:
+                  - link "Apply 2 to 2.9 in filter to narrow results" [ref=e3236]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015506410111%3A122272654011&dc&qid=1773308525&rnid=122272590011&ref=sr_nr_p_n_g-101015506410111_3&ds=v1%3Ae0t72EPKpiqBRZI4rEkZra7XM91RIZO83p8T8KqXF48
+                    - checkbox [ref=e3239] [cursor=pointer]
+                    - text: 2 to 2.9 in
+                - listitem "Popular Shopping Ideas" [ref=e3241]:
+                  - link "Apply 3 in & above filter to narrow results" [ref=e3243]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015506410111%3A122272656011&dc&qid=1773308525&rnid=122272590011&ref=sr_nr_p_n_g-101015506410111_4&ds=v1%3A%2BKOhNQ5bk0m9Ls5R17e7rHuKs6DO%2FGYK3Td6Kw0tFlA
+                    - checkbox [ref=e3246] [cursor=pointer]
+                    - text: 3 in & above
+            - group "Length" [ref=e3248]:
+              - heading "Length" [level=2] [ref=e3249]
+              - list "Length" [ref=e3250]:
+                - listitem "Popular Shopping Ideas" [ref=e3251]:
+                  - link "Apply Up to 3.9 in filter to narrow results" [ref=e3253]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015506536111%3A122272652011&dc&qid=1773308525&rnid=122272589011&ref=sr_nr_p_n_g-101015506536111_1&ds=v1%3AA8%2Ba7O6JR0xwrkxjVQvBdJriyreL1TzharNz8LvUXl0
+                    - checkbox [ref=e3256] [cursor=pointer]
+                    - text: Up to 3.9 in
+                - listitem "Popular Shopping Ideas" [ref=e3258]:
+                  - link "Apply 4 to 4.9 in filter to narrow results" [ref=e3260]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015506536111%3A122272653011&dc&qid=1773308525&rnid=122272589011&ref=sr_nr_p_n_g-101015506536111_2&ds=v1%3AAkyT%2BOkTJokZRmk06ClkCTVKIcKajpPZ0UuxHdR1CWg
+                    - checkbox [ref=e3263] [cursor=pointer]
+                    - text: 4 to 4.9 in
+                - listitem "Popular Shopping Ideas" [ref=e3265]:
+                  - link "Apply 5 to 5.9 in filter to narrow results" [ref=e3267]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015506536111%3A122272650011&dc&qid=1773308525&rnid=122272589011&ref=sr_nr_p_n_g-101015506536111_3&ds=v1%3Achq2VdNUIShpxhOZ8vkQeUygo3V1MYai8xp9jg5qLa8
+                    - checkbox [ref=e3270] [cursor=pointer]
+                    - text: 5 to 5.9 in
+                - listitem "Popular Shopping Ideas" [ref=e3272]:
+                  - link "Apply 6 in & above filter to narrow results" [ref=e3274]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015506536111%3A122272651011&dc&qid=1773308525&rnid=122272589011&ref=sr_nr_p_n_g-101015506536111_4&ds=v1%3Aw4sAY1TXL4J90jIZLf5prYHHOPef%2FKPdUZxeTrO4bjY
+                    - checkbox [ref=e3277] [cursor=pointer]
+                    - text: 6 in & above
+            - group "Headphones Jack" [ref=e3279]:
+              - heading "Headphones Jack" [level=2] [ref=e3280]
+              - list "Headphones Jack" [ref=e3281]:
+                - listitem "Popular Shopping Ideas" [ref=e3282]:
+                  - link "Apply 2.5 mm filter to narrow results" [ref=e3284]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015501406111%3A122268297011&dc&qid=1773308525&rnid=122268182011&ref=sr_nr_p_n_g-101015501406111_1&ds=v1%3A3OA%2BmP2ljgB%2F6VU13EnGC%2F0ceJvfC2%2FOSdqaTaJAY8w
+                    - checkbox [ref=e3287] [cursor=pointer]
+                    - text: 2.5 mm
+                - listitem "Popular Shopping Ideas" [ref=e3289]:
+                  - link "Apply 3.5 mm filter to narrow results" [ref=e3291]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015501406111%3A122268298011&dc&qid=1773308525&rnid=122268182011&ref=sr_nr_p_n_g-101015501406111_2&ds=v1%3AIYhVL8oxk9ZPcmBIRPJ0GB6YlY%2Bm5wDtfSAbhflVru8
+                    - checkbox [ref=e3294] [cursor=pointer]
+                    - text: 3.5 mm
+            - group "Average Battery Life Talk Time" [ref=e3296]:
+              - heading "Average Battery Life Talk Time" [level=2] [ref=e3297]
+              - list "Average Battery Life Talk Time" [ref=e3298]:
+                - listitem "Popular Shopping Ideas" [ref=e3299]:
+                  - link "Apply Up to 4 h filter to narrow results" [ref=e3301]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015499897111%3A122268272011&dc&qid=1773308525&rnid=122268176011&ref=sr_nr_p_n_g-101015499897111_1&ds=v1%3ARGS7oePYeOhafH3LBXT0Q1xnzhtaf8Gr1DBf6T6FnqI
+                    - checkbox [ref=e3304] [cursor=pointer]
+                    - text: Up to 4 h
+                - listitem "Popular Shopping Ideas" [ref=e3306]:
+                  - link "Apply 10 to 19 h filter to narrow results" [ref=e3308]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015499897111%3A122268271011&dc&qid=1773308525&rnid=122268176011&ref=sr_nr_p_n_g-101015499897111_2&ds=v1%3AWXDBQDJaHs6mEHA4hO%2FlcSvMuWHYS0muc2Y4bXXMzHM
+                    - checkbox [ref=e3311] [cursor=pointer]
+                    - text: 10 to 19 h
+                - listitem "Popular Shopping Ideas" [ref=e3313]:
+                  - link "Apply 20 to 24 h filter to narrow results" [ref=e3315]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015499897111%3A122268270011&dc&qid=1773308525&rnid=122268176011&ref=sr_nr_p_n_g-101015499897111_3&ds=v1%3A9RJAbdh3ahxMdrv0iX0awOMnGVKwC5tLDc6%2Bxn2RWls
+                    - checkbox [ref=e3318] [cursor=pointer]
+                    - text: 20 to 24 h
+                - listitem "Popular Shopping Ideas" [ref=e3320]:
+                  - link "Apply 25 to 29 h filter to narrow results" [ref=e3322]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015499897111%3A122268269011&dc&qid=1773308525&rnid=122268176011&ref=sr_nr_p_n_g-101015499897111_4&ds=v1%3A2NSuBEiWgfzwX0vnDrUKPgGp3o5yp61bCpPLmPa7VP8
+                    - checkbox [ref=e3325] [cursor=pointer]
+                    - text: 25 to 29 h
+                - listitem "Popular Shopping Ideas" [ref=e3327]:
+                  - link "Apply 30 h & above filter to narrow results" [ref=e3329]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015499897111%3A122268273011&dc&qid=1773308525&rnid=122268176011&ref=sr_nr_p_n_g-101015499897111_5&ds=v1%3AIKH9A%2BL4qJmt8gfSZG7sEu6Pt8tk509HvjEP8fsvkjo
+                    - checkbox [ref=e3332] [cursor=pointer]
+                    - text: 30 h & above
+            - group "Effective Video Resolution" [ref=e3334]:
+              - heading "Effective Video Resolution" [level=2] [ref=e3335]
+              - list "Effective Video Resolution" [ref=e3336]:
+                - listitem "Popular Shopping Ideas" [ref=e3337]:
+                  - link "Apply 2 to 2.9 MP filter to narrow results" [ref=e3339]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015501384111%3A122268294011&dc&qid=1773308525&rnid=122268181011&ref=sr_nr_p_n_g-101015501384111_1&ds=v1%3AmY3Ow3YhJ4R%2BNlLjxfWdPlQX5Bcmz%2BWDO5Q4gk%2FfY2M
+                    - checkbox [ref=e3342] [cursor=pointer]
+                    - text: 2 to 2.9 MP
+                - listitem "Popular Shopping Ideas" [ref=e3344]:
+                  - link "Apply 3 MP & above filter to narrow results" [ref=e3346]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015501384111%3A122268293011&dc&qid=1773308525&rnid=122268181011&ref=sr_nr_p_n_g-101015501384111_2&ds=v1%3AnBhxcOmZsTR5H9IomBc8OEQKsrxbyUC3%2B%2BgYitDuATA
+                    - checkbox [ref=e3349] [cursor=pointer]
+                    - text: 3 MP & above
+            - group "Display Resolution" [ref=e3351]:
+              - heading "Display Resolution" [level=2] [ref=e3352]
+              - list "Display Resolution" [ref=e3353]:
+                - listitem "Popular Shopping Ideas" [ref=e3354]:
+                  - link "Apply 1080 x 2280 filter to narrow results" [ref=e3356]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002090229111%3A23487401011&dc&qid=1773308525&rnid=23487394011&ref=sr_nr_p_n_g-1002090229111_1&ds=v1%3AYqD2uVvqZk%2B71kQ74kmA4%2FW%2F%2B9e8LJsJ5nXEEaIcNHg
+                    - checkbox [ref=e3359] [cursor=pointer]
+                    - text: 1080 x 2280
+                - listitem "Popular Shopping Ideas" [ref=e3361]:
+                  - link "Apply 1080 x 2340 filter to narrow results" [ref=e3363]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002090229111%3A23487421011&dc&qid=1773308525&rnid=23487394011&ref=sr_nr_p_n_g-1002090229111_2&ds=v1%3AlUmV0uc4oZVa5EHTQPjWvj1HgO3yCvvsq1FfBHxwzIo
+                    - checkbox [ref=e3366] [cursor=pointer]
+                    - text: 1080 x 2340
+                - listitem "Popular Shopping Ideas" [ref=e3368]:
+                  - link "Apply 1080 x 2400 filter to narrow results" [ref=e3370]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002090229111%3A23487399011&dc&qid=1773308525&rnid=23487394011&ref=sr_nr_p_n_g-1002090229111_3&ds=v1%3AgXsfYFWnYt82IMR6o%2BDQw28wv0dsxVQOmm7NkNLbQSY
+                    - checkbox [ref=e3373] [cursor=pointer]
+                    - text: 1080 x 2400
+                - listitem "Popular Shopping Ideas" [ref=e3375]:
+                  - link "Apply 1280 x 720 filter to narrow results" [ref=e3377]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002090229111%3A23487402011&dc&qid=1773308525&rnid=23487394011&ref=sr_nr_p_n_g-1002090229111_4&ds=v1%3A7m7Hm2cfDmMRimnEhktOCiVoN%2BQBIGFfEF9dFCGmbuk
+                    - checkbox [ref=e3380] [cursor=pointer]
+                    - text: 1280 x 720
+                - listitem "Popular Shopping Ideas" [ref=e3382]:
+                  - link "Apply 1440 x 2560 filter to narrow results" [ref=e3384]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002090229111%3A23487400011&dc&qid=1773308525&rnid=23487394011&ref=sr_nr_p_n_g-1002090229111_5&ds=v1%3AKToAUsv3YFI2%2F9tpmklLy6GgkrgImypockrGIxRT%2FBM
+                    - checkbox [ref=e3387] [cursor=pointer]
+                    - text: 1440 x 2560
+                - listitem "Popular Shopping Ideas" [ref=e3389]:
+                  - link "Apply 1440 x 2960 filter to narrow results" [ref=e3391]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002090229111%3A23487425011&dc&qid=1773308525&rnid=23487394011&ref=sr_nr_p_n_g-1002090229111_6&ds=v1%3AYm525BFbWbBURRtbj8I8X11KMt8kCOO4Ccmf02Oo3qc
+                    - checkbox [ref=e3394] [cursor=pointer]
+                    - text: 1440 x 2960
+                - listitem "Popular Shopping Ideas" [ref=e3396]:
+                  - link "Apply 1440 x 3120 filter to narrow results" [ref=e3398]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-1002090229111%3A23487412011&dc&qid=1773308525&rnid=23487394011&ref=sr_nr_p_n_g-1002090229111_7&ds=v1%3A4AIASpucZGA9bIvs4AEyu6j7sn525fuinHytOiixMzw
+                    - checkbox [ref=e3401] [cursor=pointer]
+                    - text: 1440 x 3120
+                - listitem [ref=e3403]:
+                  - button "See more, Display Resolution" [ref=e3406]: See more
+            - group "Flash" [ref=e3408]:
+              - heading "Flash" [level=2] [ref=e3409]
+              - list "Flash" [ref=e3410]:
+                - listitem "Popular Shopping Ideas" [ref=e3411]:
+                  - link "Apply Dual LED filter to narrow results" [ref=e3413]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015500208111%3A122268287011&dc&qid=1773308525&rnid=122268179011&ref=sr_nr_p_n_g-101015500208111_1&ds=v1%3A2B4CfAzDXsR1i%2FVNZKz%2F1%2BrbQHiCwsvDVJsZK5PAym8
+                    - checkbox [ref=e3416] [cursor=pointer]
+                    - text: Dual LED
+                - listitem "Popular Shopping Ideas" [ref=e3418]:
+                  - link "Apply Front Camera Flash filter to narrow results" [ref=e3420]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015500208111%3A122268288011&dc&qid=1773308525&rnid=122268179011&ref=sr_nr_p_n_g-101015500208111_2&ds=v1%3AUhbXUL7WuiHkcP5z74XK5FmEreFt1HdhBGEXhQSZZuo
+                    - checkbox [ref=e3423] [cursor=pointer]
+                    - text: Front Camera Flash
+                - listitem "Popular Shopping Ideas" [ref=e3425]:
+                  - link "Apply LED filter to narrow results" [ref=e3427]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015500208111%3A122268286011&dc&qid=1773308525&rnid=122268179011&ref=sr_nr_p_n_g-101015500208111_3&ds=v1%3AL2xvJJS3vst603nFO9loqPWI1SYpP2YUP9t%2Bc42zUYM
+                    - checkbox [ref=e3430] [cursor=pointer]
+                    - text: LED
+            - group "Material Features" [ref=e3432]:
+              - heading "Material Features" [level=2] [ref=e3433]
+              - list "Material Features" [ref=e3434]:
+                - listitem "Popular Shopping Ideas" [ref=e3435]:
+                  - link "Apply Recyclable filter to narrow results" [ref=e3437]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015501445111%3A122268304011&dc&qid=1773308525&rnid=122268184011&ref=sr_nr_p_n_g-101015501445111_1&ds=v1%3A2pXePrmODL3%2FAjyIlWD%2F7JHGx6PhhqgBVb508a0LBRc
+                    - checkbox [ref=e3440] [cursor=pointer]
+                    - text: Recyclable
+            - group "Specific Absorption Rate" [ref=e3442]:
+              - heading "Specific Absorption Rate" [level=2] [ref=e3443]
+              - list "Specific Absorption Rate" [ref=e3444]:
+                - listitem "Popular Shopping Ideas" [ref=e3445]:
+                  - link "Apply Up to 1 filter to narrow results" [ref=e3447]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015498421111%3A122268289011&dc&qid=1773308525&rnid=122268180011&ref=sr_nr_p_n_g-101015498421111_1&ds=v1%3ArgRTUzvLXmumsPzj09PbJqVrHIHyaZB2QPV7%2F1ELeF4
+                    - checkbox [ref=e3450] [cursor=pointer]
+                    - text: Up to 1
+                - listitem "Popular Shopping Ideas" [ref=e3452]:
+                  - link "Apply 1 to 1.9 filter to narrow results" [ref=e3454]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015498421111%3A122268290011&dc&qid=1773308525&rnid=122268180011&ref=sr_nr_p_n_g-101015498421111_2&ds=v1%3A%2BU4BPwGwZDOjXGKibz3C1VZN3AwDWbM4XZeUJMRTJcI
+                    - checkbox [ref=e3457] [cursor=pointer]
+                    - text: 1 to 1.9
+            - group "Aspect Ratio" [ref=e3459]:
+              - heading "Aspect Ratio" [level=2] [ref=e3460]
+              - list "Aspect Ratio" [ref=e3461]:
+                - listitem "Popular Shopping Ideas" [ref=e3462]:
+                  - link "Apply 16:10 filter to narrow results" [ref=e3464]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015688486111%3A204867988011&dc&qid=1773308525&rnid=204867984011&ref=sr_nr_p_n_g-101015688486111_1&ds=v1%3AYFipa1C5TrL%2FV%2Fw6Imi3Ktlgvm4qcy5UvYJlYo20TYY
+                    - checkbox [ref=e3467] [cursor=pointer]
+                    - text: 16:10
+                - listitem "Popular Shopping Ideas" [ref=e3469]:
+                  - link "Apply 16:9 filter to narrow results" [ref=e3471]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015688486111%3A204867986011&dc&qid=1773308525&rnid=204867984011&ref=sr_nr_p_n_g-101015688486111_2&ds=v1%3ARZ%2F67ViDei0YOrD1nw%2FEI7lvkX%2F37DsDe%2BEh8sBnnUg
+                    - checkbox [ref=e3474] [cursor=pointer]
+                    - text: 16:9
+                - listitem "Popular Shopping Ideas" [ref=e3476]:
+                  - link "Apply 5:3 filter to narrow results" [ref=e3478]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015688486111%3A204867989011&dc&qid=1773308525&rnid=204867984011&ref=sr_nr_p_n_g-101015688486111_3&ds=v1%3AQork0LUJMihokEbeRV3x2ErwkoJbhm1coPdMQqqgF0A
+                    - checkbox [ref=e3481] [cursor=pointer]
+                    - text: 5:3
+                - listitem "Popular Shopping Ideas" [ref=e3483]:
+                  - link "Apply 5:4 filter to narrow results" [ref=e3485]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015688486111%3A204867987011&dc&qid=1773308525&rnid=204867984011&ref=sr_nr_p_n_g-101015688486111_4&ds=v1%3A%2Bu6cfq7KLwtOC813QAhQ%2FINgCm36JEsLol4trd%2BmGDY
+                    - checkbox [ref=e3488] [cursor=pointer]
+                    - text: 5:4
+            - group "Sustainability Features" [ref=e3490]:
+              - heading "Sustainability Features" [level=2] [ref=e3491]
+              - list "Sustainability Features" [ref=e3492]:
+                - listitem [ref=e3493]:
+                  - link "Any Feature" [ref=e3495]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_cpf_labels%3A121136630011&dc&qid=1773308525&rnid=116845681011&ref=sr_nr_p_n_cpf_labels_1&ds=v1%3AUqh7pHSsmS%2FdgZu4EYEc4NjHHTyBivGPCjESQ8aRPYU
+                - listitem [ref=e3496]:
+                  - link "Energy Efficiency" [ref=e3498]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_cpf_labels%3A116845685011&dc&qid=1773308525&rnid=116845681011&ref=sr_nr_p_n_cpf_labels_2&ds=v1%3APBGtAYli66l15fzZZg10PMSge%2B%2F%2F%2FkS13R2BxCw5BZ4
+                - listitem [ref=e3499]:
+                  - button "See more, Sustainability Features" [ref=e3502]: See more
+            - group "Battery Charge Time" [ref=e3504]:
+              - heading "Battery Charge Time" [level=2] [ref=e3505]
+              - list "Battery Charge Time" [ref=e3506]:
+                - listitem "Popular Shopping Ideas" [ref=e3507]:
+                  - link "Apply 1 to 1.9 h filter to narrow results" [ref=e3509]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015499990111%3A122268301011&dc&qid=1773308525&rnid=122268183011&ref=sr_nr_p_n_g-101015499990111_1&ds=v1%3AAn3n%2FbClYAvthUem4gLqrMt5W1%2F%2BvaurZmSIf05XE7Y
+                    - checkbox [ref=e3512] [cursor=pointer]
+                    - text: 1 to 1.9 h
+                - listitem "Popular Shopping Ideas" [ref=e3514]:
+                  - link "Apply 2 to 2.9 h filter to narrow results" [ref=e3516]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015499990111%3A122268300011&dc&qid=1773308525&rnid=122268183011&ref=sr_nr_p_n_g-101015499990111_2&ds=v1%3ALwXCMWW59trYr4qRmIY5udE52%2Fe2A%2FUzpKZL93tP1g4
+                    - checkbox [ref=e3519] [cursor=pointer]
+                    - text: 2 to 2.9 h
+                - listitem "Popular Shopping Ideas" [ref=e3521]:
+                  - link "Apply 3 h & above filter to narrow results" [ref=e3523]:
+                    - /url: /s?k=mobile+phones&rh=p_123%3A46655%2Cp_n_g-101015499990111%3A122268299011&dc&qid=1773308525&rnid=122268183011&ref=sr_nr_p_n_g-101015499990111_3&ds=v1%3AZDf3C96Oev%2B%2FgMuEpUcShx4CcTyTVjhZ73TCj%2F9C%2BNU
+                    - checkbox [ref=e3526] [cursor=pointer]
+                    - text: 3 h & above
+    - complementary "Your recently viewed items and featured recommendations"
+    - generic [ref=e3528]:
+      - button "Back to top" [ref=e3529] [cursor=pointer]:
+        - generic [ref=e3530]: Back to top
+      - generic [ref=e3531]:
+        - generic [ref=e3532]:
+          - heading "Get to Know Us" [level=6] [ref=e3533]
+          - list [ref=e3534]:
+            - listitem [ref=e3535]:
+              - link "Careers" [ref=e3536]:
+                - /url: https://www.amazon.jobs
+            - listitem [ref=e3537]:
+              - link "Amazon Newsletter" [ref=e3538]:
+                - /url: https://email.aboutamazon.com/l/637851/2020-10-29/pd87g?utm_source=gateway&utm_medium=amazonfooters&utm_campaign=newslettersubscribers&utm_content=amazonnewssignup
+            - listitem [ref=e3539]:
+              - link "About Amazon" [ref=e3540]:
+                - /url: https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer&token=about
+            - listitem [ref=e3541]:
+              - link "Accessibility" [ref=e3542]:
+                - /url: https://www.amazon.com/b?node=15701038011&ie=UTF8
+            - listitem [ref=e3543]:
+              - link "Sustainability" [ref=e3544]:
+                - /url: https://sustainability.aboutamazon.com/?utm_source=gateway&utm_medium=footer&ref_=susty_footer
+            - listitem [ref=e3545]:
+              - link "Press Center" [ref=e3546]:
+                - /url: https://www.amazon.com/pr
+            - listitem [ref=e3547]:
+              - link "Investor Relations" [ref=e3548]:
+                - /url: https://www.amazon.com/ir
+            - listitem [ref=e3549]:
+              - link "Amazon Devices" [ref=e3550]:
+                - /url: /gp/browse.html?node=2102313011&ref_=footer_devices
+            - listitem [ref=e3551]:
+              - link "Amazon Science" [ref=e3552]:
+                - /url: https://www.amazon.science
+        - generic [ref=e3554]:
+          - heading "Make Money with Us" [level=6] [ref=e3555]
+          - list [ref=e3556]:
+            - listitem [ref=e3557]:
+              - link "Sell on Amazon" [ref=e3558]:
+                - /url: https://sell.amazon.com/?ld=AZFSSOA_FTSELL-C&ref_=footer_soa
+            - listitem [ref=e3559]:
+              - link "Sell apps on Amazon" [ref=e3560]:
+                - /url: https://developer.amazon.com
+            - listitem [ref=e3561]:
+              - link "Supply to Amazon" [ref=e3562]:
+                - /url: https://supply.amazon.com
+            - listitem [ref=e3563]:
+              - link "Protect & Build Your Brand" [ref=e3564]:
+                - /url: https://sell.amazon.com/brand-registry?ld=AZUSSOA_ABR-FT
+            - listitem [ref=e3565]:
+              - link "Become an Affiliate" [ref=e3566]:
+                - /url: https://affiliate-program.amazon.com/
+            - listitem [ref=e3567]:
+              - link "Become a Delivery Driver" [ref=e3568]:
+                - /url: https://dspjobhub.com/
+            - listitem [ref=e3569]:
+              - link "Start a Package Delivery Business" [ref=e3570]:
+                - /url: https://logistics.amazon.com/marketing?utm_source=amzn&utm_medium=footer&utm_campaign=home
+            - listitem [ref=e3571]:
+              - link "Advertise Your Products" [ref=e3572]:
+                - /url: https://advertising.amazon.com/?ref=ext_amzn_ftr
+            - listitem [ref=e3573]:
+              - link "Self-Publish with Us" [ref=e3574]:
+                - /url: /gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing
+            - listitem [ref=e3575]:
+              - link "Become an Amazon Hub Partner" [ref=e3576]:
+                - /url: https://www.amazon.com/b?node=216188543011
+            - listitem [ref=e3577]:
+              - text: ›
+              - link "See More Ways to Make Money" [ref=e3578]:
+                - /url: /b/?node=18190131011&ld=AZUSSOA-seemore&ref_=footer_seemore
+        - generic [ref=e3580]:
+          - heading "Amazon Payment Products" [level=6] [ref=e3581]
+          - list [ref=e3582]:
+            - listitem [ref=e3583]:
+              - link "Amazon Visa" [ref=e3584]:
+                - /url: /iss/credit/rewardscardmember?plattr=CBFOOT&ref_=footer_cbcc
+            - listitem [ref=e3585]:
+              - link "Amazon Store Card" [ref=e3586]:
+                - /url: /credit/storecard/member?plattr=PLCCFOOT&ref_=footer_plcc
+            - listitem [ref=e3587]:
+              - link "Amazon Secured Card" [ref=e3588]:
+                - /url: /dp/product/B084KP3NG6?plattr=SCFOOT&ref_=footer_ACB
+            - listitem [ref=e3589]:
+              - link "Amazon Business Card" [ref=e3590]:
+                - /url: /dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8
+            - listitem [ref=e3591]:
+              - link "Shop with Points" [ref=e3592]:
+                - /url: https://www.amazon.com/hp/shopwithpoints/servicing
+            - listitem [ref=e3593]:
+              - link "Credit Card Marketplace" [ref=e3594]:
+                - /url: /gp/browse.html?node=3561432011&ref_=footer_ccmp
+            - listitem [ref=e3595]:
+              - link "Reload Your Balance" [ref=e3596]:
+                - /url: /gp/browse.html?node=10232440011&ref_=footer_reload_us
+            - listitem [ref=e3597]:
+              - link "Gift Cards" [ref=e3598]:
+                - /url: https://www.amazon.com/b/?node=2238192011&ref=shop_footer_payments_gc_desktop
+            - listitem [ref=e3599]:
+              - link "Amazon Currency Converter" [ref=e3600]:
+                - /url: /gp/browse.html?node=388305011&ref_=footer_tfx
+        - generic [ref=e3602]:
+          - heading "Let Us Help You" [level=6] [ref=e3603]
+          - list [ref=e3604]:
+            - listitem [ref=e3605]:
+              - link "Your Account" [ref=e3606]:
+                - /url: https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya
+            - listitem [ref=e3607]:
+              - link "Your Orders" [ref=e3608]:
+                - /url: https://www.amazon.com/gp/css/order-history?ref_=footer_yo
+            - listitem [ref=e3609]:
+              - link "Shipping Rates & Policies" [ref=e3610]:
+                - /url: /gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates
+            - listitem [ref=e3611]:
+              - link "Amazon Prime" [ref=e3612]:
+                - /url: /gp/prime?ref_=footer_prime
+            - listitem [ref=e3613]:
+              - link "Returns & Replacements" [ref=e3614]:
+                - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+            - listitem [ref=e3615]:
+              - link "Manage Your Content and Devices" [ref=e3616]:
+                - /url: /hz/mycd/myx?ref_=footer_myk
+            - listitem [ref=e3617]:
+              - link "Recalls and Product Safety Alerts" [ref=e3618]:
+                - /url: https://www.amazon.com/product-safety-alerts?ref_=footer_bsx_ypsa
+            - listitem [ref=e3619]:
+              - link "Registry & Gift List" [ref=e3620]:
+                - /url: /registries?ref_=nav_footer_registry_giftlist_desktop
+            - listitem [ref=e3621]:
+              - link "Help" [ref=e3622]:
+                - /url: /gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he
+      - generic [ref=e3624]:
+        - link "Amazon US Home" [ref=e3627]:
+          - /url: /?ref_=footer_logo
+        - generic [ref=e3630]:
+          - generic [ref=e3631]:
+            - link "Choose a language for shopping. Current selection is English." [ref=e3632]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+              - generic [ref=e3634]: English
+            - button "Expand to Change Language or Country" [ref=e3635] [cursor=pointer]
+          - button "Choose a country/region for shopping. The current selection is United States." [ref=e3636]:
+            - generic [ref=e3638]: United States
+      - navigation "More on Amazon" [ref=e3639]:
+        - generic "More on Amazon" [ref=e3640]:
+          - list [ref=e3641]:
+            - listitem [ref=e3642]:
+              - link "Amazon Music Stream millions of songs" [ref=e3643]:
+                - /url: https://music.amazon.com?ref=dm_aff_amz_com
+                - heading "Amazon Music" [level=5] [ref=e3644]
+                - generic [ref=e3645]:
+                  - text: Stream millions
+                  - text: of songs
+            - listitem [ref=e3646]
+            - listitem [ref=e3647]:
+              - link "Amazon Ads Reach customers wherever they spend their time" [ref=e3648]:
+                - /url: https://advertising.amazon.com/?ref=footer_advtsing_amzn_com
+                - heading "Amazon Ads" [level=5] [ref=e3649]
+                - generic [ref=e3650]:
+                  - text: Reach customers
+                  - text: wherever they
+                  - text: spend their time
+            - listitem [ref=e3651]
+            - listitem [ref=e3652]:
+              - link "6pm Score deals on fashion brands" [ref=e3653]:
+                - /url: https://www.6pm.com
+                - heading "6pm" [level=5] [ref=e3654]
+                - generic [ref=e3655]:
+                  - text: Score deals
+                  - text: on fashion brands
+            - listitem [ref=e3656]
+            - listitem [ref=e3657]:
+              - link "AbeBooks Books, art & collectibles" [ref=e3658]:
+                - /url: https://www.abebooks.com
+                - heading "AbeBooks" [level=5] [ref=e3659]
+                - generic [ref=e3660]:
+                  - text: Books, art
+                  - text: "& collectibles"
+            - listitem [ref=e3661]
+            - listitem [ref=e3662]:
+              - link "ACX Audiobook Publishing Made Easy" [ref=e3663]:
+                - /url: https://www.acx.com/
+                - heading "ACX" [level=5] [ref=e3664]
+                - generic [ref=e3665]:
+                  - text: Audiobook Publishing
+                  - text: Made Easy
+            - listitem [ref=e3666]
+            - listitem [ref=e3667]:
+              - link "Sell on Amazon Start a Selling Account" [ref=e3668]:
+                - /url: https://sell.amazon.com/?ld=AZUSSOA-footer-aff&ref_=footer_sell
+                - heading "Sell on Amazon" [level=5] [ref=e3669]
+                - generic [ref=e3670]: Start a Selling Account
+            - listitem [ref=e3671]
+            - listitem [ref=e3672]:
+              - link "Veeqo Shipping Software Inventory Management" [ref=e3673]:
+                - /url: https://www.veeqo.com/?utm_source=amazon&utm_medium=website&utm_campaign=footer
+                - heading "Veeqo" [level=5] [ref=e3674]
+                - generic [ref=e3675]:
+                  - text: Shipping Software
+                  - text: Inventory Management
+          - list [ref=e3676]:
+            - listitem [ref=e3677]:
+              - link "Amazon Business Everything For Your Business" [ref=e3678]:
+                - /url: /business?ref_=footer_retail_b2b
+                - heading "Amazon Business" [level=5] [ref=e3679]
+                - generic [ref=e3680]:
+                  - text: Everything For
+                  - text: Your Business
+            - listitem [ref=e3681]
+            - listitem [ref=e3682]:
+              - link "Amazon Fresh Groceries & More Right To Your Door" [ref=e3683]:
+                - /url: /alm/storefront?almBrandId=QW1hem9uIEZyZXNo&ref_=footer_aff_fresh
+                - heading "Amazon Fresh" [level=5] [ref=e3684]
+                - generic [ref=e3685]:
+                  - text: Groceries & More
+                  - text: Right To Your Door
+            - listitem [ref=e3686]
+            - listitem [ref=e3687]:
+              - link "AmazonGlobal Ship Orders Internationally" [ref=e3688]:
+                - /url: /gp/browse.html?node=230659011&ref_=footer_amazonglobal
+                - heading "AmazonGlobal" [level=5] [ref=e3689]
+                - generic [ref=e3690]:
+                  - text: Ship Orders
+                  - text: Internationally
+            - listitem [ref=e3691]
+            - listitem [ref=e3692]:
+              - link "Home Services Experienced Pros Happiness Guarantee" [ref=e3693]:
+                - /url: /services?ref_=footer_services
+                - heading "Home Services" [level=5] [ref=e3694]
+                - generic [ref=e3695]:
+                  - text: Experienced Pros
+                  - text: Happiness Guarantee
+            - listitem [ref=e3696]
+            - listitem [ref=e3697]:
+              - link "Amazon Web Services Scalable Cloud Computing Services" [ref=e3698]:
+                - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=amazonfooter
+                - heading "Amazon Web Services" [level=5] [ref=e3699]
+                - generic [ref=e3700]:
+                  - text: Scalable Cloud
+                  - text: Computing Services
+            - listitem [ref=e3701]
+            - listitem [ref=e3702]:
+              - link "Audible Listen to Books & Original Audio Performances" [ref=e3703]:
+                - /url: https://www.audible.com
+                - heading "Audible" [level=5] [ref=e3704]
+                - generic [ref=e3705]:
+                  - text: Listen to Books & Original
+                  - text: Audio Performances
+            - listitem [ref=e3706]
+            - listitem [ref=e3707]:
+              - link "Box Office Mojo Find Movie Box Office Data" [ref=e3708]:
+                - /url: https://www.boxofficemojo.com/?ref_=amzn_nav_ftr
+                - heading "Box Office Mojo" [level=5] [ref=e3709]
+                - generic [ref=e3710]:
+                  - text: Find Movie
+                  - text: Box Office Data
+          - list [ref=e3711]:
+            - listitem [ref=e3712]:
+              - link "Goodreads Book reviews & recommendations" [ref=e3713]:
+                - /url: https://www.goodreads.com
+                - heading "Goodreads" [level=5] [ref=e3714]
+                - generic [ref=e3715]:
+                  - text: Book reviews
+                  - text: "& recommendations"
+            - listitem [ref=e3716]
+            - listitem [ref=e3717]:
+              - link "IMDb Movies, TV & Celebrities" [ref=e3718]:
+                - /url: https://www.imdb.com
+                - heading "IMDb" [level=5] [ref=e3719]
+                - generic [ref=e3720]:
+                  - text: Movies, TV
+                  - text: "& Celebrities"
+            - listitem [ref=e3721]
+            - listitem [ref=e3722]:
+              - link "IMDbPro Get Info Entertainment Professionals Need" [ref=e3723]:
+                - /url: https://pro.imdb.com?ref_=amzn_nav_ftr
+                - heading "IMDbPro" [level=5] [ref=e3724]
+                - generic [ref=e3725]:
+                  - text: Get Info Entertainment
+                  - text: Professionals Need
+            - listitem [ref=e3726]
+            - listitem [ref=e3727]:
+              - link "Kindle Direct Publishing Indie Digital & Print Publishing Made Easy" [ref=e3728]:
+                - /url: https://kdp.amazon.com
+                - heading "Kindle Direct Publishing" [level=5] [ref=e3729]
+                - generic [ref=e3730]:
+                  - text: Indie Digital & Print Publishing
+                  - text: Made Easy
+            - listitem [ref=e3731]
+            - listitem [ref=e3732]:
+              - link "Amazon Photos Unlimited Photo Storage Free With Prime" [ref=e3733]:
+                - /url: /gp/browse.html?node=13234696011&ref_=_gno_p_foot
+                - heading "Amazon Photos" [level=5] [ref=e3734]
+                - generic [ref=e3735]:
+                  - text: Unlimited Photo Storage
+                  - text: Free With Prime
+            - listitem [ref=e3736]
+            - listitem [ref=e3737]:
+              - link "Prime Video Direct Video Distribution Made Easy" [ref=e3738]:
+                - /url: https://videodirect.amazon.com/home/landing
+                - heading "Prime Video Direct" [level=5] [ref=e3739]
+                - generic [ref=e3740]:
+                  - text: Video Distribution
+                  - text: Made Easy
+            - listitem [ref=e3741]
+            - listitem [ref=e3742]:
+              - link "Shopbop Designer Fashion Brands" [ref=e3743]:
+                - /url: https://www.shopbop.com
+                - heading "Shopbop" [level=5] [ref=e3744]
+                - generic [ref=e3745]:
+                  - text: Designer
+                  - text: Fashion Brands
+          - list [ref=e3746]:
+            - listitem [ref=e3747]:
+              - link "Amazon Resale Great Deals on Quality Used Products" [ref=e3748]:
+                - /url: /gp/browse.html?node=10158976011&ref_=footer_wrhsdls
+                - heading "Amazon Resale" [level=5] [ref=e3749]
+                - generic [ref=e3750]:
+                  - text: Great Deals on
+                  - text: Quality Used Products
+            - listitem [ref=e3751]
+            - listitem [ref=e3752]:
+              - link "Whole Foods Market America’s Healthiest Grocery Store" [ref=e3753]:
+                - /url: https://www.wholefoodsmarket.com
+                - heading "Whole Foods Market" [level=5] [ref=e3754]
+                - generic [ref=e3755]:
+                  - text: America’s Healthiest
+                  - text: Grocery Store
+            - listitem [ref=e3756]
+            - listitem [ref=e3757]:
+              - link "Woot! Deals and Shenanigans" [ref=e3758]:
+                - /url: https://www.woot.com/
+                - heading "Woot!" [level=5] [ref=e3759]
+                - generic [ref=e3760]:
+                  - text: Deals and
+                  - text: Shenanigans
+            - listitem [ref=e3761]
+            - listitem [ref=e3762]:
+              - link "Zappos Shoes & Clothing" [ref=e3763]:
+                - /url: https://www.zappos.com
+                - heading "Zappos" [level=5] [ref=e3764]
+                - generic [ref=e3765]:
+                  - text: Shoes &
+                  - text: Clothing
+            - listitem [ref=e3766]
+            - listitem [ref=e3767]:
+              - link "Ring Smart Home Security Systems" [ref=e3768]:
+                - /url: https://ring.com
+                - heading "Ring" [level=5] [ref=e3769]
+                - generic [ref=e3770]:
+                  - text: Smart Home
+                  - text: Security Systems
+            - listitem [ref=e3771]
+            - listitem [ref=e3772]:
+              - link "eero WiFi Stream 4K Video in Every Room" [ref=e3773]:
+                - /url: https://eero.com/
+                - heading "eero WiFi" [level=5] [ref=e3774]
+                - generic [ref=e3775]:
+                  - text: Stream 4K Video
+                  - text: in Every Room
+            - listitem [ref=e3776]
+            - listitem [ref=e3777]:
+              - link "Blink Smart Security for Every Home" [ref=e3778]:
+                - /url: https://blinkforhome.com/?ref=nav_footer
+                - heading "Blink" [level=5] [ref=e3779]
+                - generic [ref=e3780]:
+                  - text: Smart Security
+                  - text: for Every Home
+          - list [ref=e3781]:
+            - listitem [ref=e3782]
+            - listitem [ref=e3783]
+            - listitem [ref=e3784]:
+              - link "Neighbors App Real-Time Crime & Safety Alerts" [ref=e3785]:
+                - /url: https://shop.ring.com/pages/neighbors-app
+                - heading "Neighbors App" [level=5] [ref=e3786]
+                - generic [ref=e3787]:
+                  - text: Real-Time Crime
+                  - text: "& Safety Alerts"
+            - listitem [ref=e3788]
+            - listitem [ref=e3789]:
+              - link "Amazon Subscription Boxes Top subscription boxes – right to your door" [ref=e3790]:
+                - /url: /gp/browse.html?node=14498690011&ref_=amzn_nav_ftr_swa
+                - heading "Amazon Subscription Boxes" [level=5] [ref=e3791]
+                - generic [ref=e3792]: Top subscription boxes – right to your door
+            - listitem [ref=e3793]
+            - listitem [ref=e3794]:
+              - link "PillPack Pharmacy Simplified" [ref=e3795]:
+                - /url: https://www.pillpack.com
+                - heading "PillPack" [level=5] [ref=e3796]
+                - generic [ref=e3797]: Pharmacy Simplified
+            - listitem [ref=e3798]
+            - listitem [ref=e3799]:
+              - link "Amazon Renewed Refurbished tech you can trust" [ref=e3800]:
+                - /url: /gp/browse.html?node=12653393011&ref_=footer_usrenew
+                - heading "Amazon Renewed" [level=5] [ref=e3801]
+                - generic [ref=e3802]:
+                  - text: Refurbished tech
+                  - text: you can trust
+            - listitem [ref=e3803]
+            - listitem [ref=e3804]
+            - listitem [ref=e3805]
+            - listitem [ref=e3806]
+      - generic [ref=e3807]:
+        - list [ref=e3808]:
+          - listitem [ref=e3809]:
+            - link "Conditions of Use" [ref=e3810]:
+              - /url: /gp/help/customer/display.html?nodeId=508088&ref_=footer_cou
+          - listitem [ref=e3811]:
+            - link "Privacy Notice" [ref=e3812]:
+              - /url: /gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ&ref_=footer_privacy
+          - listitem [ref=e3813]:
+            - link "Consumer Health Data Privacy Disclosure" [ref=e3814]:
+              - /url: /gp/help/customer/display.html?ie=UTF8&nodeId=TnACMrGVghHocjL8KB&ref_=footer_consumer_health_data_privacy
+          - listitem [ref=e3815]:
+            - link "Your Ads Privacy Choices" [ref=e3816]:
+              - /url: /privacyprefs?ref_=footer_iba
+          - listitem [ref=e3817]
+        - generic [ref=e3819]: © 1996-2026, Amazon.com, Inc. or its affiliates
+    - iframe [ref=e3821]:
+      
+  - generic: "Test: amzn-nv-flyout-healthy-choice"
+  - generic: "Test: nav-rufus-disc-txt"
+  - generic: "Test: a-truncate-cut"
+  - generic: "Test: sp-cc-wrapper"
+  - generic: "Test: .mo-wp"
+  - generic: "Test: .a-image-container"
+  - generic: "Test: sp-cc"
+  - generic: "Test: .amzn-box-inner"
+  - generic: "Test: .js-order-card"
+  - generic: "Test: pldn-deep-link"
+  - generic: "Test: add-to-cart-btn"
+  - generic: "Test: amzn-nav-app-banner-container"
+  - generic: "Test: .sparkle-container"
+```
